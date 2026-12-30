@@ -1,0 +1,44 @@
+/* Preserve the wheel, driver hints and navigation at every scale. */
+#opening6 #nextAction11{font-weight:560;color:#9bddc9;font-size:clamp(13px,.98vw,18px)}
+#opening6 .start8 #tour8{max-width:52vw}
+#opening6 .primary8 button[hidden],#quickTea11[hidden],#pin11[hidden],#caption11[hidden]{display:none!important}
+#opening6 .primary8 #continue11,#quickTea11{color:#13202b;background:#ffc263}
+#opening6 .primary8 button{scroll-margin-block:20px}
+html[lang=hi] #opening6 .start8{max-width:60vw}
+@media(max-width:720px){#opening6 .start8 #tour8{max-width:94vw}}
+@media(max-height:740px){#opening6 .start8{margin-block:1.6vh}#opening6 .departure81{margin-top:2vh;padding-top:1.8vh}#opening6 .start8 h1{font-size:clamp(34px,7.8vh,61px)}}
+#caption11{position:absolute;top:21%;left:50%;transform:translateX(-50%);color:white;padding:.55em .9em;border-radius:6px;background:#081923ed;text-align:center;font:600 clamp(13px,1.07vw,20px)/1.4 system-ui;max-width:42vw;white-space:normal}
+#hud.minimal11:not(.onFoot81) :is(#controls,#break81,#coachHint9,#flags,#tools button:not([data-act="escape"],#touch8,#mediaOpen)){display:none}
+#hud.hide11:not(.onFoot81) :is(#panel,#controls,#flags,#tools,#break81,#coachHint9,#imperial9,#caption11){display:none}
+#dutyStrip9{flex-wrap:wrap}#dutyStrip9>div{flex:1 0 50%}
+#quickTea11{border-radius:7px;min-height:40px;padding:8px 12px}
+#pair11{margin:10px 0 0;align-items:end}
+#pair11 label{min-width:120px;flex:1}
+#pair11 input,#location11{margin-bottom:0;width:100%;padding:10px 12px;height:40px;font:500 14px system-ui}
+#preview11{color:#abe6d0;font-size:13px;line-height:1.5}
+#pin11 .jump9{margin-block:8px}
+.review11{display:flex;align-items:center;flex-wrap:wrap;gap:9px;margin:14px 0}
+.review11 p,.review11 canvas{width:100%}
+.review11 canvas{height:auto;border-radius:12px}
+.review11 input[type=range]{flex:1}
+#mediaPanel:has(#musicYT:not([hidden])){width:min(520px,calc(100vw - 44px));max-height:calc(100vh - 44px);overflow:auto}
+#mediaPanel #videoSlot{height:clamp(214px,30vw,270px)}
+#screen81 #desk81 .cdRoster button:focus-visible,#screen81 #desk81 .cdPanel button:focus-visible{outline-offset:-3px}
+#screen81 #desk81 button{scroll-margin-block:10px}
+@media(max-height:800px){.hasCareer9 .cdTabs button{min-height:36px}#screen81 #desk81.hasCareer9{max-height:calc(94dvh / var(--jobZoom11,1))}}
+
+#roadScout11:not([hidden]){display:flex;align-items:center;gap:16px;min-width:0;margin:14px 0 0;border-block:1px solid #a1d1ce35;padding:11px 0}
+#roadScout11 img{width:clamp(132px,29%,202px);height:auto;aspect-ratio:16 / 9;flex-shrink:0;border-radius:5px;background:#0f1d21}
+#roadScout11 figcaption{display:grid;gap:4px;line-height:1.25;text-align:left}
+#roadScout11 span{font-size:10px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:#9fd7c8}
+#roadScout11 strong{font-size:16px;color:#f5f6f0;letter-spacing:-.015em}
+#roadScout11 small{font-size:12px;color:#c7d4d6}
+#roadScout11 small:last-child{color:#edc68c}
+@media(max-width:530px){#roadScout11:not([hidden]){gap:9px}#roadScout11 img{width:30%}#roadScout11 strong{font-size:14px}#roadScout11 span{font-size:9px}#roadScout11 small{font-size:11px}}
+#swing11{position:absolute;top:51%;left:var(--left,16px);transform:translateY(-50%);width:clamp(136px,14vw,204px);height:auto;border-radius:9px;border:1px solid #ceede338;pointer-events:none}
+#swing11[hidden],#hud.onFoot81 #swing11,.touch #swing11,#hud.hide11 #swing11{display:none!important}
+@media(max-height:560px),(max-width:760px){#swing11{display:none}}
+/* Size the overlay in physical space even when the user zooms the controls. */
+#overlay main{max-height:calc(95dvh / var(--jobZoom11,1));max-width:calc(96vw / var(--jobZoom11,1))}
+#overlay #links7:not([hidden]){display:flex;align-items:center;gap:9px;line-height:1.4}
+#overlay #linkedRoads{margin:0;width:18px;flex:0 0 18px;height:18px;padding:0}

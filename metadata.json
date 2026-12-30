@@ -1,0 +1,6 @@
+{
+  "name": "MP Bus Simulator 2027",
+  "description": "Drive intercity coaches across Madhya Pradesh in 3D with ten coaches, career duties, and offline road packs.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

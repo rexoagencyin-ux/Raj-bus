@@ -1,0 +1,1153 @@
+Manifest-Version: 1.0
+
+Name: AndroidManifest.xml
+SHA-256-Digest: TIPUGjt7TnRXnKxi0Gy4FMtYc4sYtUVQFtX8Ovnk7TM=
+
+Name: assets/android/device.css
+SHA-256-Digest: d2VR/Madj9aticxen5Flzn4AyH8YtwyhaSolxVLheyw=
+
+Name: assets/android/device.js
+SHA-256-Digest: VuDJnq/Lf6inn6OgPwdOmDn7olJLo2rY3Q/SatC01hw=
+
+Name: assets/android/documents.js
+SHA-256-Digest: XEGZ6ndtlKDU5yqyOK4wvr46nxJIye32SySAO4bWbbk=
+
+Name: assets/android/lifecycle.js
+SHA-256-Digest: UcUQ2q407Zk55miG4MNLS0nVD4yIBHvWLaVT/az8MXE=
+
+Name: assets/android/scenery.js
+SHA-256-Digest: tyAKBZ3YpgxqsW+ZCosMWYHHtB4qJlE+5WIzJJ8rZVQ=
+
+Name: assets/android/voice.js
+SHA-256-Digest: GrWV8FOvmqf08oeG2MA+RXNSGltvzvyX2XXbuEiuYLY=
+
+Name: assets/www/_headers
+SHA-256-Digest: untyrQdLqgbT9ZzEfvGHQv7f7hopsNi0R7cKVJITEC4=
+
+Name: assets/www/credits.html
+SHA-256-Digest: 8hLe3TfYIOJggwi9oMXta1jjlWSuXUM8ofWYCsK41gk=
+
+Name: assets/www/game/LICENSE-three.txt
+SHA-256-Digest: TECh72JFC4V8OyqvKUk2MEzVUtll+82dMtTFvPS6RFQ=
+
+Name: assets/www/game/assets/atlas9/Across.json.bin
+SHA-256-Digest: TDweHDiz3mmeHydAu13b/uhcytMc0N1E/jLTz/GLvIE=
+
+Name: assets/www/game/assets/atlas9/Central.json.bin
+SHA-256-Digest: HLmFwlYiDV87sYU8hihdMcNi4OBRwf6RfglPbGPZRzE=
+
+Name: assets/www/game/assets/atlas9/East.json.bin
+SHA-256-Digest: DYg5TIzvyiGy8yDGW350xFhuz0mTyumSIqex3U7AUFY=
+
+Name: assets/www/game/assets/atlas9/Malwa.json.bin
+SHA-256-Digest: ypKGbZGIFbcIIi3pcs5axpqA0KbhYjc8D480B7Wy+nI=
+
+Name: assets/www/game/assets/atlas9/Nimar.json.bin
+SHA-256-Digest: ysns7ExV2ExSegqC42NcGPrFr9AmlkMPqa8Y8RhPu2Y=
+
+Name: assets/www/game/assets/atlas9/North.json.bin
+SHA-256-Digest: NpFYZAj23qauHuGjJp/xXPc7UX6KIIHANEvfurMd5kM=
+
+Name: assets/www/game/assets/atlas9/West.json.bin
+SHA-256-Digest: 8KKO+5C9/fnMVDkEprPd2lzjxxjJlU7+dRlzWIVbGtk=
+
+Name: assets/www/game/assets/black.jpg
+SHA-256-Digest: N3wJxGrexGw1T1MW8jT+lXntmuiUO1sVDyqcqtkYB5I=
+
+Name: assets/www/game/assets/cab7/falcon.glb.bin
+SHA-256-Digest: z0hPnkT12KN3WEKcDavF2VMso/0r6OF0iRnieF3aK3c=
+
+Name: assets/www/game/assets/cab7/narmada.glb.bin
+SHA-256-Digest: y5TrYsgZNcs8v9WVxlFJ3lK7c3BE/i1HugZtifq8BrU=
+
+Name: assets/www/game/assets/cab7/raj.glb.bin
+SHA-256-Digest: 1YH+gQcxYRkTsvX+CPN4gSv6AIQhtyUC2EYu68h9Cpw=
+
+Name: assets/www/game/assets/cab7/regional.glb.bin
+SHA-256-Digest: PkgRLBf0rV4RxyUDusc5UVcu+QETK8yyJROCXgKueAA=
+
+Name: assets/www/game/assets/cab7/regional23.glb.bin
+SHA-256-Digest: rDEbjAxAkVbUoNDyWT55Ycf8bdDxupBuFbIVXr2XVdg=
+
+Name: assets/www/game/assets/cab7/siddhi.glb.bin
+SHA-256-Digest: eeTMU5eGUdvr8jsT6reEVT8RM458vtL1QlX2pCnEJ7Y=
+
+Name: assets/www/game/assets/cab7/volvo.glb.bin
+SHA-256-Digest: E26Zc3T/jkhkY5SpJMei8mc8idQ3/EhX2PbxB/RZ3JA=
+
+Name: assets/www/game/assets/chaupati.jpg
+SHA-256-Digest: pKTb1502TvK7hrmBEsReJxJRHJ1S+CYPCDB1VwMYvTY=
+
+Name: assets/www/game/assets/cloth/stone.glb.bin
+SHA-256-Digest: QsEmf0mZdaG46TBIHk/CCouuZ6DIgpvXtwzxqjSVRjE=
+
+Name: assets/www/game/assets/driver/MakeHuman-CC0.md
+SHA-256-Digest: 9gicugHLVwokcStBq4pYbM08xe9T3CZspQuVwoiVbSw=
+
+Name: assets/www/game/assets/driver/left.glb.bin
+SHA-256-Digest: HFTCTYnVdVbM1a0EVX0J+JvYjYv9y60NkcMBqvPh9z4=
+
+Name: assets/www/game/assets/driver/right.glb.bin
+SHA-256-Digest: 2fQVHXy0TPchs/iI/oJ182vTNKPzHhJcQ/D7PUSU5lw=
+
+Name: assets/www/game/assets/field/coaches.bin
+SHA-256-Digest: +rySptmf9qv8cXQb+O6+UdoTC8Ik95C7aRXstfhoYKI=
+
+Name: assets/www/game/assets/field/india38.bin
+SHA-256-Digest: LEs9R6yEr7Q+eOvYfxY2SqfHt0MQJf1TAtFMgZ9IqxY=
+
+Name: assets/www/game/assets/identity.webp
+SHA-256-Digest: aH3eWkNh/quflWHSBVk/B5Q0BjOGBQrm3w3tO59hMiA=
+
+Name: assets/www/game/assets/links/Bhopal-Sagar.json.bin
+SHA-256-Digest: VlWpOvP79fyPjUB7qzejR1wPS4kmhMfvXg+SB/6EVf0=
+
+Name: assets/www/game/assets/links/Gwalior-Shivpuri.json.bin
+SHA-256-Digest: 3ollpJXxSMOUWA7QXFjwt+z6Qw66O6JwJW8ABQf9E+U=
+
+Name: assets/www/game/assets/links/Indore-Bhopal.json.bin
+SHA-256-Digest: iiMTKtG2eRqT4f5pf4TOfJ2GI6RHh9XNHvKp7uWPrxE=
+
+Name: assets/www/game/assets/links/Indore-Ujjain.json.bin
+SHA-256-Digest: QZgqvtQ+/B1bAbR4CEcZaPZi72Z65mI1S7jUVyAv/nw=
+
+Name: assets/www/game/assets/links/Jabalpur-Mandla.json.bin
+SHA-256-Digest: zEuqfK1lojmOkU28eLBIyDPxfkNEd7iI4eJqUtBCMRM=
+
+Name: assets/www/game/assets/links/Jhabua-Alirajpur.json.bin
+SHA-256-Digest: ljcfLYInEourNVQu7im0YxbNMcyGkET934lJ2pzkFBA=
+
+Name: assets/www/game/assets/links/Rewa-Satna.json.bin
+SHA-256-Digest: hZ0YZoZA9xVyjWwAePD1LtSfDkonttYRvRUEaGTGT8s=
+
+Name: assets/www/game/assets/links/Thikri-Indore.json.bin
+SHA-256-Digest: ywHDf1fX8OXEzHvZRNHaN2ZubXt2WFjiPI/fRq2y1Qc=
+
+Name: assets/www/game/assets/manpur-shelves12.webp
+SHA-256-Digest: QkVaw9IJmWe5NdIQ7fAnS/kigLWD70/0KsBIbsTl7Tk=
+
+Name: assets/www/game/assets/maps/Agar.json.bin
+SHA-256-Digest: SkwBnMgkh9ja5r1cGn9Qh/z7+Zx0rh3KuTDOTpIIW5o=
+
+Name: assets/www/game/assets/maps/Alirajpur.json.bin
+SHA-256-Digest: MHaI4maieDWDEShwbb8Ebygw0DEWbxqzcyYrqiaxC+c=
+
+Name: assets/www/game/assets/maps/Anuppur.json.bin
+SHA-256-Digest: BJ9DNn3IOeON2bwaNFk+BmUYrRFMucw0iyErWYF2fIY=
+
+Name: assets/www/game/assets/maps/Ashoknagar.json.bin
+SHA-256-Digest: GT3YuQLDDJLgqPTUApbgfzvFIxe489/y/JP7Vst4HO0=
+
+Name: assets/www/game/assets/maps/Balaghat.json.bin
+SHA-256-Digest: 8Bs+2hMlnfB49QsGxZFiQSEnEkOkzGaGNd1Moz8D7L8=
+
+Name: assets/www/game/assets/maps/Barwani.json.bin
+SHA-256-Digest: eTgNMTzW556AiRDeqsVj1Q8cm2xzEzaZpkWcuawjhVE=
+
+Name: assets/www/game/assets/maps/Betul.json.bin
+SHA-256-Digest: 4sFfsdKErh72pqGOGXMIX5YX/U22gAt/uIHZ/cQJBUE=
+
+Name: assets/www/game/assets/maps/Bhind.json.bin
+SHA-256-Digest: 4j9/wZL5dH+VdsVCmPM7l2EFMIQkgadZWeyUwI0E0/s=
+
+Name: assets/www/game/assets/maps/Bhopal-Sagar.json.bin
+SHA-256-Digest: mJX8yVIqiGLR3E259Ofo/FVr5kZg8pHU6jREJ27q/8k=
+
+Name: assets/www/game/assets/maps/Bhopal.json.bin
+SHA-256-Digest: zVSDsOT7wtDRfrGmqJLA9VydYRiGBP3zzqhZ598n6cw=
+
+Name: assets/www/game/assets/maps/Burhanpur.json.bin
+SHA-256-Digest: XU9wHGJ5/LFEY8xdbfJ0JJliK+Lu/6FRQqDAw7UVtw0=
+
+Name: assets/www/game/assets/maps/Chaupati.json.bin
+SHA-256-Digest: 7j+YmqCArf6ui72j/JoQLWTrpHdXHKr4iz5CW1J5BAk=
+
+Name: assets/www/game/assets/maps/Chhatarpur.json.bin
+SHA-256-Digest: 8M4ZdTyhB+QQsBpndAjmW+fezDpubJFMWMZp6+ePQOg=
+
+Name: assets/www/game/assets/maps/Chhindwara.json.bin
+SHA-256-Digest: 3vpYY+inbwq5qjBkeP6SAGoR4UWoYw4rRQXKxeQjb6E=
+
+Name: assets/www/game/assets/maps/Damoh.json.bin
+SHA-256-Digest: hm2n033iktdmFqUeQuMXb0tEkgmsk8l7ayPlwJuGOY4=
+
+Name: assets/www/game/assets/maps/Datia.json.bin
+SHA-256-Digest: LW+N/6uw03moQjczgxUPWgFVIYn0k0FamwXBNSKW+ec=
+
+Name: assets/www/game/assets/maps/Dewas.json.bin
+SHA-256-Digest: pJUyx+1wH+Yq7/9z1cXNXtmAwegRYgVjX70YLXAZjvY=
+
+Name: assets/www/game/assets/maps/Dhar.json.bin
+SHA-256-Digest: 3aYi00MODWGtH1Dqi8SDRt9D2gqa2Lx0YlhHLE+OywE=
+
+Name: assets/www/game/assets/maps/Dindori.json.bin
+SHA-256-Digest: mCNl2GghxqB07v5MgHj0HH2wl2kCYx6m+hRegWCGhq4=
+
+Name: assets/www/game/assets/maps/Guna.json.bin
+SHA-256-Digest: TeM43rfyDqQIxW4hv8wElEi2DkVyaQDbF4FbHCh7mkw=
+
+Name: assets/www/game/assets/maps/Gwalior-Shivpuri.json.bin
+SHA-256-Digest: /nkRrRYKVetc1aiWDneASTRFl0WNo65VgUSpHp7Iw7I=
+
+Name: assets/www/game/assets/maps/Gwalior.json.bin
+SHA-256-Digest: ZFK64X8CAwxs/TmnAzkvcPg+ThmLeLLL6Yz+jkxvrYw=
+
+Name: assets/www/game/assets/maps/Harda.json.bin
+SHA-256-Digest: AtXjohkqor9RkAQwIf9qiSksM10ppWrthC9lOOmyA2g=
+
+Name: assets/www/game/assets/maps/Indore-Bhopal.json.bin
+SHA-256-Digest: j2x9IjMnsbiev4Ic2hCOWlznAZLlFuEW+69clxbIM0E=
+
+Name: assets/www/game/assets/maps/Indore-Ujjain.json.bin
+SHA-256-Digest: PUGDKj610DG0D0qaCcoJcqPy5KXBQtbv5ooMLL9xVQI=
+
+Name: assets/www/game/assets/maps/Indore.json.bin
+SHA-256-Digest: N9qOJfxyd1bnh6XoMK7s+PfvqlGugkSyrlvlRPhPsrg=
+
+Name: assets/www/game/assets/maps/Jabalpur-Mandla.json.bin
+SHA-256-Digest: J9Ga9oXj16c8KB7OikiGChsD76OzieZDG4gLCkjw2SA=
+
+Name: assets/www/game/assets/maps/Jabalpur.json.bin
+SHA-256-Digest: s7yYMQBvkPhVWBUI/74Xcu821EfAwSffr/L0FlM0f1U=
+
+Name: assets/www/game/assets/maps/Jhabua-Alirajpur.json.bin
+SHA-256-Digest: xt5kCwWsAy6gdLD/ZHiotDKxN+OMqNYj+Gg67MbJ9o8=
+
+Name: assets/www/game/assets/maps/Jhabua.json.bin
+SHA-256-Digest: dScyhLOgMymywl5qzS+z9KUt2Jm0PUeBi02Ft4Npq/o=
+
+Name: assets/www/game/assets/maps/Katni.json.bin
+SHA-256-Digest: yVF/RJSkLB0J3nMLXkfK5enAWzF7Y2wn05MLlA9YHNI=
+
+Name: assets/www/game/assets/maps/Khandwa.json.bin
+SHA-256-Digest: y+M8Q88qUM58gNWy1jFmNEF55kJqSXBBAfG8X6dId/w=
+
+Name: assets/www/game/assets/maps/Khargone.json.bin
+SHA-256-Digest: zp41+LyKiS6FatiLOOihXvCW3CoOEte91YfEws9Pz1M=
+
+Name: assets/www/game/assets/maps/Maihar.json.bin
+SHA-256-Digest: HWi9k1XptA2kOSKYSAOZ895wQDxyNenv9xNE3u77KLM=
+
+Name: assets/www/game/assets/maps/Mandla.json.bin
+SHA-256-Digest: Mwl7Yg7MYspcU9R2zfpS5bUQ+Xo5T5xuVNBrIXvvkfI=
+
+Name: assets/www/game/assets/maps/Mandsaur.json.bin
+SHA-256-Digest: U6hl/6nYatoGpArqbyS5txC21WidG+9ABSfV62QATVA=
+
+Name: assets/www/game/assets/maps/Mauganj.json.bin
+SHA-256-Digest: SA5ckIg1yJsJgK6niw37ZuUq5oGDKentBW4OrFToqn8=
+
+Name: assets/www/game/assets/maps/Morena.json.bin
+SHA-256-Digest: cuyri86tdvVe+ucjV3IV68exCnNWZBGe0g7+i3JxICE=
+
+Name: assets/www/game/assets/maps/Narmadapuram.json.bin
+SHA-256-Digest: gVMen1qLimVddB1G6vWvpqjbIhtk7Lo/IsgDBt+uniU=
+
+Name: assets/www/game/assets/maps/Narsinghpur.json.bin
+SHA-256-Digest: 871ZYnsGKQYFbIJzEfwuKHYy03AzEN39zveqU4s3lJ4=
+
+Name: assets/www/game/assets/maps/Neemuch.json.bin
+SHA-256-Digest: RuquvD4IJoxw4pXsGiGh22kASk5MoW05aPzTfjoN+fs=
+
+Name: assets/www/game/assets/maps/Niwari.json.bin
+SHA-256-Digest: CJOZMvz27u/x0cJmdanwkhJN484rgG28hWtTmj631ZI=
+
+Name: assets/www/game/assets/maps/Pandhurna.json.bin
+SHA-256-Digest: mOWmPLfYO5zk6n+hR6b4GQWPOVvUf+FWART5Qyu2sYg=
+
+Name: assets/www/game/assets/maps/Panna.json.bin
+SHA-256-Digest: xY9Z8MU7m6yHcf1Ze4QN0cfrL+RC+ub/tzcuQ3SMkVY=
+
+Name: assets/www/game/assets/maps/Raisen.json.bin
+SHA-256-Digest: FmR6AycVW6FSOwSvfX1XcCrsujZbKEO6Qyshtn/h5AQ=
+
+Name: assets/www/game/assets/maps/Rajgarh.json.bin
+SHA-256-Digest: LkVxIksuuvA0v6wKv2UP8vuOZ63YsTws1snmwdgxWF4=
+
+Name: assets/www/game/assets/maps/Ratlam.json.bin
+SHA-256-Digest: uSPZNkczphpttQeh2hW9mNDJgjd/5xbM7niHQFTxGw0=
+
+Name: assets/www/game/assets/maps/Rewa-Satna.json.bin
+SHA-256-Digest: V1999v4Nc25XqOUSOTXUoEhJeqz0DEHjE9YqlHEtRfM=
+
+Name: assets/www/game/assets/maps/Rewa.json.bin
+SHA-256-Digest: IeJBzyYFyc5FOGKJtNowdNCt9EXj9oiyfJqql1Ushpc=
+
+Name: assets/www/game/assets/maps/Sagar.json.bin
+SHA-256-Digest: 22nsRmV3VKgc05JJGAjzsJxE5A3gew/y4UCtbWRu4Js=
+
+Name: assets/www/game/assets/maps/Satna.json.bin
+SHA-256-Digest: qQxWMd+e76GZmxR4MjcWTsikdEQpKhnIn1un7wdwJwI=
+
+Name: assets/www/game/assets/maps/Sehore.json.bin
+SHA-256-Digest: qSTVuoiG4hvU56MJo8+bWbPFckGtjB4AqjPreDcm2Zs=
+
+Name: assets/www/game/assets/maps/Seoni.json.bin
+SHA-256-Digest: yFp5+2AThUibECl7HbVC/GIyrirJf5Ze+vkZKbzSgVM=
+
+Name: assets/www/game/assets/maps/Shahdol.json.bin
+SHA-256-Digest: jaPhQ/A1QwggBzpVtC80OCSm91DAmgbEvNPF3LbSKAg=
+
+Name: assets/www/game/assets/maps/Shajapur.json.bin
+SHA-256-Digest: HF8v+c+0Yk7Fbs/i2NGw8dXDA70FFKg6bEeJ21UFhT4=
+
+Name: assets/www/game/assets/maps/Sheopur.json.bin
+SHA-256-Digest: nO+B5KrYMAmTI3We71SZLUBAdSqdHLkmBKt9VoOCmLM=
+
+Name: assets/www/game/assets/maps/Shivpuri.json.bin
+SHA-256-Digest: sE5WJTX7oC9TYo+jhvoPKfNkfdLnqOy3HkFWvgdXATs=
+
+Name: assets/www/game/assets/maps/Sidhi.json.bin
+SHA-256-Digest: EpoGDGi8fg7loPaTzz6YC42qzByeUvIc+1vC+wCg0rM=
+
+Name: assets/www/game/assets/maps/Singrauli.json.bin
+SHA-256-Digest: Hp/wRzFjN1twvrgvJn5JuxbxfAop7MKQmAf/3FDLK0U=
+
+Name: assets/www/game/assets/maps/Thikri-Indore.json.bin
+SHA-256-Digest: b2xiMMFVZx1rZ4gwi5RPMWF8LG/tuziQzHQ37q/aSqg=
+
+Name: assets/www/game/assets/maps/Thikri.json.bin
+SHA-256-Digest: jPygIc5EIcWpkONwvB0YVoKxhhaUiDbG+GzxUAhpghU=
+
+Name: assets/www/game/assets/maps/Tikamgarh.json.bin
+SHA-256-Digest: QyQGh/eAOqebIxWckoUUKvMuhXxmpwqv4L3j+YOVYkw=
+
+Name: assets/www/game/assets/maps/Ujjain.json.bin
+SHA-256-Digest: 0Au4aWTYB4gO1l/dgoNvSvYx213w1xBgxhN1ME+2pwM=
+
+Name: assets/www/game/assets/maps/Umaria.json.bin
+SHA-256-Digest: BczhuTmJbr96PWlXvsU5gZW5UkCu2+Q16+59mP7289Y=
+
+Name: assets/www/game/assets/maps/Vidisha.json.bin
+SHA-256-Digest: w2SZDDs4cW5YjTgsmvmRreP28Zfv4UcxoT1WrUB3r9E=
+
+Name: assets/www/game/assets/mobile28/apron.jpg
+SHA-256-Digest: YkB4K33bHmI3KV032ycaZQBX/sI2wSi0P5vYcVZGExw=
+
+Name: assets/www/game/assets/mobile28/bare.jpg
+SHA-256-Digest: EDAeqd6fERT7b3+QXM0FCq65kPyeyCE7wIRKnO6ZD9g=
+
+Name: assets/www/game/assets/mobile28/earth.jpg
+SHA-256-Digest: 5hTjdqQSKozrddeMTu5YO9EIzYEdHnfaot+RVDkGqjE=
+
+Name: assets/www/game/assets/mobile28/field.jpg
+SHA-256-Digest: 8AG1kcKOxAJgD/vEWjMfsYX3J7Z2la31tSpfC5hwQsM=
+
+Name: assets/www/game/assets/mobile28/gravel.jpg
+SHA-256-Digest: ksoqM6N+ln5z5EJqbeP3H7w7LAf2VGkqmJkOuhgdz/0=
+
+Name: assets/www/game/assets/mobile28/main.jpg
+SHA-256-Digest: xIBPAlMhczscx5aGSFZQCY/tT08+mEhdKbOCAnhJSlw=
+
+Name: assets/www/game/assets/mobile28/median.jpg
+SHA-256-Digest: nB8+PRUILWkjUHfiAwrh7qwUMx4PYT7LFGQgDH8C0rE=
+
+Name: assets/www/game/assets/mobile28/retained.jpg
+SHA-256-Digest: s6HjRGUnwE9q5wgX/bkhWpvIa04RE8u36pvjphKlTp4=
+
+Name: assets/www/game/assets/mobile28/river.jpg
+SHA-256-Digest: OLxbDZfAoum56eIKv4cz9dWajGFTgsyYucy8cok+u+k=
+
+Name: assets/www/game/assets/mobile28/service.jpg
+SHA-256-Digest: ZIGMSMLPHrs4TtWil+GAsCZ/uOepKnVrL3WSBuNL4fE=
+
+Name: assets/www/game/assets/mobile28/shoulder.jpg
+SHA-256-Digest: lvDBN2tGAepE5/VsWcrG8RQeYMi7ehkfMoA8AIlEHfA=
+
+Name: assets/www/game/assets/mobile28/start30-1.bin
+SHA-256-Digest: o8Gv7OsdEkgJL1JuGC7FCGm+aNTtpDw0hpRuttxy5+M=
+
+Name: assets/www/game/assets/mobile28/trunk.jpg
+SHA-256-Digest: GfGfUfxlwM+66NcxZgW+5G9QSJfb1qQAGEmT9iT1Qdc=
+
+Name: assets/www/game/assets/models/bananas.glb.bin
+SHA-256-Digest: bDUVwvxR7EMOIgrBAgzYycJoSiQ1p+UQy5X6+LE7Wc8=
+
+Name: assets/www/game/assets/models/cement_bag.glb.bin
+SHA-256-Digest: AhxB7/ixB9ph4AZGQgn9/lxScb+V2kdqXFYeQYk4Q2k=
+
+Name: assets/www/game/assets/models/grass_bermuda_01.glb.bin
+SHA-256-Digest: UY2D9tTOX+6Vd3EbGByBUlcorD7l5I66annPfmpXSHI=
+
+Name: assets/www/game/assets/models/potted_plant_02.glb.bin
+SHA-256-Digest: 0NZBIXvNbdlbsv5pL1zkDNxhw3uf7cCCjSOBz24eWvk=
+
+Name: assets/www/game/assets/models/shrub_03.glb.bin
+SHA-256-Digest: 2P3FYggEbspM8cXHCjemOtcJpdXvf2Xq1UVc8ps2wO8=
+
+Name: assets/www/game/assets/models/trashbag.glb.bin
+SHA-256-Digest: ujkg1a4qm9GQbN06C0R6sye7YVf9M0d1xucjwI0MC14=
+
+Name: assets/www/game/assets/music/city-lights.mp3
+SHA-256-Digest: 5sjeABJC67MkKFH0XxWbcEJbAGaSttrHdSd6dv9AyNM=
+
+Name: assets/www/game/assets/music/first-light.mp3
+SHA-256-Digest: oWPNMrCw+olxmBFvxXNZ2+VSXt9svvYHp9/SRfi5GWE=
+
+Name: assets/www/game/assets/music/river-bends.mp3
+SHA-256-Digest: yFunMPHGOmW2EKa2xULESsvbZTxXe01gKsrJF+J7Vz4=
+
+Name: assets/www/game/assets/outdoor.webp
+SHA-256-Digest: DRtYDIK1eROqWGeCR0Fr5GNFIaQNouJxur/fP3m8Ylg=
+
+Name: assets/www/game/assets/pavement10/apron.jpg
+SHA-256-Digest: pgshLNjIcx8My/xmig1+lCp/Bj7QHSESg5qZCSXeFk0=
+
+Name: assets/www/game/assets/pavement10/bare.jpg
+SHA-256-Digest: BcAmfHJ6WgkiQxCBvZLuGgq4OQpaPvXz2Qi/m3ua+D8=
+
+Name: assets/www/game/assets/pavement10/earth.jpg
+SHA-256-Digest: 8dculdfbx0TO1hVkiqv1RvcHpnRKLOLxHOQeJENL4Q0=
+
+Name: assets/www/game/assets/pavement10/field.jpg
+SHA-256-Digest: W4EiGSNWV0r25wzuPHuHYQJNywj+KUBxcPCsKySb0gw=
+
+Name: assets/www/game/assets/pavement10/gravel.jpg
+SHA-256-Digest: 85UnuCEUuYmnw6fbhUMiLI94eYarhkxjlqjyzqIAnqo=
+
+Name: assets/www/game/assets/pavement10/main.jpg
+SHA-256-Digest: YMUf4oHjq24OqY5B7lq7nY3fr8dugjNmM9rQBGWrRkw=
+
+Name: assets/www/game/assets/pavement10/median.jpg
+SHA-256-Digest: pa4OX8R29SQsm58GwlBMjHYUoRQWwqvCZ/XD2wl+uT4=
+
+Name: assets/www/game/assets/pavement10/retained.jpg
+SHA-256-Digest: hgDo7fp/02kyLoOy0Fog3PI2PRVpNfd/KsPhcCZvY5E=
+
+Name: assets/www/game/assets/pavement10/river.jpg
+SHA-256-Digest: O1NdMFfIlH2mV2UDtK+NgmfhZ1EvPIJt+Qrl9YR83Ug=
+
+Name: assets/www/game/assets/pavement10/service.jpg
+SHA-256-Digest: P7TYD9EyboQlRsWv7QCkf9zcEkHyoyc0cNw7g3bBAig=
+
+Name: assets/www/game/assets/pavement10/shoulder.jpg
+SHA-256-Digest: zRL7NAjPd1Wlje33qe9yeeIWT6uWSNIOXbBN6GhJFTI=
+
+Name: assets/www/game/assets/pavement10/trunk.jpg
+SHA-256-Digest: 57hUq6EKScPsUS5sIhTElSZ3KFw2uHkXkNDGVYeZpzc=
+
+Name: assets/www/game/assets/previews/Alirajpur-Bhabra.jpg
+SHA-256-Digest: vmbHjdey+Aa/Iaf5xkJNuGaQJ88T/TG4YM0y78KE1v0=
+
+Name: assets/www/game/assets/previews/Alirajpur-Jhabua.jpg
+SHA-256-Digest: wM8Ibh1G9fDsntOfpb74JVCOceiqtRVJ/7BfRqZ/SrM=
+
+Name: assets/www/game/assets/previews/Alirajpur-Jobat.jpg
+SHA-256-Digest: vmbHjdey+Aa/Iaf5xkJNuGaQJ88T/TG4YM0y78KE1v0=
+
+Name: assets/www/game/assets/previews/Ashta-Sehore.jpg
+SHA-256-Digest: v66tezfLjyV5JdkYCQJeou7+kpyc4fMbnL1e95Dfb5g=
+
+Name: assets/www/game/assets/previews/Bamor-Gwalior.jpg
+SHA-256-Digest: 8XjN3TEyun6fXmEEL01NiHHKve2wMOQwL930n38AY4Q=
+
+Name: assets/www/game/assets/previews/Bargi-Jabalpur.jpg
+SHA-256-Digest: EIk7Tkky7KNGcmm6UO7MbQZ3yV70J+HKJrh7vwUSSSw=
+
+Name: assets/www/game/assets/previews/Bargi-Mandla.jpg
+SHA-256-Digest: EIk7Tkky7KNGcmm6UO7MbQZ3yV70J+HKJrh7vwUSSSw=
+
+Name: assets/www/game/assets/previews/Begumganj-Sagar.jpg
+SHA-256-Digest: 6NGjoo4qXwXmqlcrc6PEpODh42ci+tNxFdJRMk2KCD4=
+
+Name: assets/www/game/assets/previews/Betma-Dhar.jpg
+SHA-256-Digest: QXWj42EL0OwWNFPmoFgnYDsvtOX/+55z9vEKHck/JFs=
+
+Name: assets/www/game/assets/previews/Bhabra-Alirajpur.jpg
+SHA-256-Digest: F4hwdmEY0KU9xYWwrzkzzC00LLmXoiEvVZ8/NYA1wFs=
+
+Name: assets/www/game/assets/previews/Bhabra-Jhabua.jpg
+SHA-256-Digest: ytZxLrpQDdjxcOMQo9XVMwcnCrEjt5sJ3goL1sqEsCI=
+
+Name: assets/www/game/assets/previews/Bhabra-Jobat.jpg
+SHA-256-Digest: F4hwdmEY0KU9xYWwrzkzzC00LLmXoiEvVZ8/NYA1wFs=
+
+Name: assets/www/game/assets/previews/Bhedaghat-Jabalpur.jpg
+SHA-256-Digest: mPz9Dd0YA9R9TWurwIM3pFPshZTbEaizKnGcUwMEhT4=
+
+Name: assets/www/game/assets/previews/Bhedaghat-Mandla.jpg
+SHA-256-Digest: mPz9Dd0YA9R9TWurwIM3pFPshZTbEaizKnGcUwMEhT4=
+
+Name: assets/www/game/assets/previews/Bhitarwar-Gwalior.jpg
+SHA-256-Digest: pPKo+/knTh9WWFDnLiWkOa5C5ru/wbZhCD/A+PJL410=
+
+Name: assets/www/game/assets/previews/Bhitarwar-Shivpuri.jpg
+SHA-256-Digest: pPKo+/knTh9WWFDnLiWkOa5C5ru/wbZhCD/A+PJL410=
+
+Name: assets/www/game/assets/previews/Bhopal-Dewas.jpg
+SHA-256-Digest: RbNaK3ugBcwgnOl7hUA0f8vT3xb59KmLn7mrFxvjo3E=
+
+Name: assets/www/game/assets/previews/Bhopal-Dhar.jpg
+SHA-256-Digest: i2RMqeMfWB/Cu2RCl63kWPLXNEO8dmP9rEPs88eT4TU=
+
+Name: assets/www/game/assets/previews/Bhopal-Ichhawar.jpg
+SHA-256-Digest: RbNaK3ugBcwgnOl7hUA0f8vT3xb59KmLn7mrFxvjo3E=
+
+Name: assets/www/game/assets/previews/Bhopal-Indore.jpg
+SHA-256-Digest: m/rhiO/RrmS2Mu1GGriDmrv9lt2IRgFF6DONtXR/GHA=
+
+Name: assets/www/game/assets/previews/Bhopal-Raisen.jpg
+SHA-256-Digest: RbNaK3ugBcwgnOl7hUA0f8vT3xb59KmLn7mrFxvjo3E=
+
+Name: assets/www/game/assets/previews/Bhopal-Sagar.jpg
+SHA-256-Digest: UgvV0Z1mF5LWhkBEPclGMvhVajmJt+AzBXBS8Z1VWB4=
+
+Name: assets/www/game/assets/previews/Bhopal-Sanchi.jpg
+SHA-256-Digest: RbNaK3ugBcwgnOl7hUA0f8vT3xb59KmLn7mrFxvjo3E=
+
+Name: assets/www/game/assets/previews/Bhopal-Sehore.jpg
+SHA-256-Digest: RbNaK3ugBcwgnOl7hUA0f8vT3xb59KmLn7mrFxvjo3E=
+
+Name: assets/www/game/assets/previews/Bhopal-Thikri.jpg
+SHA-256-Digest: i2RMqeMfWB/Cu2RCl63kWPLXNEO8dmP9rEPs88eT4TU=
+
+Name: assets/www/game/assets/previews/Bhopal-Ujjain.jpg
+SHA-256-Digest: i2RMqeMfWB/Cu2RCl63kWPLXNEO8dmP9rEPs88eT4TU=
+
+Name: assets/www/game/assets/previews/Bhopal-Vidisha.jpg
+SHA-256-Digest: RbNaK3ugBcwgnOl7hUA0f8vT3xb59KmLn7mrFxvjo3E=
+
+Name: assets/www/game/assets/previews/Dewas-Bhopal.jpg
+SHA-256-Digest: JWdIPzPRwKrHgctZfEc/ymzT3yN2Fq0qMG+D4RULJ2A=
+
+Name: assets/www/game/assets/previews/Dewas-Indore.jpg
+SHA-256-Digest: EzJKsv/GDlgzs6AiBPJhtub3dtEVEIqkwzut3RXYsM8=
+
+Name: assets/www/game/assets/previews/Dewas-Rau.jpg
+SHA-256-Digest: EzJKsv/GDlgzs6AiBPJhtub3dtEVEIqkwzut3RXYsM8=
+
+Name: assets/www/game/assets/previews/Dewas-Sehore.jpg
+SHA-256-Digest: JWdIPzPRwKrHgctZfEc/ymzT3yN2Fq0qMG+D4RULJ2A=
+
+Name: assets/www/game/assets/previews/Dewas-Sonkatch.jpg
+SHA-256-Digest: JWdIPzPRwKrHgctZfEc/ymzT3yN2Fq0qMG+D4RULJ2A=
+
+Name: assets/www/game/assets/previews/Dewas-Thikri.jpg
+SHA-256-Digest: EzJKsv/GDlgzs6AiBPJhtub3dtEVEIqkwzut3RXYsM8=
+
+Name: assets/www/game/assets/previews/Dewas-Ujjain.jpg
+SHA-256-Digest: 2gTS2ubzknmxg4dpWh/sjRWAzkIGzgyIrS14bulU+zc=
+
+Name: assets/www/game/assets/previews/Dhar-Betma.jpg
+SHA-256-Digest: Mg3mDz8+Jg+fpGfPb/0EN6RtCWb0M0xADL3u+5rpEr8=
+
+Name: assets/www/game/assets/previews/Dhar-Bhopal.jpg
+SHA-256-Digest: QPChzOg4aNjaXqH+eLhz+YiqE++ZhTpW2SlQ2q826Ok=
+
+Name: assets/www/game/assets/previews/Dhar-Indore.jpg
+SHA-256-Digest: Mg3mDz8+Jg+fpGfPb/0EN6RtCWb0M0xADL3u+5rpEr8=
+
+Name: assets/www/game/assets/previews/Dhar-Mandu.jpg
+SHA-256-Digest: Mg3mDz8+Jg+fpGfPb/0EN6RtCWb0M0xADL3u+5rpEr8=
+
+Name: assets/www/game/assets/previews/Dhar-Pithampur.jpg
+SHA-256-Digest: Mg3mDz8+Jg+fpGfPb/0EN6RtCWb0M0xADL3u+5rpEr8=
+
+Name: assets/www/game/assets/previews/Dhar-Thikri.jpg
+SHA-256-Digest: Mg3mDz8+Jg+fpGfPb/0EN6RtCWb0M0xADL3u+5rpEr8=
+
+Name: assets/www/game/assets/previews/Dhar-Ujjain.jpg
+SHA-256-Digest: Mg3mDz8+Jg+fpGfPb/0EN6RtCWb0M0xADL3u+5rpEr8=
+
+Name: assets/www/game/assets/previews/Dharampuri-Thikri.jpg
+SHA-256-Digest: 2yXHzKSVoWhiw1JJLQX2fkKPY3whPoMZ+/lrx09sKZ4=
+
+Name: assets/www/game/assets/previews/Gwalior-Bamor.jpg
+SHA-256-Digest: QTJbQ9NC+6uOw/8mViNnabla0fCjC2N+HN0IlOsSF34=
+
+Name: assets/www/game/assets/previews/Gwalior-Bhitarwar.jpg
+SHA-256-Digest: R4gETU9+fgOOKD2EY3slSsF3psnt/IRaHEjkoHgeeso=
+
+Name: assets/www/game/assets/previews/Gwalior-Kolaras.jpg
+SHA-256-Digest: R4gETU9+fgOOKD2EY3slSsF3psnt/IRaHEjkoHgeeso=
+
+Name: assets/www/game/assets/previews/Gwalior-Shivpuri.jpg
+SHA-256-Digest: 8AgeSzgZboG5nEt6ZnuhRnlGy0tKZ7vVgOTasYyhSGQ=
+
+Name: assets/www/game/assets/previews/Harda-Timarni.jpg
+SHA-256-Digest: hpHK5LLLqCbczTYFrO0RkM2Pid3+XrZ+cw+UdYCBvl4=
+
+Name: assets/www/game/assets/previews/Ichhawar-Bhopal.jpg
+SHA-256-Digest: T2gzZtnKOCVRuXJidiR39mchbUF/wkphdwiv9SrK6YM=
+
+Name: assets/www/game/assets/previews/Indore-Bhopal.jpg
+SHA-256-Digest: zJcMf6kFdubNYxXNQ8MPzpZJwqBUFhMwkEDsK0KjUr4=
+
+Name: assets/www/game/assets/previews/Indore-Dewas.jpg
+SHA-256-Digest: QN23OyjCg8koG/YxldjfXUjscp8HPd7xN+2RdtdmfRY=
+
+Name: assets/www/game/assets/previews/Indore-Dhar.jpg
+SHA-256-Digest: Z1gi8JDejFRRqof+vrpPtLwQuwa2gQZdDTsUJ/mrVRI=
+
+Name: assets/www/game/assets/previews/Indore-Manpur.jpg
+SHA-256-Digest: HT++tZl3S9hlTNFkYh9bbghEmcL5BdVswzuWSxKm1Wk=
+
+Name: assets/www/game/assets/previews/Indore-Mhow.jpg
+SHA-256-Digest: Z1gi8JDejFRRqof+vrpPtLwQuwa2gQZdDTsUJ/mrVRI=
+
+Name: assets/www/game/assets/previews/Indore-Sagar.jpg
+SHA-256-Digest: o5Gn0aWTCTqGoz+MZUv9/MJmNuM+F9dZ6h/RUT53m0U=
+
+Name: assets/www/game/assets/previews/Indore-Sanwer.jpg
+SHA-256-Digest: QN23OyjCg8koG/YxldjfXUjscp8HPd7xN+2RdtdmfRY=
+
+Name: assets/www/game/assets/previews/Indore-Simrol.jpg
+SHA-256-Digest: Z1gi8JDejFRRqof+vrpPtLwQuwa2gQZdDTsUJ/mrVRI=
+
+Name: assets/www/game/assets/previews/Indore-Thikri.jpg
+SHA-256-Digest: Vrp1VyvdySPpV3lC5tzvb9tVqDeqABWu8JdIGF5WLwI=
+
+Name: assets/www/game/assets/previews/Indore-Ujjain.jpg
+SHA-256-Digest: 9fAMK9L2mFDCYBuMMUHkSAAAxYV8bLkvtWfcsBMSCbY=
+
+Name: assets/www/game/assets/previews/Jabalpur-Bargi.jpg
+SHA-256-Digest: oa2fZ6f6x4dizL+XfVPI83/eXsiQODdLm/fzZjamQto=
+
+Name: assets/www/game/assets/previews/Jabalpur-Bhedaghat.jpg
+SHA-256-Digest: oa2fZ6f6x4dizL+XfVPI83/eXsiQODdLm/fzZjamQto=
+
+Name: assets/www/game/assets/previews/Jabalpur-Mandla.jpg
+SHA-256-Digest: qK1fcZqqSpTpuKHDcYaWVAAOBvfHyi9RLfXUN5LFU+w=
+
+Name: assets/www/game/assets/previews/Jabalpur-Patan.jpg
+SHA-256-Digest: oa2fZ6f6x4dizL+XfVPI83/eXsiQODdLm/fzZjamQto=
+
+Name: assets/www/game/assets/previews/Jhabua-Alirajpur.jpg
+SHA-256-Digest: ofCW/oZtWa2hmsRbzgT4HJAsKdBGgooo/XuIzM1EkP0=
+
+Name: assets/www/game/assets/previews/Jhabua-Bhabra.jpg
+SHA-256-Digest: a5PWclCZ5CIM0VGMwUXZuLO1bB9zvdMEe0iebba1lOI=
+
+Name: assets/www/game/assets/previews/Jhabua-Jobat.jpg
+SHA-256-Digest: a5PWclCZ5CIM0VGMwUXZuLO1bB9zvdMEe0iebba1lOI=
+
+Name: assets/www/game/assets/previews/Jobat-Alirajpur.jpg
+SHA-256-Digest: 9j9Gi5pUJf9pVR9AA22SSvKCY6wnG0+c9SkmCPMNR+I=
+
+Name: assets/www/game/assets/previews/Jobat-Bhabra.jpg
+SHA-256-Digest: 9j9Gi5pUJf9pVR9AA22SSvKCY6wnG0+c9SkmCPMNR+I=
+
+Name: assets/www/game/assets/previews/Jobat-Jhabua.jpg
+SHA-256-Digest: 9j9Gi5pUJf9pVR9AA22SSvKCY6wnG0+c9SkmCPMNR+I=
+
+Name: assets/www/game/assets/previews/Kasrawad-Maheshwar.jpg
+SHA-256-Digest: 3tXWLR3d0Qs2CbbHUd1AwP4hk3BsF016crb7ipm0QcE=
+
+Name: assets/www/game/assets/previews/Khalghat-Maheshwar.jpg
+SHA-256-Digest: LFTThoCiTKmVMZbgAygjFAVwYdFT0Kx/A7Y9RvkCUqE=
+
+Name: assets/www/game/assets/previews/Khalghat-Thikri.jpg
+SHA-256-Digest: LFTThoCiTKmVMZbgAygjFAVwYdFT0Kx/A7Y9RvkCUqE=
+
+Name: assets/www/game/assets/previews/Kolaras-Gwalior.jpg
+SHA-256-Digest: GhKS24o6f2ycja/o/MOicEnkX5nRjJG4CyVH5Z+to7s=
+
+Name: assets/www/game/assets/previews/Kolaras-Shivpuri.jpg
+SHA-256-Digest: GhKS24o6f2ycja/o/MOicEnkX5nRjJG4CyVH5Z+to7s=
+
+Name: assets/www/game/assets/previews/Maheshwar-Kasrawad.jpg
+SHA-256-Digest: D34/tF856qwsD/4bj67vZimhDNzBOVdAeePCNIdfIQg=
+
+Name: assets/www/game/assets/previews/Maheshwar-Khalghat.jpg
+SHA-256-Digest: gB9TNkaprwFSyJ5MyIwU6kK6ud4ZXa18J8J2xE/yPSc=
+
+Name: assets/www/game/assets/previews/Maheshwar-Mandu.jpg
+SHA-256-Digest: gB9TNkaprwFSyJ5MyIwU6kK6ud4ZXa18J8J2xE/yPSc=
+
+Name: assets/www/game/assets/previews/Maheshwar-Thikri.jpg
+SHA-256-Digest: gB9TNkaprwFSyJ5MyIwU6kK6ud4ZXa18J8J2xE/yPSc=
+
+Name: assets/www/game/assets/previews/Mandla-Bargi.jpg
+SHA-256-Digest: Qzvr/AzKZj3ymdcML1Ber61/AWV/RLQHLzjx1VPG8sU=
+
+Name: assets/www/game/assets/previews/Mandla-Bhedaghat.jpg
+SHA-256-Digest: Qzvr/AzKZj3ymdcML1Ber61/AWV/RLQHLzjx1VPG8sU=
+
+Name: assets/www/game/assets/previews/Mandla-Jabalpur.jpg
+SHA-256-Digest: kSTaY7yO89DjKWAqvnlSzwXfNKv59LzjqmUlBRxS1wk=
+
+Name: assets/www/game/assets/previews/Mandu-Dhar.jpg
+SHA-256-Digest: pSHzv7Fv0fR9cJrviyYonQ9hiG6cz35CFP9OVzJ7kSk=
+
+Name: assets/www/game/assets/previews/Mandu-Maheshwar.jpg
+SHA-256-Digest: NkITpvLjrc6XkLOYOf9EFphucKN9z39gsywvXNVUi2c=
+
+Name: assets/www/game/assets/previews/Mandu-Manpur.jpg
+SHA-256-Digest: NkITpvLjrc6XkLOYOf9EFphucKN9z39gsywvXNVUi2c=
+
+Name: assets/www/game/assets/previews/Mandu-Thikri.jpg
+SHA-256-Digest: NkITpvLjrc6XkLOYOf9EFphucKN9z39gsywvXNVUi2c=
+
+Name: assets/www/game/assets/previews/Manpur-Indore.jpg
+SHA-256-Digest: 7mbOzw76Cb66e8rTvMVHiCDGwW5dm6ZoG3x7hTglQz8=
+
+Name: assets/www/game/assets/previews/Manpur-Mandu.jpg
+SHA-256-Digest: 7mbOzw76Cb66e8rTvMVHiCDGwW5dm6ZoG3x7hTglQz8=
+
+Name: assets/www/game/assets/previews/Manpur-Rau.jpg
+SHA-256-Digest: 7mbOzw76Cb66e8rTvMVHiCDGwW5dm6ZoG3x7hTglQz8=
+
+Name: assets/www/game/assets/previews/Manpur-Thikri.jpg
+SHA-256-Digest: 4Ii3A+mxStgsnLMUdW8Ucw81+09hxQgGV1/vM8rPsdA=
+
+Name: assets/www/game/assets/previews/Mhow-Indore.jpg
+SHA-256-Digest: z7tlI3d70xrU82cry9gQBWvvMUAwisW82zbwqQ3aMO4=
+
+Name: assets/www/game/assets/previews/Mhow-Rau.jpg
+SHA-256-Digest: mv1EqI3gYGDtp0lql/1TSrRtv1MmmjoJ407E+yfNxT0=
+
+Name: assets/www/game/assets/previews/Patan-Jabalpur.jpg
+SHA-256-Digest: QXwnjGpAqYFpgjxyUWFQffjUFUsTGFFgoiLvUsqJQKE=
+
+Name: assets/www/game/assets/previews/Pithampur-Dhar.jpg
+SHA-256-Digest: GcwVpUf8GoLBtEdlG3iu3I83hmRwE4my5Xs0VCVBjKg=
+
+Name: assets/www/game/assets/previews/Pithampur-Rau.jpg
+SHA-256-Digest: GcwVpUf8GoLBtEdlG3iu3I83hmRwE4my5Xs0VCVBjKg=
+
+Name: assets/www/game/assets/previews/Rahatgarh-Sagar.jpg
+SHA-256-Digest: Oeu9XEGz9P+ZgoopsVzmu0T7NjsFYi1Ldhq2+UQkXk4=
+
+Name: assets/www/game/assets/previews/Raisen-Bhopal.jpg
+SHA-256-Digest: SLAWMjNIj6AB3vDRpfOmQTDqr2RxwMVTGoXI6GgTYqU=
+
+Name: assets/www/game/assets/previews/Rau-Dewas.jpg
+SHA-256-Digest: wB/3h2k5YdpOVU3h5Yn5yKGT1YLUyMGN/L4+9ctm9Qg=
+
+Name: assets/www/game/assets/previews/Rau-Manpur.jpg
+SHA-256-Digest: FockSB7UuwjXLe2HtOW8J8J7iIO/5hXPY25eJrYj26E=
+
+Name: assets/www/game/assets/previews/Rau-Mhow.jpg
+SHA-256-Digest: FockSB7UuwjXLe2HtOW8J8J7iIO/5hXPY25eJrYj26E=
+
+Name: assets/www/game/assets/previews/Rau-Pithampur.jpg
+SHA-256-Digest: wB/3h2k5YdpOVU3h5Yn5yKGT1YLUyMGN/L4+9ctm9Qg=
+
+Name: assets/www/game/assets/previews/Rewa-Satna.jpg
+SHA-256-Digest: aLWugoX1PU65YTBZlP0KMfb+/Zyo8Hfh8mdIu7uOzbc=
+
+Name: assets/www/game/assets/previews/Rewa-Unchehara.jpg
+SHA-256-Digest: 1YBuTQ/BrZBHjohHQw/wPWSQjO2AU4Xm0Vrh3CxPBa4=
+
+Name: assets/www/game/assets/previews/Sagar-Begumganj.jpg
+SHA-256-Digest: 2KLp0xR3aCiSyuqqDCf3EJZzuDToBF6ii1+J1e1Csvc=
+
+Name: assets/www/game/assets/previews/Sagar-Bhopal.jpg
+SHA-256-Digest: zI3ILTSLtS9+SVYLbUHf8qQGE6KCbeeb+2d+McpHGQQ=
+
+Name: assets/www/game/assets/previews/Sagar-Indore.jpg
+SHA-256-Digest: QujoZ7NhkpA5lbaBQPLjKwKaIDrEyjuJYei68pn5lGY=
+
+Name: assets/www/game/assets/previews/Sagar-Rahatgarh.jpg
+SHA-256-Digest: 2KLp0xR3aCiSyuqqDCf3EJZzuDToBF6ii1+J1e1Csvc=
+
+Name: assets/www/game/assets/previews/Sagar-Vidisha.jpg
+SHA-256-Digest: 2KLp0xR3aCiSyuqqDCf3EJZzuDToBF6ii1+J1e1Csvc=
+
+Name: assets/www/game/assets/previews/Sanchi-Bhopal.jpg
+SHA-256-Digest: oYx3aVg+3MwozKDwYodhilvq2VM/0d0bCNQvHNdFxZQ=
+
+Name: assets/www/game/assets/previews/Sanchi-Vidisha.jpg
+SHA-256-Digest: oYx3aVg+3MwozKDwYodhilvq2VM/0d0bCNQvHNdFxZQ=
+
+Name: assets/www/game/assets/previews/Sanwer-Indore.jpg
+SHA-256-Digest: y6X4qf8uYKPWAPgRypJB6P+FntS1JmHka6ucWP80HZI=
+
+Name: assets/www/game/assets/previews/Sanwer-Ujjain.jpg
+SHA-256-Digest: y6X4qf8uYKPWAPgRypJB6P+FntS1JmHka6ucWP80HZI=
+
+Name: assets/www/game/assets/previews/Satna-Rewa.jpg
+SHA-256-Digest: xt0dX7imPhiKL32IiCJmKGFvUf+QvYqa3H8aGz9agY0=
+
+Name: assets/www/game/assets/previews/Satna-Unchehara.jpg
+SHA-256-Digest: WewIlVosO9NMymYonLYrODuVmxfLajcyplVD+3mObto=
+
+Name: assets/www/game/assets/previews/Sehore-Ashta.jpg
+SHA-256-Digest: UjMyv6jOqnuoMSHVtXVKYVrUB0pSvwkY1vOygNmACW4=
+
+Name: assets/www/game/assets/previews/Sehore-Bhopal.jpg
+SHA-256-Digest: UjMyv6jOqnuoMSHVtXVKYVrUB0pSvwkY1vOygNmACW4=
+
+Name: assets/www/game/assets/previews/Sehore-Dewas.jpg
+SHA-256-Digest: UjMyv6jOqnuoMSHVtXVKYVrUB0pSvwkY1vOygNmACW4=
+
+Name: assets/www/game/assets/previews/Shivpuri-Bhitarwar.jpg
+SHA-256-Digest: GEpjZgTTtUDbmTYC/zb8jgB+859MBxDmH2XDfe1f89c=
+
+Name: assets/www/game/assets/previews/Shivpuri-Gwalior.jpg
+SHA-256-Digest: dp2TMjdki0rh3zJATID9Q7GnjUe99o636Y/wEpR0VEg=
+
+Name: assets/www/game/assets/previews/Shivpuri-Kolaras.jpg
+SHA-256-Digest: GEpjZgTTtUDbmTYC/zb8jgB+859MBxDmH2XDfe1f89c=
+
+Name: assets/www/game/assets/previews/Simrol-Indore.jpg
+SHA-256-Digest: dDKlXMAhsUOj/fMlHiVR/yFz2c/U7VGTWRJjuYucZIc=
+
+Name: assets/www/game/assets/previews/Sonkatch-Dewas.jpg
+SHA-256-Digest: HIOIyfELKXTn4fjPG8QRlebriXDirdUHi2o6FM/7qvE=
+
+Name: assets/www/game/assets/previews/Thikri-Bhopal.jpg
+SHA-256-Digest: JSKnjSLlfF/Nlz6fG0Q6Zl42f6anQXzc+1Ok9atFzR4=
+
+Name: assets/www/game/assets/previews/Thikri-Dewas.jpg
+SHA-256-Digest: waYxqSR1gyqVNIo05m3jrnTdueD0ww/YkZ1bg+wMVbk=
+
+Name: assets/www/game/assets/previews/Thikri-Dhar.jpg
+SHA-256-Digest: 2DTEGp7V8uvDY7FcMUOxNROMT79T0Dps5wHvksaxZS0=
+
+Name: assets/www/game/assets/previews/Thikri-Dharampuri.jpg
+SHA-256-Digest: V+NMZzFXgulcuPzhkkPs7nBkvltMXs5isSVGHztpFSg=
+
+Name: assets/www/game/assets/previews/Thikri-Indore.jpg
+SHA-256-Digest: ZkGVIyhIoqJHAFdNcfCGl4AWfB1fZCLR0v1gHJ/3UfY=
+
+Name: assets/www/game/assets/previews/Thikri-Khalghat.jpg
+SHA-256-Digest: 6HHJBu9e/efriDQwEDvUuksQk+J2XyDT9t1cohSaJXo=
+
+Name: assets/www/game/assets/previews/Thikri-Maheshwar.jpg
+SHA-256-Digest: RZgJfc0KJLJrfgynqjQIu+yvKH3TZfxDZmIQJJvxgmI=
+
+Name: assets/www/game/assets/previews/Thikri-Mandu.jpg
+SHA-256-Digest: RGW+DcfRfEW4GvPZFQM1YNRQZTEkqnuZFS5JpjGqxSo=
+
+Name: assets/www/game/assets/previews/Thikri-Manpur.jpg
+SHA-256-Digest: V+NMZzFXgulcuPzhkkPs7nBkvltMXs5isSVGHztpFSg=
+
+Name: assets/www/game/assets/previews/Thikri-Ujjain.jpg
+SHA-256-Digest: mlj45t8K/09DHbiLA5fyQ61c8dZvbNfrgQMMjQwqqf0=
+
+Name: assets/www/game/assets/previews/Timarni-Harda.jpg
+SHA-256-Digest: BLIJb0M3Trd6PqMG0aIttdlE6OAcuIRKX/pJ4IrDdjA=
+
+Name: assets/www/game/assets/previews/Ujjain-Bhopal.jpg
+SHA-256-Digest: vbE9N9rp7n+71Or+BibVbJjny9+LH+HvawV8MtsjUKw=
+
+Name: assets/www/game/assets/previews/Ujjain-Dewas.jpg
+SHA-256-Digest: 8Mc5vBEzPOhCvy6iZcSB3FSijl6YBugKO4cIsGRtYpA=
+
+Name: assets/www/game/assets/previews/Ujjain-Dhar.jpg
+SHA-256-Digest: kD842AL0ZiBBnLui+WAMEXNnBpNSePslRtOP/b1wGJ8=
+
+Name: assets/www/game/assets/previews/Ujjain-Indore.jpg
+SHA-256-Digest: QEAUw5DB68IzeoDPq1cEl2eaEh2KEcg4Ro9hQqhJpcU=
+
+Name: assets/www/game/assets/previews/Ujjain-Sanwer.jpg
+SHA-256-Digest: 8Mc5vBEzPOhCvy6iZcSB3FSijl6YBugKO4cIsGRtYpA=
+
+Name: assets/www/game/assets/previews/Ujjain-Thikri.jpg
+SHA-256-Digest: 8Mc5vBEzPOhCvy6iZcSB3FSijl6YBugKO4cIsGRtYpA=
+
+Name: assets/www/game/assets/previews/Unchehara-Rewa.jpg
+SHA-256-Digest: uLGhoLSVJM+9+UoVF5uNAKnLylJqvh5LMvd0THyXL/s=
+
+Name: assets/www/game/assets/previews/Unchehara-Satna.jpg
+SHA-256-Digest: uLGhoLSVJM+9+UoVF5uNAKnLylJqvh5LMvd0THyXL/s=
+
+Name: assets/www/game/assets/previews/Vidisha-Bhopal.jpg
+SHA-256-Digest: us2req/HshSYvtM4XBVM4ytMbwHGuVjRNZljUsYijXI=
+
+Name: assets/www/game/assets/previews/Vidisha-Sagar.jpg
+SHA-256-Digest: us2req/HshSYvtM4XBVM4ytMbwHGuVjRNZljUsYijXI=
+
+Name: assets/www/game/assets/previews/Vidisha-Sanchi.jpg
+SHA-256-Digest: us2req/HshSYvtM4XBVM4ytMbwHGuVjRNZljUsYijXI=
+
+Name: assets/www/game/assets/seated.webp
+SHA-256-Digest: ZEMt0uFHdOAyxPDq4ecodIhV22MZEfsFE+LHSknn28M=
+
+Name: assets/www/game/assets/sky/cloud_layers_1k.hdr
+SHA-256-Digest: Lp7NxVG9COceBbUmuk3v4GZNMVBwAn5y7alLL/saJlU=
+
+Name: assets/www/game/assets/slavia.jpg
+SHA-256-Digest: k/8VCxe+tPfsL6hBr3ntD36HsEuKhpNyYKZqTDju9M4=
+
+Name: assets/www/game/assets/surfaces/brown_mud_dry_diff_2k.jpg
+SHA-256-Digest: X1Z/YafhORAUQaEgnpwXSk+S3OSJsouxaPa/0MoH5BE=
+
+Name: assets/www/game/assets/surfaces/brown_mud_dry_nor_gl_2k.jpg
+SHA-256-Digest: ssxGuEl/HEoenNUYgxdbGuHE64hixVNXPvtBygpAiLw=
+
+Name: assets/www/game/assets/surfaces/brown_mud_dry_rough_2k.jpg
+SHA-256-Digest: 9AOOhKSzubfvqV1j1mu9yift3bLem0lghM8UCxjXWSM=
+
+Name: assets/www/game/assets/surfaces/concrete_wall_004_diff_2k.jpg
+SHA-256-Digest: 8NIGDj71A6ZFjtlMktBZ15S+OLVrOjll4ROSKllH7jk=
+
+Name: assets/www/game/assets/surfaces/concrete_wall_004_nor_gl_2k.jpg
+SHA-256-Digest: yN+Se0kj2r1+okPwvUl3E87v1DuIIO4MLaBbiVHkyoA=
+
+Name: assets/www/game/assets/surfaces/concrete_wall_004_rough_2k.jpg
+SHA-256-Digest: SR7jL7KpQfYn39ncPF9G2iw7lBo7oaxpiqLqCwvew7Y=
+
+Name: assets/www/game/assets/surfaces/fabric_pattern_07_nor_gl_1k.jpg
+SHA-256-Digest: 9pVbverZ8CPyNX9viAjtSWJ9EIgs0qPLa1pazhVavEU=
+
+Name: assets/www/game/assets/surfaces/fabric_pattern_07_rough_1k.jpg
+SHA-256-Digest: PZCsQLXDKhVknMhSW37u0TPqRrY6Dj6uXjSRHVyWfjo=
+
+Name: assets/www/game/assets/surfaces/gravel_ground_01_diff_2k.jpg
+SHA-256-Digest: tibBYwEgi2frqXatcYYNmP1v6CrhyH2dJ2kucMEInNI=
+
+Name: assets/www/game/assets/surfaces/gravel_ground_01_nor_gl_2k.jpg
+SHA-256-Digest: Vx6xaxWOuFgatTSFeaJvQsPHEVNpQfNHB0eV55r+Yyk=
+
+Name: assets/www/game/assets/surfaces/gravel_ground_01_rough_2k.jpg
+SHA-256-Digest: GNAhTwtbkW0kOaJO7zKsgldPP8NNG+8C/JKr+/PWn84=
+
+Name: assets/www/game/assets/surfaces/leather_red_02_nor_gl_1k.jpg
+SHA-256-Digest: 0AV82+5b5iI7NfCkY0QUBBRPza5pn2n/YQ7sTYbUiXA=
+
+Name: assets/www/game/assets/surfaces/leather_red_02_rough_1k.jpg
+SHA-256-Digest: 3TuGCpUQpE/YV8BODIzGPqH5RMJavpvcv4RMxKIsiNg=
+
+Name: assets/www/game/assets/surfaces/painted_plaster_wall_diff_1k.jpg
+SHA-256-Digest: RAMQ8FrwifLJM1MWdXNAPLw/gFlIIDI3tdJkMe654Zw=
+
+Name: assets/www/game/assets/surfaces/painted_plaster_wall_nor_gl_1k.j
+ pg
+SHA-256-Digest: jrAWR9Em61NB4sMlghrUjIyhE0nb71NEfJVCLF2RzJ0=
+
+Name: assets/www/game/assets/surfaces/painted_plaster_wall_rough_1k.jp
+ g
+SHA-256-Digest: 4FZMKXsiqxz07wKoIVe4TOO5LrT9SdnGS3JWqLMAr4I=
+
+Name: assets/www/game/assets/surfaces/rocky_terrain_02_diff_2k.jpg
+SHA-256-Digest: mwQv4GGP+8NlBZJFbX2NJlupoctc6AL18dhrfueVCKE=
+
+Name: assets/www/game/assets/surfaces/rocky_terrain_02_nor_gl_2k.jpg
+SHA-256-Digest: VW7ZAxgKlDGyU/wcM0x2ncRhXFwPTvHO3yBTOuhAnOg=
+
+Name: assets/www/game/assets/surfaces/rocky_terrain_02_rough_2k.jpg
+SHA-256-Digest: ifPHueRnFgqCHLrDKh/f118Ty4fJ3usiCZ0WZ3pxESY=
+
+Name: assets/www/game/assets/surfaces/weathered_brown_planks_diff_1k.j
+ pg
+SHA-256-Digest: lIM/7aROAlqROfe1cj6oTk8CWNO1STmnnhATwTMIXik=
+
+Name: assets/www/game/assets/surfaces/weathered_brown_planks_nor_gl_1k
+ .jpg
+SHA-256-Digest: jTjwLxIcDljq7cGc1mj66iE4GuP/TVMyzZDedeZoM5M=
+
+Name: assets/www/game/assets/surfaces/weathered_brown_planks_rough_1k.
+ jpg
+SHA-256-Digest: uAxFlp2CmcpfId6WnwJpE4pePnjlH8kRr4CWg9mcW8k=
+
+Name: assets/www/game/assets/surfaces/worn_asphalt_diff_2k.jpg
+SHA-256-Digest: gxPT+NJVFdbvC+WdRhzesP60hGlOrjhXEez2iMCvpN4=
+
+Name: assets/www/game/assets/surfaces/worn_asphalt_nor_gl_2k.jpg
+SHA-256-Digest: EU2zOR59dMA3WLBsivKQGiyTks9Ms356ijJUoyNc5j4=
+
+Name: assets/www/game/assets/surfaces/worn_asphalt_rough_2k.jpg
+SHA-256-Digest: cVcsTX87TzO9RfKyU2i4UxAeWMhcgmpxCbq4UeuEemo=
+
+Name: assets/www/game/bootstrap.js
+SHA-256-Digest: o5JAsx+9vvK/aLL5U42xP/+7iTI55M1Qktoq6h5RjQU=
+
+Name: assets/www/game/career9.css
+SHA-256-Digest: 9JsVGNl43YOKgTQ3F0a27FbgIzmBmTDPv7HAQGnKTqM=
+
+Name: assets/www/game/corridor7.js
+SHA-256-Digest: 1hMuPgbaJIO8OCa9icjq+mGLXuKxmoO0susyptnF2eI=
+
+Name: assets/www/game/decode7.js
+SHA-256-Digest: HL4+JM9uS4o5AlxQMbdve1KoIyKERzc+IDpyPHP3jdU=
+
+Name: assets/www/game/depot9.css
+SHA-256-Digest: jmG6c1goTEcvQTMXy8ZWaYs0W4VIIJ4Q4RnKqfRNo2k=
+
+Name: assets/www/game/drive-4da445980166.css
+SHA-256-Digest: TaRFmAFmFG5tvZzrcb4K3f2Cbr1eyZ5OhlQU2PqrBt8=
+
+Name: assets/www/game/edition.css
+SHA-256-Digest: 4HV9E3hXM0p7oJCRaOLebtXWlu0Np39i9AmOWx6bIAk=
+
+Name: assets/www/game/index.html
+SHA-256-Digest: 4ZBu9APohlKH8qO9pBqpVAoPUJ3WEfp1aPSDKCJZfgU=
+
+Name: assets/www/game/jobs11.css
+SHA-256-Digest: wn5KmRhEeIC5L3olq0LBHgDmZFmQhBhI+PiJ3MBUwyI=
+
+Name: assets/www/game/links15.js
+SHA-256-Digest: 6mGETy5tQ9hphl20GSbweSAvfUdOo/gXkXux+/X92IA=
+
+Name: assets/www/game/mapCoverage.js
+SHA-256-Digest: VTJZTQbixnuICvgI5WBKHj+WacfaUAek8OYb+ITTdSE=
+
+Name: assets/www/game/mobile28.css
+SHA-256-Digest: 5f48oRNdSjbDF3seaCqcdKCrCKeC367wZyaqS1FJi4Y=
+
+Name: assets/www/game/packReturns.js
+SHA-256-Digest: xUe+BORqPfjJP2kyd3vJgSPNWckZ/tEuALI9+Jwc7V8=
+
+Name: assets/www/game/part-55BTVZLV.js
+SHA-256-Digest: YcCDL4eqsR9I0USfuJ4qgRCp02TBaEGg88XF67D6CK0=
+
+Name: assets/www/game/part-AEFDXGHN.js
+SHA-256-Digest: 3/S8N9pLUZIUKshB0AQ70LR/I9wFa8+OmA4skCwD4So=
+
+Name: assets/www/game/part-EKGEYGFX.js
+SHA-256-Digest: QlvknAX2N2SfPFyQrm6vqhvIR/ulPW6xbzIYmYjEBmQ=
+
+Name: assets/www/game/part-FVALZRY2.js
+SHA-256-Digest: HbJo3dtmer6Q4qD9zwwnMOT3wdl4kmVgtX3ooornPpU=
+
+Name: assets/www/game/part-G4VU7ZBI.js
+SHA-256-Digest: 7baTyH1Ex/RGgcRZkFBPxNVa8DfdzNytOGYmwCYeAwg=
+
+Name: assets/www/game/part-IOCS4JDM.js
+SHA-256-Digest: JvGnEsPsyg4l8+vIXvK6W6P585x1o3SyzUXqqYuH6bo=
+
+Name: assets/www/game/part-JABLRXF6.js
+SHA-256-Digest: dshMYp1UkxhAxPjS4khbWlZX7fhlROAk3cjkUpLw1MI=
+
+Name: assets/www/game/part-LDV3RHTD.js
+SHA-256-Digest: bOWz9bEVj17NkroJ82yLAnQYC7qIJlDTFaCdfuUU3fw=
+
+Name: assets/www/game/part-M4A6PUDW.js
+SHA-256-Digest: YRH43q6rhbs0rTVxT1/O5QGPHwNAbFmyl9isiQ3DFFc=
+
+Name: assets/www/game/part-S4QT535T.js
+SHA-256-Digest: XWr5kAn4pdlYrv3XRiVkQ4i7zCSb5M03cKC9XJPNV94=
+
+Name: assets/www/game/part-YCZOCIXU.js
+SHA-256-Digest: vEvwc/gZcaVeyh7G3LCm6wZdyQkR2LZn0gCYlCcRsXs=
+
+Name: assets/www/game/part-YIOT3BGQ.js
+SHA-256-Digest: m4gJcZhw2HxnGZzKKsMTTREFqBDk0Ncug4nk16Gzamg=
+
+Name: assets/www/game/part-ZGXJBP2U.js
+SHA-256-Digest: Lp5BZGkWzh4bHFrdfdaGLJImf1lgc3eVpHchLKYR2Jk=
+
+Name: assets/www/game/placesData9.js
+SHA-256-Digest: 1YwYagipb2i7NyJirOkRohqEVDxj+FODhcNzFr19JYw=
+
+Name: assets/www/game/placesPlots9.js
+SHA-256-Digest: EiOKF648HCLJDhgKOaQdFZsL6bEpO14+y7gl2PUzAqw=
+
+Name: assets/www/game/services15.js
+SHA-256-Digest: zKqUnSFcyONyfSvJRagC1aalVkbrRR7cjGAZHuQMVmU=
+
+Name: assets/www/game/shift81.css
+SHA-256-Digest: DkBRrRH4NRnU07SLuXd0i6drHzrJaWuRSPtmVCQio+M=
+
+Name: assets/www/game/stops9.css
+SHA-256-Digest: 3ojH8x/auOsWfMzRQpmU4SkXvM/h7ER/GXF+t+FR8ek=
+
+Name: assets/www/game/style.css
+SHA-256-Digest: uv99N/ugW2pcrx9wAS+whZbNXD9PlMM9rXWsGKewidg=
+
+Name: assets/www/game/tour12.css
+SHA-256-Digest: 7DJzCqpGC7MebQw4o9lAiGSoBEHOIGyRR/40otwYMMM=
+
+Name: assets/www/guide.js
+SHA-256-Digest: wrxkNf92vzijH/je/nrKpd+lVjiPJscb8jiTp5GC704=
+
+Name: assets/www/icon.svg
+SHA-256-Digest: 2je2463qjnn5r00VVV+rVzL4BlJrxNOur14/MkBD0aQ=
+
+Name: assets/www/icon180.png
+SHA-256-Digest: oodII3bYSYgOQ3F2cjDZoE2Hz0hn6LHhVdZ6C0MB3tk=
+
+Name: assets/www/icon192.png
+SHA-256-Digest: iHNXni96PS23hR0jotN4utDO8vERpm2bakpdwMtATCQ=
+
+Name: assets/www/icon512.png
+SHA-256-Digest: 2RhgnCFkZwmSofNhYGP1ds34HtDQXcmsZzpL4XtbeiE=
+
+Name: assets/www/index.html
+SHA-256-Digest: 36jI0xLLZUOzRusqjMkv1ZmUEaeA1JrXHxIWCLj7NyM=
+
+Name: assets/www/logo.svg
+SHA-256-Digest: Iu188Dn1rIxRJYQnRbWqIgKz2RzUmU/CLZO1ZHYEbQQ=
+
+Name: assets/www/main.css
+SHA-256-Digest: 74qb1yu1J/uqArOooInKEYM2SCCWRIJJYYBtMQaAX/4=
+
+Name: assets/www/main.js
+SHA-256-Digest: RrtlyZdOqVB5SHGsHGwPbn5BREt0koBBY8adikRhQJk=
+
+Name: assets/www/manifest.json
+SHA-256-Digest: fzyVvoypAg4FlzNPaTZ8Z5EwtcumYejM24SCgOzWLtU=
+
+Name: assets/www/media/chambal.webp
+SHA-256-Digest: 9WWjscC4idC/ielYOzBUKBpuH5+UTjd+foRrt0CLkZg=
+
+Name: assets/www/media/day.webp
+SHA-256-Digest: UQLE9hOS5vwJUJKwCqMO0CELc5/xGiEuriZ8lHvv1oo=
+
+Name: assets/www/media/drive.mp4
+SHA-256-Digest: DduBWnROhlYEs9fMp9SJE2k9W+W/HPQtJsjDy+S57BM=
+
+Name: assets/www/media/falcon.webp
+SHA-256-Digest: xNYef0MHUmUIEuB3JSHcuj841KxYZKFQpIqo3wgLQHU=
+
+Name: assets/www/media/hero.webp
+SHA-256-Digest: GwHlA+08ORM7S9wzaBQF1UmHTsBepN8RR9NUqEzsnGU=
+
+Name: assets/www/media/lead.webp
+SHA-256-Digest: OWZUc5T9PGw++sSGe1NCD2wkTa7/Wp7UlvYB0WjjeL8=
+
+Name: assets/www/media/maikalBus.webp
+SHA-256-Digest: +xwq6mWoOeNXvmOlThOHvYBWMa6aipSy5jddv79I1Xk=
+
+Name: assets/www/media/narmada.webp
+SHA-256-Digest: 0+5hNdWbMm6hjT//NSQCvzsJ+c16yqgfiLHIbNqjjIU=
+
+Name: assets/www/media/phone-qr.svg
+SHA-256-Digest: vQvDzCvo+iBa4cYYS6UO2AvB46dK+YRRdWNK+okzVMg=
+
+Name: assets/www/media/preview.jpg
+SHA-256-Digest: +nQzuGWXyvz+hkItBvTHIG7Ret+jETk7ALcOx41ydzQ=
+
+Name: assets/www/media/preview28.jpg
+SHA-256-Digest: 3QHJD+Lhy+TeXEL1BDNomrlY9YCWW5mREWDk8ELxvz4=
+
+Name: assets/www/media/raj.webp
+SHA-256-Digest: +QaI4kjLvhAwYKQrof6TGcVNt5MFdtPuI1iiv334iJc=
+
+Name: assets/www/media/regional.webp
+SHA-256-Digest: yK8pSX3S9Xt0BvkUl8Q8EyIsN5QnEGtwhmVLtmjIxro=
+
+Name: assets/www/media/regional23.webp
+SHA-256-Digest: JKscrDOIwfJGScjOdvhFny2yY10PlbSaF5psC8cEfHQ=
+
+Name: assets/www/media/regional28.webp
+SHA-256-Digest: 1tjp5yNQIovWoESuPBiO9g3Qwo6VG8Ge/MUl0rlUUwo=
+
+Name: assets/www/media/regional39.webp
+SHA-256-Digest: g8Rv5nPguwRpqGIoG6qcdF+kkapYJh3g5ptQfkbYiFo=
+
+Name: assets/www/media/siddhi.webp
+SHA-256-Digest: SYXWiEp+zASHM1/LzxsrInoYbM+0+w5uhZJMcAWE9Ug=
+
+Name: assets/www/media/sun.webp
+SHA-256-Digest: ssx5Z8sz8wMjWYLdYk+er/OwT1FlrD/w5fkM07oq++s=
+
+Name: assets/www/media/town.webp
+SHA-256-Digest: qzpQ2Y88zhBi70+BYP5Bq8t45VCFXhGtmgQYMQshGcg=
+
+Name: assets/www/media/vindhya.webp
+SHA-256-Digest: iJ7uU/TmbzkAfz6rUuZNO1lR6Rs5wBFCNXbFC42WUHM=
+
+Name: assets/www/media/volvo.webp
+SHA-256-Digest: K+HL4l0YO939ETmh7NSLFGex4L6dXNexVqsDOwa056s=
+
+Name: classes.dex
+SHA-256-Digest: lvwEeQ5nSANAGBzDxB86B3MlvwcE6JXZvRF7i+G1bn0=
+
+Name: res/drawable-nodpi-v4/launcher.png
+SHA-256-Digest: aEkrnzyDOAbOMZKJoEhB9gzClh6Dd9vAa+0KINSY+so=
+
+Name: res/drawable-nodpi-v4/launcher_back.png
+SHA-256-Digest: 6GJI3TenSA34/0eZCHQxKX+inqjyH1Ys83KiEUU6z+s=
+
+Name: res/mipmap-anydpi-v26/bus.xml
+SHA-256-Digest: 26AtWPlBKgeGSkUwkBhnMJDZFPDcPdPJEdl+OCJwqq8=
+
+Name: res/mipmap-nodpi-v4/bus.png
+SHA-256-Digest: aBptRADbFX0WcCQZbrAizRWvTW8ZrSXJdQFIkwhhwm4=
+
+Name: resources.arsc
+SHA-256-Digest: HPTfj/eTwUNdXkzZbGTTWc1hju6r0g2N9vo5CSWo//A=
+

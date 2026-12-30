@@ -1,0 +1,397 @@
+<!doctype html>
+<html lang="en"><head><script src="/android/rebrand.js?v=3"></script><script src="/android/device.js?v=4"></script><script src="/android/documents.js"></script><script src="/android/voice.js"></script><script src="/android/lifecycle.js"></script><meta charset="utf-8"><meta name="referrer" content="strict-origin-when-cross-origin"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover"><title>VP Bus Simulator 2027 · Drive</title><link rel="manifest" href="../manifest.json"><link rel="apple-touch-icon" href="../icon180.png">
+<link rel="icon" href="../icon.svg"><link rel="stylesheet" href="drive-4da445980166.css"><link rel="modulepreload" href="bootstrap.js?v=44.0"><link rel="modulepreload" href="part-LDV3RHTD.js?v=44"><link rel="modulepreload" href="part-JABLRXF6.js?v=44"><link rel="modulepreload" href="part-IOCS4JDM.js?v=44"><link rel="modulepreload" href="part-FVALZRY2.js?v=44"><link rel="modulepreload" href="part-YCZOCIXU.js?v=44"><link rel="modulepreload" href="part-S4QT535T.js?v=44"><link rel="modulepreload" href="part-EKGEYGFX.js?v=44"><link rel="modulepreload" href="part-M4A6PUDW.js?v=44"><link rel="modulepreload" href="part-YIOT3BGQ.js?v=44"><link rel="modulepreload" href="part-AEFDXGHN.js?v=44"><link rel="modulepreload" href="part-ZGXJBP2U.js?v=44"><link rel="modulepreload" href="part-G4VU7ZBI.js?v=44"><link rel="stylesheet" href="/android/device.css"><link rel="stylesheet" href="/android/bluepeak-ui.css?v=6"><script src="/android/bluepeak-ui.js?v=6" defer></script></head>
+<body>
+<div id="deck29" aria-hidden="true"></div><canvas id="game" aria-label="3D driving simulator"></canvas>
+<canvas id="showroom" tabindex="-1" aria-label="Garage. Use left or right to browse, Enter to drive, Escape to return." hidden></canvas>
+<canvas id="motion" style="position:absolute;inset:0;width:100%;height:100%;pointer-events:none;opacity:0"></canvas>
+<output id="pointer8" hidden></output><div id="hud"><div id="console28" class="mobile28">
+ <div id="instrument28"><b id="speed28">0</b><small>km/h</small><strong id="gear28">D</strong></div>
+ <button id="phoneTrip28" aria-pressed="false" title="Show or hide the route map"><span id="call28"></span><small id="meters28"></small></button>
+</div>
+<div id="strip28" class="mobile28">
+ <button id="seat28" aria-label="Switch between driver and chase views"><svg viewBox="0 0 24 24"><path d="M4 7h4l2-3h4l2 3h4q2 0 2 2v9q0 2-2 2H4q-2 0-2-2V9q0-2 2-2Z"/><circle cx="12" cy="13" r="4"/></svg></button>
+ <button id="help28" aria-label="Driving help and recovery">?</button>
+ <button id="pause29" aria-label="Pause game"><svg viewBox="0 0 24 24" stroke-width="4"><path d="M8 5v14M16 5v14"/></svg></button>
+</div>
+<button id="tip28" class="mobile28" aria-live="polite" hidden></button><div id="guide38" role="status" hidden><b id="guideStep38"></b><span><strong id="guideText38"></strong><small id="guideHow38"></small></span><button type="button" id="guideSkip38">Skip</button></div><canvas id="swing11" width="408" height="346" aria-label="Estimated body path and mapped road margins" hidden></canvas><button type="button" id="coachHint9" hidden></button><output id="imperial9" hidden></output><output id="caption11" hidden aria-live="polite"></output><output id="rivalGap39" hidden></output><button id="break81" hidden></button><canvas id="panel"></canvas>
+<div id="route" class="glass">
+<div id="line"><i data-icon="bus"></i><b id="service">Indore → Bhopal</b><span><i data-icon="people"></i> <b id="count">32</b></span></div>
+<div class="routeBody"><div id="turn"><i data-icon="ahead"></i></div><div><small id="nextLabel">NEXT STOP</small><strong id="next">Dewas</strong></div><div id="distance">1.7 <em>km</em></div></div>
+<div id="progress"><div></div></div>
+</div>
+<div id="tools"><button class="glass" data-act="tab" id="fleetButton" title="Garage (Tab)"><i data-icon="bus"></i><span id="activeName8">Garage</span></button><button id="touch8" title="Touch driving controls" aria-label="Touch driving controls"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M8 16V6a2 2 0 0 1 4 0v6l1.8-1.2a1.7 1.7 0 0 1 2.2.4l3.5 2.2c1 .65 1 2 .8 3L19 22H9l-5.5-7A1.8 1.8 0 0 1 6 12.5Z"/><path d="M4.5 8a6 6 0 1 1 11-1"/></svg></button><button id="weather" class="glass" title="Change time and weather (T)"><i data-icon="sun"></i><b id="clock">08:25</b></button>
+<button class="glass" id="mediaOpen" title="Music (F1)" aria-label="Music" aria-expanded="false" aria-controls="mediaPanel"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M9 17V5l12-3v13M9 9l12-3"/><ellipse cx="5.8" cy="18" rx="3.2" ry="2.6"/><ellipse cx="17.8" cy="15" rx="3.2" ry="2.6"/></svg></button><button class="glass" data-act="c" aria-label="Change camera" title="Change camera (C)"><i data-icon="camera"></i></button>
+<button class="glass" data-act="m" aria-label="Map and routes" title="Map and routes (M)"><i data-icon="map"></i></button>
+<button class="glass" data-act="f4" title="Steering &amp; gamepad (F4)" aria-label="Steering and gamepad"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="2.1"/><path d="M3 10 L10 11 M21 10 L14 11 M12 14 V21"/></svg></button><button class="glass" data-act="escape" aria-label="Pause and controls" title="Pause and controls (Esc)"><i data-icon="pause"></i></button></div>
+<button id="gps" class="glass" title="Map and routes (M)" data-act="m"><canvas id="mini" width="520" height="336"></canvas><span id="road"><i data-icon="road"></i><b id="roadName">NH 52</b></span><div id="north">N</div></button>
+<div id="gauge"><canvas id="dial" width="560" height="510"></canvas><div id="speed">0</div><div id="unit">KM/H</div><div id="gear">D1</div><div id="fuel"><i data-icon="pump"></i><div><div id="fuelBar"></div></div><b id="fuelVal">86%</b></div></div>
+<button id="enableAudio" aria-label="Enable sound" hidden>Enable sound</button><div id="controls">
+<button data-act="?" title="Controls"><kbd>?</kbd> Controls</button>
+<button data-act="c"><kbd>C</kbd> View</button><button data-act="tab"><kbd>Tab</kbd> Garage</button><button data-act="m"><kbd>M</kbd> Routes</button>
+</div>
+<canvas id="tiny" width="352" height="56" hidden></canvas><div id="statsLive" hidden></div><div id="flags"></div><div id="toast" role="status"></div><div id="hint"></div>
+<div id="touch">
+<div id="steering"><svg viewBox="0 0 120 120"><circle cx="60" cy="60" r="52" fill="#1c1f2250" stroke="#0c1016" stroke-width="15"/><circle cx="60" cy="60" r="55" stroke="#988f84" stroke-width="2" fill="none"/><path d="M8 45H112V57Q76 58 69 109H51Q45 58 8 57" fill="#161b1e" stroke="#80868b" stroke-width="2"/><circle cx="60" cy="57" r="20" fill="#292e31"/><path class="grip34" display="none" fill="none" stroke="#e6f4ff" stroke-width="5" stroke-linecap="round" d="M11 46Q7 60 11 74M109 46Q113 60 109 74M54 111H66"/><path d="M53 8h14" stroke="#ff9e32" stroke-width="9"/></svg></div>
+<div id="steerBtns"><button data-key="a" aria-label="Steer left"><svg viewBox="0 0 24 24"><path d="M15.5 4 7.5 12 15.5 20"/></svg></button><button data-key="d" aria-label="Steer right"><svg viewBox="0 0 24 24"><path d="m8.5 4 8 8-8 8"/></svg></button></div>
+<div id="aux"><button data-key="h" aria-label="Horn"><i data-icon="horn"></i></button><button id="park28" data-act=" " aria-label="Parking brake">P</button><button id="doors28" data-act="o" aria-label="Doors"><i data-icon="door"></i></button><button data-act="r" id="reverse" aria-label="Change direction">R</button><button id="blinkerL32" aria-label="Left indicator" aria-pressed="false" data-act="q" hidden><svg viewBox="0 0 24 24"><path d="M21 12H3m7-7-7 7 7 7"/></svg></button><button id="blinkerR32" aria-label="Right indicator" aria-pressed="false" data-act="e" hidden><svg viewBox="0 0 24 24"><path d="M3 12h18m-7-7 7 7-7 7"/></svg></button></div>
+<div id="gearTouch" hidden><button data-act="u" aria-label="Shift up">+</button><button data-act="j" aria-label="Shift down">−</button></div><div id="pedals"><button id="brake28" data-key="s">BRAKE</button><button id="gas28" data-key="w">GAS</button></div>
+</div>
+</div>
+<div class="veil81" id="screen81" hidden>
+ <section id="desk81" role="dialog" aria-modal="true" aria-labelledby="heading81">
+  <div class="rail81"><span id="tag81">DRIVER CAREER</span><button id="cancel81">Back<span> &nbsp; Esc</span></button></div>
+  <h1 id="heading81">Choose your duty</h1>
+  <p id="funds81"></p>
+  <div id="list81"><button id="duty810"><span><strong id="name810"></strong><small id="bio810"></small></span><b id="price810"></b></button><button id="duty811"><span><strong id="name811"></strong><small id="bio811"></small></span><b id="price811"></b></button><button id="duty812"><span><strong id="name812"></strong><small id="bio812"></small></span><b id="price812"></b></button><button id="duty813"><span><strong id="name813"></strong><small id="bio813"></small></span><b id="price813"></b></button></div>
+  <div id="stay81" hidden><button id="resume81">Continue duty</button><button id="quit81">Leave duty</button></div>
+  <p id="log81"></p>
+  <p id="notice81" role="status"></p>
+ </section>
+</div>
+<div id="mediaPanel" hidden role="region" aria-label="Infotainment">
+<div class="mediaRow"><strong>Music</strong><span>NE • 15</span><button id="mediaSide" title="Swap side" aria-label="Move to opposite side">⇄</button><button id="mediaClose" aria-label="Close music panel">✕</button></div>
+<div class="mediaRow"><button id="useYT" class="on">YouTube</button><button id="useLocal">Local files</button></div>
+<div id="musicYT"><div class="mediaRow"><input type="url" id="videoLink" autocomplete="off" spellcheck="false" aria-label="YouTube link" placeholder="YouTube video or playlist link"><button id="videoLoad">Load</button></div><div id="videoSlot" hidden></div></div>
+<div id="musicLocal" hidden><input type="file" id="localFiles" accept="audio/*" multiple aria-label="Choose music"><audio id="musicTrack" controls preload="metadata"></audio><div class="mediaRow"><button id="trackPrev">Previous</button><button id="trackNext">Next</button></div></div>
+<p id="mediaStatus" role="status"></p></div>
+<div id="credit" hidden><span id="onlineCredit"><a href="https://openfreemap.org/" target="_blank">OpenFreeMap</a> · <a href="https://openmaptiles.org/" target="_blank">© OpenMapTiles</a> </span>· Data from © <a href="https://www.openstreetmap.org/copyright" target="_blank">OpenStreetMap</a> <span id="routing" hidden>· <a href="https://project-osrm.org/" target="_blank">OSRM</a> / FOSSGIS · <a href="https://www.openstreetmap.org/fixthemap" target="_blank">Fix the map</a></span></div>
+<div id="recordLight" hidden>● REC &nbsp; F12 to stop</div>
+<section id="clipViewer" hidden aria-label="Drive replay"><div><b>Drive replay</b><button id="clipClose">Close</button></div><video id="lastRun" playsinline controls></video><a id="saveClip" download>Download recording ↓</a></section>
+<div id="overlay" hidden>
+
+<main>
+<aside><div id="brand"><a href="../" target="_top" title="Back to the main website"><img src="../logo.svg" width="48" height="48" alt="VP Bus Simulator 2027"></a><button class="glass fullscreen27" type="button">Full screen</button></div>
+<nav>
+<button data-tab="drive"><i data-icon="road"></i>Drive</button>
+<button data-act="tab"><i data-icon="bus"></i><span >Coaches</span></button>
+<button data-tab="map"><i data-icon="map"></i>Routes</button>
+<button data-tab="pad"><i data-icon="wheel"></i>Steering</button>
+<button data-tab="mix"><i data-icon="horn"></i>Sound</button>
+<button data-tab="keys"><i data-icon="keys"></i>Controls</button>
+</nav><div class="sidebarFoot"><small>ACTIVE VEHICLE</small><b id="activeCoach">Raj Ratan</b><p id="activeType"></p><button class="primary" data-act="escape">Resume &nbsp; ↗</button></div>
+</aside><div class="content"><header class="deskHead81">
+<h1 id="title">Drive</h1>
+<button id="careerDesk8">Career</button><button id="home8">Main menu</button>
+<button data-act="escape" id="dismiss" aria-label="Return to drive"><i data-icon="close"></i></button>
+</header>
+<div id="pane">
+<section id="drive">
+<div id="dutyStrip9">
+<div><small id="label9">ON DUTY</small><strong id="now9"></strong><p id="detail9"></p></div>
+<button id="quickTea11" hidden>Quick chai</button><button id="restPlan9">Plan a break</button>
+</div>
+<div class="jump9"><button id="access9">Accessibility</button><button id="display9">Graphics</button><button id="recover9">Roadside recovery</button><button id="photoMode39">Photo mode</button></div>
+<small id="carNow8" hidden>FREE RIDE &nbsp; / &nbsp; ŠKODA</small>
+<div id="stats"><div><small>ODOMETER</small><b id="odo"></b></div><div><small id="cash8">FARES</small><b id="money"></b></div><div><small>COMFORT</small><b id="score"></b></div></div>
+<div id="checkpoint"><button id="saveTrip" class="goldtext">Save trip</button><button id="loadLast37" hidden>Continue last service</button><button id="loadTrip" hidden>Load trip</button><button id="previousTrip" hidden>Previous save</button><button id="loadCar8" hidden>Resume Slavia</button><button id="loadArea" hidden>Resume local drive</button><button id="loadAreaCar37" hidden>Resume Slavia</button><span id="savedLabel" role="status">On this device</span></div>
+<details id="options9"><summary>Interface &amp; accessibility</summary>
+<div class="options">
+<label>Language<select id="language9"><option value="en">English</option><option value="hi">हिन्दी</option></select></label>
+<label>Interface size<select id="size9"><option value=".9">Compact</option><option value="1" selected>Standard</option><option value="1.12">Large</option><option value="1.25">Extra large</option></select></label>
+<label>Speed readout<select id="units9"><option value="km">km/h</option><option value="mi">mph + km/h</option></select></label>
+<label>Motion<select id="motion9"><option value="full">Full</option><option value="low">Reduced</option></select></label>
+<label>Driving HUD<select id="display11"><option value="strip">Duty strip</option><option value="full">Training</option><option value="minimal">Minimal</option><option value="hide">Hidden</option></select></label><label>Stop captions<select id="captions11"><option value="auto">Match interface</option><option value="en">English</option><option value="hi">हिन्दी</option><option value="off">Off</option></select></label><label>Passenger remarks<select id="talk39"><option value="1">On</option><option value="0">Off</option></select></label><label>Rival bus<select id="rivalMode39"><option value="0">Off</option><option value="1">On</option></select></label><label>Driving guide<select id="guide9"><option value="1">On</option><option value="0">Off</option></select></label>
+<label>Cruise control · K<select id="cruise15"><option value="normal">Adaptive · normal gap</option><option value="long">Adaptive · long gap</option><option value="fixed">Fixed speed</option></select></label>
+<label>Regional bay departure<select id="merge15"><option value="auto">Hold for passing traffic</option><option value="off">Driver only</option></select></label>
+<label>Traffic alerts<select id="trafficAid14"><option value="auto">Close calls and signals</option><option value="on">Following gap and blind spots</option><option value="off">Off</option></select></label>
+<label>Low-speed body path<select id="clearance11"><option value="auto">Reverse and tight edges</option><option value="on">Always below 25 km/h</option><option value="off">Off</option></select></label>
+<label>Resolution floor<select id="floor9"><option value=".64">64% · Performance</option><option value=".8" selected>80%</option><option value=".9">90%</option></select></label>
+</div></details><div class="setup81"><h2>On the road</h2><button data-tab="pad">Tune steering <kbd>F4</kbd></button></div>
+<div class="options roadOptions81"><label id="screenRow40" hidden>Screen<select id="screen40"><option value="wide">Horizontal</option><option value="upright">Portrait</option></select></label><label>Transmission<select id="trans"><option>Automatic</option><option>Manual</option></select></label><label>View<select id="camera"><option>Chase</option><option>Driver</option><option>Front</option><option>Follow</option><option>Overhead</option><option>Bumper</option><option>Roadside</option><option>Reverse</option><option>Rear wheel</option><option>Passenger</option><option>Free orbit</option><option>Aisle</option><option>Window berth / seat</option></select></label><label>Light &amp; weather<select id="conditions"><option value="day">Morning</option><option value="sunset">Sunset</option><option value="night">Night</option><option value="rain">Monsoon</option><option value="nightRain">Night rain</option><option value="noon">Midday</option></select></label><label id="rainRow39" hidden>Rain<select id="rain39"><option value="light">Light rain</option><option value="heavy">Heavy rain</option></select></label><label>Traffic<select id="density"><option value="0">Empty</option><option value="10">Light</option><option value="16">Moderate</option><option value="22" selected>Normal</option><option value="28">Busy</option></select></label><label>Graphics<select id="quality"><option value="0">Performance</option><option value="3" selected>Balanced</option><option value="1">High</option><option value="2">Ultra</option><option value="4">Custom</option></select></label><label>Adaptive resolution<select id="autoScale"><option value="1">Automatic</option><option value="0">Fixed</option></select></label></div>
+<div hidden id="customRender11" class="options"><label>Lighting<select id="light11"><option value="0">Daylight · Direct</option><option value="1" selected>HDR · Soft shadows</option><option value="2">HDR · 4× MSAA</option></select></label><label>Mirrors<select id="mirrors11"><option value="0">Economy</option><option value="1" selected>Staggered</option><option value="2">Every frame</option></select></label><label>Maximum pixels<select id="pixels11"><option value="1250000">1.25 M</option><option value="2073600" selected>2.07 M</option><option value="3400000">3.4 M</option><option value="5800000">5.8 M</option></select></label></div><p id="applied11" class="tip6"></p><p class="tip6">Use High for more detail or Performance for a lighter drive. Automatic adjusts resolution while you drive.</p>
+<details><summary>Seat &amp; head movement</summary><div class="options"><label>Driver position<select id="driving35"><option value="road">Road focus</option><option value="high">High seat</option><option value="wheel">Wheel close</option><option value="full">Whole wheel</option><option value="seat">Original seat</option></select></label><label>Coach sun blind<select id="blind10"><option value="0">Raised</option><option value="1">Half</option><option value="2">Low</option></select></label><label>Ride monitor<select id="rideMode10"><option value="0">Auto</option><option value="1">Always</option><option value="2">Off</option></select></label><label class="slider">Field of view<output id="outseatFov"></output><input id="seatFov" type="range" min="55" max="88" value="67"></label><label class="slider">Eye height<output id="outseatHeight"></output><input id="seatHeight" type="range" min="-18" max="18" value="0"></label><label class="slider">Eye position<output id="outseatZ"></output><input id="seatZ" type="range" min="-25" max="35" value="0"></label><label>Horizon lock<select id="horizon11"><option value="0">Follow coach</option><option value=".55">Stabilise roll</option><option value="1">Level horizon</option></select></label><label>Motion trail<select id="motionTrails"><option value="0">Off</option><option value="1">Subtle</option><option value="2">Strong</option></select></label><label class="slider">Head movement<output id="outhead"></output><input id="head" type="range" min="0" max="100" value="70"></label></div></details>
+<details class="dutyOnly"><summary>Coach paint &amp; artwork</summary>
+<div class="options"><label>Narmada paint<select id="paint"><option value="#f45421">Marigold</option><option value="#01958a">Peacock</option><option value="#ab1237">Crimson</option><option value="#2057bd">Cobalt</option></select></label><label id="falconTrim">Falcon paint<select id="falconScheme"><option value="original">Sunburst yellow</option><option value="white">Arctic white</option></select></label></div>
+<p>Fit your own transparent PNG or WebP in the logo slot on this coach. Your artwork stays on this device for this session.</p>
+<label>Local emblem<input id="brandFile" type="file" accept="image/png,image/webp,image/jpeg"></label><footer><button id="clearBrand">Restore artwork</button><span id="brandStatus"></span></footer></details>
+<details><summary>New routes &amp; vehicles</summary>
+<p>Save your current trip before switching.</p>
+<div class="clipActions"><button data-act="f8" class="dutyOnly">Plan service</button><button id="again6">Restart quick route</button><button id="explore6">Explore MP</button><button data-act="tab" class="dutyOnly">Coach garage</button></div>
+<div id="slaviaShort"><label>Starting point<select id="quickAt8"><option value="thikri">Thikri → Indore · 10×</option><option value="barwani">Thikri → Barwani · 10×</option><option value="city">Indore · AB Road · 10×</option><option value="sarvate">Indore · Sarvate GPS</option><option value="barwani-r">Barwani → Thikri · 10×</option><option value="city-r">Dewas Naka → Rau · 10×</option><option value="full">Thikri → Indore · full</option><option value="dewas">Indore–Dewas</option><option value="indore">Indore · Navlakha</option><option value="east">Eastern bypass</option></select></label><label>Slavia trim<select id="roadTrim8"><option value="monte">Monte Carlo</option><option value="chrome">Chrome</option></select></label><button id="quickCar8">Drive Slavia</button></div>
+</details>
+<details><summary>Photos &amp; drive recording</summary>
+<div class="clipActions"><button id="photo6">Save photo <kbd>F11</kbd></button><button id="video6">Start or stop recording <kbd>F12</kbd></button></div>
+<p class="tip6">Record up to one minute. Hold Fn on Mac if needed.</p>
+</details>
+<footer><button data-act="x">Recover vehicle</button><button data-act="escape" class="primary">Resume drive</button></footer>
+</section>
+<section id="pad" hidden>
+<div class="options"><label>Steering<select id="method"><option value="keyboard">Keyboard + gamepad</option><option value="pad">Gamepad</option><option value="device">USB wheel &amp; pedals</option><option value="wheel">On-screen wheel</option><option value="buttons">Touch buttons</option><option value="mouse">Mouse steering</option></select></label><label>Controller<select id="padSlot"><option value="-1">Automatic</option><option value="0">Slot 1</option><option value="1">Slot 2</option><option value="2">Slot 3</option><option value="3">Slot 4</option></select></label></div>
+<div id="desk">
+<div id="quick"><button id="tune0">Gentle</button><button id="tune1">Balanced</button><button id="tune2">Direct</button></div>
+<div class="options">
+<label class="slider">Steering sensitivity<output id="outsensitivity"></output><input id="sensitivity" type="range" min="20" max="200" value="95"></label>
+<label class="slider">Stick dead zone<output id="outdead"></output><input id="dead" type="range" min="0" max="35" value="7"></label>
+<label class="slider">USB sensitivity<output id="outusbGain"></output><input id="usbGain" type="range" min="20" max="200" value="100"></label>
+<label class="slider">USB dead zone<output id="outusbDead"></output><input id="usbDead" type="range" min="0" max="35" value="2"></label>
+<label class="slider">Steering lock<output id="outlock"></output><input id="lock" type="range" min="25" max="100" value="100"></label>
+<label class="slider">Response curve<output id="outcurve"></output><input id="curve" type="range" min="55" max="240" value="125"></label>
+<label>Keys &amp; touch buttons<select id="keyMode"><option value="linked">Follow sensitivity</option><option value="custom">Independent rate</option></select></label>
+<label class="slider">Button sensitivity<output id="outkeyRate"></output><input id="keyRate" type="range" min="20" max="200" value="95"></label>
+</div>
+<p id="axisPreview" style="font-variant-numeric:tabular-nums"></p>
+<p id="keySample" style="color:var(--teal);font-variant-numeric:tabular-nums"></p>
+<details><summary>Return, speed damping &amp; assistance</summary>
+<div class="options">
+<label class="slider">Return speed<output id="outunwind"></output><input id="unwind" type="range" min="10" max="240" value="115"></label>
+<label class="slider">High-speed damping<output id="outdamp"></output><input id="damp" type="range" min="25" max="200" value="100"></label>
+<label>Steering assist<select id="assist"><option value="1">Light</option><option value="2">Lane centring</option><option value="0">Off</option></select></label>
+<label>Vibration<select id="haptic"><option value="1">On</option><option value="0">Off</option></select></label>
+</div>
+<p>Increase damping for smaller turns at speed. A higher curve softens the stick near centre. Lock sets the maximum front wheel angle. Dragging a rim follows the pointer directly.</p></details>
+<div class="monitor"><small id="padStatus">Press a gamepad button to connect</small>
+<div id="meters">
+<div class="monitorData">
+<p>Axis input <b id="inputValue">0%</b></p><div class="meter"><i id="rawMarker"></i></div>
+<p>Steering request <b id="steerValue">0%</b></p><div class="meter"><i id="outputMarker"></i></div>
+<p>Accelerator <b id="gasValue">0%</b></p><div class="meter bar"><b id="gasMeter"></b></div>
+<p>Brake <b id="brakeValue">0%</b></p><div class="meter bar"><b id="brakeMeter"></b></div>
+</div>
+<div class="graph"><canvas aria-label="Axis input and steering response" id="response" width="500" height="164"></canvas><div><span>Centre</span><span>Full lock</span></div></div>
+</div></div>
+<p>Back / View opens tuning. Use D-pad left or right for sensitivity, LB, Y and RB for presets, A for transmission and B to resume.</p>
+</div>
+<div class="lever">
+ <div class="leverTrack"><b>+</b><div><i id="leverNeedle"></i></div><b>−</b></div>
+ <div><div class="leverTitle"><small>RIGHT STICK</small><strong id="leverValue">Centre</strong></div>
+ <label><select id="padTransmission"><option>Automatic</option><option>Manual</option></select></label>
+ <p id="leverHelp"></p></div>
+</div>
+<details><summary>Shift axis &amp; sensitivity</summary><div class="options">
+<label>Right stick vertical<select id="shiftAxis"><option value="3">Axis 3 · Standard</option><option value="2">Axis 2</option><option value="4">Axis 4</option><option value="5">Axis 5</option><option value="6">Axis 6</option><option value="7">Axis 7</option></select></label>
+<label>Direction<select id="shiftDir"><option value="1">Up to shift up</option><option value="-1">Inverted</option></select></label>
+<label>Engage at<select id="shiftThreshold"><option value="62">62% · Balanced</option><option value="42">42% · Light flick</option><option value="83">83% · Deep flick</option></select></label></div></details>
+<div class="hand8"><label>Steering technique<select id="driveHand8"><option value="one">Relaxed palm · one hand</option><option value="two">Two hands</option></select></label><p>Drag the wheel rim to steer. Press the centre for the horn. Tap a dashboard switch to use it.</p></div>
+<details><summary>Controller axes &amp; wheel calibration</summary>
+<div class="options"><label>Steering axis<input id="axis" type="number" min="0" max="15" value="0"></label><label>Pedals<select id="invert"><option value="1">Normal</option><option value="-1">Inverted</option></select></label><label>Accelerator axis<input id="gasAxis" type="number" min="-1" max="15" value="-1"></label><label>Brake axis<input id="brakeAxis" type="number" min="-1" max="15" value="-1"></label></div>
+<p>USB wheel mode uses calibrated end points. Set the accelerator and brake to −1 for the standard gamepad triggers.</p>
+<footer><button id="calLeft">Set left</button><button id="calCenter">Set centre</button><button id="calRight">Set right</button></footer><p id="calInfo"></p></details>
+<footer><button id="testPad">Test vibration</button><button class="primary" data-act="escape">Drive</button></footer></section>
+<section id="mix" hidden>
+<div class="options"><label>Sound<select id="sound"><option value="1">On</option><option value="0">Muted</option></select></label><label class="slider">Master volume<output id="outvolume"></output><input id="volume" type="range" min="0" max="130" value="90"></label><label class="slider">Engine<output id="outgainEngine"></output><input id="gainEngine" type="range" min="0" max="150" value="95"></label><label class="slider">Road &amp; traffic<output id="outgainRoad"></output><input id="gainRoad" type="range" min="0" max="150" value="88"></label><label class="slider">Cabin &amp; horn<output id="outgainEffects"></output><input id="gainEffects" type="range" min="0" max="150" value="100"></label>
+<label class="slider">Street ambience<input id="gainAmbience" type="range" min="0" max="150" value="65"></label>
+<label class="slider">Conductor<input id="gainVoice" type="range" min="0" max="100" value="70"></label><label>Stop calls<select id="voiceEnabled"><option value="1">Hindi · if installed</option><option value="en">English · if installed</option><option value="0">Off</option></select></label></div>
+<footer><button id="hornCheck">Sound horn</button><button id="resetMix">Reset mix</button></footer>
+<h2>Engine recording</h2><p>Bus field recordings with synthesised effects. The recordings are representative and vary by coach family. <span id="fieldSound"></span> Load your own steady 1–15 second engine loops or 0.1–8 second effects. Audio is local to the selected bus for this session.</p>
+<label>Recording layer<select id="sampleLayer"><option value="all">All engine speeds</option><option value="idle">Idle</option><option value="cruise">Cruise</option><option value="pull">Under load</option><option value="high">High RPM</option><option value="start">Ignition</option><option value="stop">Shutdown</option><option value="horn">Horn</option><option value="air">Air brake</option><option value="doorOpen">Door opening</option><option value="doorClose">Door closing</option><option value="shift">Gear change</option></select></label><label>Choose WAV or MP3<input id="audioFile" type="file" accept="audio/*"></label><label>Recording speed in rpm<input id="sampleRPM" type="number" value="750" min="700" max="2200"></label><footer><button id="loadSample">Apply recording</button><button id="clearSample">Restore engine</button></footer><p id="loopStatus"></p>
+</section><section id="map" hidden><button id="places9">Road atlas &amp; correction pins</button>
+<div class="areaTabs" role="group" aria-label="Choose a region">
+<button id="areaVillage" class="chosen">Thikri</button><button id="areaHighway">Indore &amp; Dewas</button><button id="areaMP">Across MP</button>
+</div>
+<div id="padRouteHint" hidden>LB / RB &nbsp; Regions &nbsp; · &nbsp; ↑ ↓ &nbsp; Move &nbsp; · &nbsp; ← → &nbsp; Change &nbsp; · &nbsp; A &nbsp; Select &nbsp; · &nbsp; B &nbsp; Resume</div>
+<div id="townPage">
+<div id="dispatch5">
+<div class="tripName"><div><small id="tripRegion12">MADHYA PRADESH</small><h2 id="tripTitle">Thikri → Indore</h2></div><strong id="tripDistance">≈ 95 km</strong></div>
+<p id="tripCaption">Chaupati, in front of the police station</p>
+<p class="tip6">Enter starts the engine. Open the doors with O and wait for boarding. Close with O, then release the brake with Space. F7 switches to manual.</p><div class="line5" id="calls12"><b>Chaupati</b> Khalghat · Dhamnod · Gujri · Manpur · Rau · Rajendra Nagar <b>Navlakha</b></div>
+<div class="options">
+<label>Journey<select id="tripTour12"><option value="indore">Thikri → Indore · 10×</option><option value="barwani">Thikri → Barwani · 10×</option><option value="city">Indore · AB Road · 10×</option><option value="full">Thikri → Indore · full</option><optgroup label="Mahakoshal"><option value="maikal">Jabalpur → Mandla</option><option value="marble">Bhedaghat → Jabalpur</option><option value="patan">Jabalpur → Patan</option></optgroup>
+<optgroup label="Baghelkhand"><option value="baghel">Rewa → Satna</option><option value="satna">Satna → Unchehara</option></optgroup>
+<optgroup label="Gwalior"><option value="fort">Gwalior → Shivpuri</option><option value="chambal">Gwalior → Bhitarwar</option></optgroup>
+<optgroup label="Central MP"><option value="sanchi">Bhopal → Sanchi</option><option value="raisen">Bhopal → Raisen</option><option value="sehore">Bhopal → Sehore</option></optgroup>
+<optgroup label="Bundelkhand"><option value="sagar">Bhopal → Sagar</option><option value="vidisha">Sagar → Vidisha</option></optgroup>
+<optgroup label="Western MP"><option value="jhabua">Jhabua → Alirajpur</option></optgroup>
+<optgroup label="Malwa"><option value="mandu">Dhar → Mandu</option></optgroup>
+<optgroup label="Nimar"><option value="reva">Maheshwar → Kasrawad</option></optgroup>
+<optgroup label="Narmadapuram"><option value="harda">Harda → Timarni</option></optgroup></select></label><label>Direction<select id="tripBack"><option value="0">Outbound</option><option value="1">Return</option></select></label>
+<label>Coach<select id="tripBus"><option value="regional">Siddhivinayak · 2+2</option><option value="regional23">Siddhivinayak · 2+3</option><option value="volvo">Raj Ratan · 9600</option><option value="falcon">Falcon · Sleeper</option><option value="raj">Raj Ratan · Sapphire</option><option value="siddhi">Black Horse · Sleeper</option><option value="narmada">Narmada Express</option><option value="vindhya">Vindhya · 39 recliners</option><option value="maikalBus">Maikal · 30 berths</option><option value="chambal">Chambal · 43 seats</option></select></label>
+</div>
+<details><summary>Reservations, fare &amp; practice</summary>
+<div class="options">
+<label>Opening load<input id="tripLoad" type="number" min="1" max="44" value="8"></label>
+<label>Fare per passenger · ₹<input id="tripFare" type="number" min="5" max="2000" value="180"></label>
+<label>Reserve seat numbers<input id="tripSeats" placeholder="1, 5, 9" type="text"></label>
+<label>Scoring<select id="tripRules"><option value="0">Normal</option><option value="1">Practice · No penalties</option></select></label>
+<label>Tyres<select id="tripFlat"><option value="0">Standard</option><option value="1">Puncture drill at 3.85 km</option></select></label>
+</div></details>
+<footer><button id="indoreFree">Free drive</button><button id="indoreTrip" class="primary">Drive service &nbsp; →</button></footer>
+<p>Offline · Modelled at road scale. Kerbs, lanes, shops, timings, prices and fleet assignments are estimates. Chaupati (Chowpatty / Choupaty) is separate from Old Bus Stand and bypass pickups.</p>
+<button id="surveyOpen">Inspect &amp; correct the Chaupati stop</button>
+</div>
+<div class="mapTitle"><div><small>BARWANI DISTRICT</small><h2>Thikri &nbsp; ठीकरी</h2></div><button id="mapZoom">Whole area</button></div>
+<div id="chaupati">
+<b>Alternative starts</b>
+<div><button id="chaupatiLocal">Local preview</button><button id="chaupatiLive">Online drive</button></div>
+<p id="chaupatiNote">Estimated start near the police station. Local preview stays in Thikri. Online uses OSRM car directions and OpenFreeMap, with approximate lanes and scenery.</p>
+</div>
+<canvas id="hamletMap" width="1240" height="474" aria-label="Modelled Thikri streets. Select a marked start or destination."></canvas>
+<div id="hamletStats"></div>
+<div class="options"><label>Start from<select id="hamletStart"></select></label><label>Directions to<select id="hamletEnd"><option value="">Explore freely</option></select></label></div>
+<footer><button id="hamletContinue" hidden>Guide from here</button><button id="hamletFree" class="primary">Free drive</button></footer>
+<div id="shuttle"><div><small>LOCAL SERVICE &nbsp; / &nbsp; 5 STOPS</small><b>Malhar Chowk → Tehsil Road</b></div><button id="hamletTrip">Drive service</button></div>
+<p>Follow local landmarks through the bazaar. Streets, buildings and storefronts are reconstructed from place names and address records. For mapped street geometry, use Across MP.</p>
+</div>
+<div id="highwayPage" hidden>
+<h2 class="routeHeading">Indore → Manglia → Dewas</h2>
+<div id="journeyStrip"></div><p id="coordsNow"></p>
+<canvas width="1232" height="308" id="stripmap" aria-label="Schematic route map. Click a line to select its nearest starting point."></canvas>
+<p>Pick a point on a line to set a nearby start. The blue dot marks your coach. Each section loads separately.</p>
+<small>01 &nbsp; / &nbsp; INDORE EASTERN BYPASS</small><h2 class="routeHeading">Sage University → Manglia</h2>
+<p id="eastCaption">26.60 km with seven service stops. The road connects 17 published geographic points. Bends, traffic and roadside access are estimated.</p>
+<label>Start from<select id="eastJump"><option value="70">Sage University · full drive</option>
+<option value="2850">Tejaji · first stop</option><option value="5500">Ralamandal · approach</option><option value="7930">Nayta Mundla</option><option value="10400">Bicholi Mardana · approach</option><option value="13340">Kanadia</option><option value="18450">Nipaniya</option><option value="20350">Mayakhedi · fuel</option><option value="21600">Arandia</option><option value="23800">Manglia · hotel approach</option><option value="25070">Sai City</option><option value="26160">Manglia · terminus approach</option></select></label>
+<footer><button id="eastFree">Free drive</button><button id="eastTrip" class="primary">Start service</button></footer>
+<hr><small>02 &nbsp; / &nbsp; MANGLIA TO DEWAS</small>
+<p>Manglia to the Dewas bypass · 13.95 km. Historical design distances, reconstructed bends and estimated scenery. The last passenger stop is at 11.73 km.</p>
+<label>Start from<select id="jump"><option value="182">Manglia · highway shoulder</option><option value="129">Chai stop · approach</option><option value="1500">Median opening · practice</option><option value="1950">Kachha track · left turn</option><option value="2795">Lasudiya Parmar · bus bay</option><option value="3530">Diesel stop · frontage</option><option value="5065">Baroda Arjun · bus bay</option><option value="8080">Tea stall · frontage</option><option value="9680">Kshipra river · bridge</option><option value="11590">Dewas approach · bus bay</option><option value="13300">Dewas bypass · free drive</option></select></label>
+<footer><button id="localFree">Free drive</button><button id="localTrip" class="primary">Start service</button></footer>
+</div>
+<div id="mpPage" hidden>
+<small id="packTitle">OFFLINE ROAD PACKS</small>
+<div class="options" style="grid-template-columns:1fr 1.5fr;gap:12px;margin-top:12px">
+<label>Find a town<input id="packFilter" type="search" placeholder="e.g. Satna" spellcheck="false"></label>
+<label>Local roads or corridor<select id="packList"></select></label>
+</div>
+<div class="jump9" id="pair11"><label>From<input list="starts11" id="from11" placeholder="Origin"></label><datalist id="starts11"></datalist>
+<button id="swap11" aria-label="Swap route">⇄</button><label>To<input list="ends11" id="to11" placeholder="Destination"></label><datalist id="ends11"></datalist><button id="match11">Find route</button></div>
+<figure id="roadScout11" hidden>
+<img id="spawnImage11" width="416" height="234" loading="lazy" decoding="async" alt="">
+<figcaption><span>Departure &nbsp; / &nbsp; GPS exploration</span><strong id="routeHeadline11"></strong><small id="routeTags11"></small><small id="routeLimit11"></small></figcaption>
+</figure><p id="preview11" role="status"></p>
+<details id="pin11" hidden><summary>Custom stop · current offline area</summary><label>Latitude, longitude<input id="location11" placeholder="22.7196, 75.8577" autocomplete="off"></label><div class="jump9"><button id="pinGo11">Set GPS stop</button><button id="pinAgain11">Recalculate route</button></div><p id="pinStatus11" role="status"></p></details>
+<label id="links7" hidden><input type="checkbox" id="linkedRoads" checked> Include local streets and both town centres</label>
+<p>When parked, Shift + G switches the GPS endpoint. Shift + B routes to a mapped bus stop or stand nearby. Stops use estimated road approaches.</p>
+<p id="packScale"></p><b id="packDetails" style="font-size:14px;color:var(--teal)"></b>
+<p id="packStatus" role="status"></p>
+<footer><button class="primary" id="bayRoute" hidden>Bus service from Chaupati</button><button id="packDrive">Free drive</button><button class="primary" id="packGPS">Follow GPS</button></footer>
+<details><summary>How to read coverage</summary>
+<p>Each file opens a separate area at real scale. Coach access totals include disconnected roads that pass the reference coach’s way checks. Tags are unverified. Zero km independently lane-reviewed or visually surveyed. Zero confirmed entrances. Roadside scenery and bridge heights are approximations.</p>
+<p>© OpenStreetMap contributors · ODbL 1.0 · Geofabrik Central Zone · 14 Dec 2026</p></details>
+<details id="streetDownload"><summary>Mapped streets &nbsp; · &nbsp; OpenStreetMap</summary>
+<p>Load a neighbourhood about 3 km across. Street lines follow available map data. Widths, surfaces and buildings are estimated. Loading sends the selected area to Overpass.</p>
+<div class="options"><label>Start latitude, longitude<input id="osmCentre" value="22.06403, 75.40092" spellcheck="false"></label><label>Optional destination<input id="osmDest" placeholder="Latitude, longitude" spellcheck="false"></label></div>
+<footer><button id="osmThikri">Thikri</button><button id="osmTown">Selected town</button><button id="osmLoad" class="primary">Load streets</button></footer>
+<p id="streetStatus" role="status"></p>
+<footer id="osmRepeat" hidden><button id="osmSave">Save JSON</button><button id="osmReplay">Drive loaded streets</button></footer>
+</details>
+<details><summary>Open a local road extract</summary>
+<p>Use .osm XML, Overpass JSON or GeoJSON. Free drive with optional bus routing. Scenery and road widths are estimates.</p>
+<label>Road data<input type="file" id="osmFile" accept=".osm,.geojson,.json,.xml"></label>
+<label>Optional destination<input id="localCoords" placeholder="Latitude, longitude"></label>
+<footer><button id="openMap">Import &amp; drive</button></footer><p id="importStatus"></p></details>
+<small>ARCADE ATLAS &nbsp; / &nbsp; COMPRESSED ROUTES + ONLINE MODE</small>
+<div id="modes"><button data-mode="job" class="chosen">Service</button><button data-mode="free">Regional free drive</button><button data-mode="real">Online roads</button></div>
+<div class="options"><label>Start<select id="start"></select></label><label id="destLabel">Destination<select id="dest"></select></label><label id="gpsDest" hidden>Navigate to<select id="realDest"><option value="">Free drive</option></select></label><label id="coordsLabel" hidden>Custom latitude, longitude<input id="coords" placeholder="22.72, 75.87"></label></div>
+<div id="atlas"><canvas id="fullmap" width="1400" height="630"></canvas><div id="zoom"><button id="plus" aria-label="Zoom in">+</button><button id="minus" aria-label="Zoom out">−</button><button id="fit" aria-label="Fit map"><i data-icon="fit"></i></button></div></div>
+<b id="itinerary"></b><p id="modeText"></p>
+<footer><button data-act="escape">Resume</button><button class="primary" id="begin">Start service</button></footer></div>
+</section>
+<section id="report" hidden><button id="pay81" class="primary" hidden></button><div id="earned38"></div><div id="card39" hidden><canvas id="cardView39" width="1200" height="800" role="img" aria-label="Trip result card"></canvas><div><button id="cardSave39" class="primary">Save picture</button><small id="cardNote39" role="status"></small></div></div><div id="summary"></div><button id="connection" class="primary" hidden>Continue from Dewas to Bhopal · Compressed</button><footer><button data-tab="map">Choose route</button><button data-act="escape" class="primary">Drive on</button></footer></section>
+<section id="keys" hidden><p id="keys8" hidden>Release the brake with Space. Use W to accelerate and S to brake. Press F7 for manual and flick the right stick up or down to shift. Click the wheel centre to sound the horn or drag the rim to steer. F1 opens music. F4 adjusts steering.</p><p class="dutyOnly">Check the right mirror and ease onto NH 52. Drive on the left. Follow the orange route and stop near the amber bus stop marker. Set the parking brake with Space and open the doors with O to exchange passengers, then close them to leave.</p>
+<div class="options"><label>Change action<select id="bindAction"></select></label><label>New key<button id="capture">Assign a key</button></label></div>
+<p id="customKeys"></p><button id="defaults">Reset keys</button><p>Default controls</p><div id="bindings"></div>
+<p>Click the right stick to open routes. LB and RB change region, the D-pad moves between controls and choices, A selects and B resumes. Gamepad controls use the left stick for steering, the right stick for looking around in Automatic or changing gears in Manual and the triggers for the pedals. A opens doors, B selects reverse, X sounds the horn and Y cycles cameras. Use the shoulder buttons for indicators. D-pad Up opens the garage, Down sets the parking brake, Left uses a forecourt stop and Right sets cruise. Start pauses. Back or View opens steering settings. Press A there to switch transmission, then B to drive. Manual uses one shift per flick. F2 shows the trip computer. Drag the view to orbit or look around. Scroll to zoom the chase camera.</p>
+<footer><button data-tab="map">Choose route</button><button data-act="escape" class="primary">Resume drive</button></footer></section>
+</div></div></main></div>
+<div id="survey" hidden>
+<div class="tripName"><div><small>THIKRI &nbsp; / &nbsp; OLD A.B. ROAD</small><h2>Chaupati kerb</h2></div><button id="surveyClose">Close</button></div>
+<p>Drag the coach to either kerb. Gold pins are mapped positions, blue pins are estimates. The white dot marks the passenger door. Both bays are unsurveyed.</p>
+<div class="options"><label>Service bay<select id="stopUse"><option value="departure">Boarding · towards Indore</option><option value="arrival">Arrival · from Indore</option></select></label>
+<label>Observed on<input type="date" id="stopDate"></label>
+<label>Evidence<select id="stopConfidence"><option value="estimate">Estimate</option><option value="reference">Reference photo or map</option><option value="visit">Personal observation</option></select></label></div>
+<details><summary>Old A.B. Road · estimated frontage order</summary><p id="bayWalk7" style="white-space:pre-line;line-height:1.6"></p></details>
+<canvas id="surveyMap" width="920" height="462"></canvas>
+<p id="stopOutput"></p><div class="options"><label>Travel direction<select id="stopDir"><option value="1">Along the road</option><option value="-1">Opposite lane</option></select></label>
+<label>Rotate ±180°<input type="range" min="-180" max="180" value="0" id="stopTurn"></label>
+<label>Map zoom<input type="range" value="2.7" min=".5" max="8" step=".1" id="surveyZoom"></label>
+<label>Evidence URL or note<input type="text" id="stopSource" maxlength="600"></label></div>
+<footer><button id="surveyUndo">Undo</button><button id="surveyReset">Reset</button><button id="surveyExport">Export</button><button class="primary" id="surveySave">Save kerb</button></footer>
+<label>Frontage register<select id="stationSource"></select></label>
+<p id="evidenceDetails"></p><a id="evidenceLink" target="_blank" rel="noopener noreferrer">Open reference ↗</a>
+<p>Use F10 while driving to compare this map with the street. Saved changes apply on your next duty in that direction.</p>
+</div>
+<dialog id="guard9"><h2>Leave this drive?</h2><p id="leave9">Save before changing activities. You can load this checkpoint from the depot.</p><div><button id="cancel9">Go back</button><button id="skip9">Leave without saving</button><button id="safe9">Save &amp; leave</button></div></dialog>
+<section id="opening6" class="duty8" hidden aria-label="Choose your drive">
+ <header class="banner8">
+  <div class="ident8"><a href="../" target="_top"><img src="../logo.svg" alt="VP Bus Simulator 2027" width="62" height="62"></a></div>
+ <div class="top9"><button class="fullscreen27" title="Toggle full screen">Full screen</button><button id="lang9" lang="hi">हिन्दी</button><div class="mode8" role="group" aria-label="Vehicle mode"><button id="duty8" aria-pressed="true" aria-controls="tour8">Bus service</button><button id="solo8" aria-pressed="false" aria-controls="free8">Škoda Slavia</button></div></div>
+ </header>
+ <div class="start8"><div id="preview9"><img id="photo28" class="mobile28" alt="" decoding="async"><div class="sign9"><button id="prevCoach9" aria-label="Previous vehicle">‹</button><div><small id="coachSpec9"></small><strong id="coachName9"></strong></div><button id="nextCoach9" aria-label="Next vehicle">›</button></div></div>
+ <div id="free8" hidden><div class="kicker8">DEEP BLACK &nbsp; / &nbsp; 1.0 TSI</div>
+ <h1>Škoda Slavia</h1>
+ <div class="selects8"><label>Starting point<select id="startAt8"><option value="thikri">Thikri → Indore · 10×</option><option value="barwani">Thikri → Barwani · 10×</option><option value="city">Indore · AB Road · 10×</option><option value="sarvate">Indore · Sarvate GPS</option><option value="barwani-r">Barwani → Thikri · 10×</option><option value="city-r">Dewas Naka → Rau · 10×</option><option value="full">Thikri → Indore · full</option><option value="dewas">Indore–Dewas</option><option value="indore">Indore · Navlakha</option><option value="east">Eastern bypass</option></select></label><label>Trim<select id="carTrim8"><option value="monte">Monte Carlo</option><option value="chrome">Chrome</option></select></label></div>
+ <div class="primary8"><button id="launchCar8" class="go8">Drive Slavia <span>↗</span></button><button id="resumeCar8" hidden>Resume ride</button></div>
+ </div>
+ <div id="tour8">
+  <div class="kicker8" id="depotWord9">MADHYA PRADESH &nbsp; / &nbsp; 2027</div>
+  <h1 id="title9">Driver career</h1>
+  <div class="line9"><span id="time9">08:25</span><span id="journey9">Kshipra → Dewas</span></div>
+  <p id="book9">First shift · Local service</p><p id="nextAction11"></p>
+  <div class="primary8"><button id="continue11" hidden class="go8">Resume duty ↗</button><button id="careerHome8" class="go8">New career <span aria-hidden="true">↗</span></button>
+  <button id="practiceMeal8">Dhaba practice</button></div>
+  <div class="departure81"><div class="mobile28" id="auto28">Automatic · Driver view</div>
+   <div class="kicker8" id="quickWord9">QUICK SERVICE &nbsp; / &nbsp; 08:25</div>
+   <select id="quickRoute12" aria-label="Quick drive route"><option value="indore">Thikri → Indore</option><option value="barwani">Thikri → Barwani</option><option value="city">Indore · AB Road</option><option value="sarvate">Indore · Sarvate GPS</option><optgroup label="Driver challenges">
+    <option value="malwa">Malwa · Indore → Dewas</option>
+    <option value="switchback">Barwani · sunset bends</option>
+    <option value="coast">Ganpati Ghat · downhill control</option>
+    <option value="platform">Indore · speed breaker and bay</option>
+    <option value="bridge">Khalghat · monsoon crossing</option>
+   </optgroup><option value="ghat">Ganpati Ghat · downhill practice</option><option value="indore-r">Indore → Thikri</option><option value="barwani-r">Barwani → Thikri</option><option value="city-r">Dewas Naka → Rau</option><option value="full">Thikri → Indore · full</option><optgroup label="Mahakoshal"><option value="maikal">Jabalpur → Mandla</option><option value="maikal-r">Mandla → Jabalpur</option><option value="marble">Bhedaghat → Jabalpur</option><option value="marble-r">Jabalpur → Bhedaghat</option><option value="patan">Jabalpur → Patan</option><option value="patan-r">Patan → Jabalpur</option></optgroup>
+<optgroup label="Baghelkhand"><option value="baghel">Rewa → Satna</option><option value="baghel-r">Satna → Rewa</option><option value="satna">Satna → Unchehara</option><option value="satna-r">Unchehara → Satna</option></optgroup>
+<optgroup label="Gwalior"><option value="fort">Gwalior → Shivpuri</option><option value="fort-r">Shivpuri → Gwalior</option><option value="chambal">Gwalior → Bhitarwar</option><option value="chambal-r">Bhitarwar → Gwalior</option></optgroup>
+<optgroup label="Central MP"><option value="sanchi">Bhopal → Sanchi</option><option value="sanchi-r">Sanchi → Bhopal</option><option value="raisen">Bhopal → Raisen</option><option value="raisen-r">Raisen → Bhopal</option><option value="sehore">Bhopal → Sehore</option><option value="sehore-r">Sehore → Bhopal</option></optgroup>
+<optgroup label="Bundelkhand"><option value="sagar">Bhopal → Sagar</option><option value="sagar-r">Sagar → Bhopal</option><option value="vidisha">Sagar → Vidisha</option><option value="vidisha-r">Vidisha → Sagar</option></optgroup>
+<optgroup label="Western MP"><option value="jhabua">Jhabua → Alirajpur</option><option value="jhabua-r">Alirajpur → Jhabua</option></optgroup>
+<optgroup label="Malwa"><option value="mandu">Dhar → Mandu</option><option value="mandu-r">Mandu → Dhar</option></optgroup>
+<optgroup label="Nimar"><option value="reva">Maheshwar → Kasrawad</option><option value="reva-r">Kasrawad → Maheshwar</option></optgroup>
+<optgroup label="Narmadapuram"><option value="harda">Harda → Timarni</option><option value="harda-r">Timarni → Harda</option></optgroup></select>
+   <p id="quickNote9">Chaupati to Navlakha · Automatic · 8 bookings</p>
+   <button id="rival39" class="mini39" type="button" aria-pressed="false" title="A private bus runs the same line behind you">Rival bus · Off</button>
+   <div class="primary8"><button id="start6">Start service <span aria-hidden="true">→</span></button><button id="resume6" hidden>Load saved trip</button><button id="freeCoach9">Free drive</button></div>
+  </div>
+ </div></div>
+ <footer><div class="startNav"><button id="choose6">Routes</button><button id="garage9">Garage</button><button id="settings9">Settings</button><button id="tune9">Steering · F4</button><button id="highway6">Indore–Dewas</button><button id="places6">Explore MP</button></div><small id="heroFoot8" lang="hi">मध्य प्रदेश</small></footer>
+</section>
+<section id="rotate28" class="mobile28" hidden>
+ <img src="../logo.svg" width="102" alt="MP Bus Simulator 2027">
+ <svg viewBox="0 0 100 72" width="94"><rect x="19" y="22" width="68" height="38" rx="7"/><path d="M78 37v8M8 36a28 28 0 0 1 30-29l-8-6M38 7l-8 8"/></svg>
+ <h2>Tap to drive sideways</h2><p>The game turns and fills the screen by itself.</p>
+ <button id="landscape28">Continue</button>
+ <button id="vertical28">Continue in portrait</button>
+</section>
+<dialog id="recoverGraphics33" aria-labelledby="recoveryTitle33">
+ <h2 id="recoveryTitle33">Restoring graphics</h2>
+ <p id="recoveryNote33" role="status"></p>
+ <button id="restart33" hidden>Reload game</button>
+</dialog>
+<dialog id="coachHelp28" aria-label="Driving help">
+ <header><div><small id="heading29">DRIVING HELP</small><h2 id="helpTitle28">Driving help</h2></div><button id="resume28">Resume ▶</button></header>
+ <nav class="sections31" aria-label="Driving menu">
+  <button id="drive31" aria-controls="drivePane31" aria-pressed="true">Drive</button>
+  <button id="cab31" aria-controls="cabTools30" aria-pressed="false">Cab controls</button>
+  <button id="setup31" aria-controls="setupPane31" aria-pressed="false">Tuning</button>
+ </nav>
+ <section id="drivePane31">
+ <p id="guide29">Follow the gold prompt. Hold GAS to drive and BRAKE to stop. The orange line on the map is your route. Tap the map to see it all.</p>
+ <div class="driveGrid29"><button id="toggle28">Use wheel</button><button id="matic28">Automatic</button><button id="recover28">Recover on road</button><button id="map40" aria-pressed="true">Map on screen</button><button id="route28">Routes</button><button id="step28">Step out</button><button id="signal28">Hazards</button><button id="music28">Music</button><button id="photoGo39">Photo mode</button><button id="menu28">Settings</button><button id="home29">Main menu</button></div>
+ <div class="checkpoint33"><button id="save33">Save trip</button><button id="quickBreak33" hidden>Quick chai</button><output id="saveStatus33" role="status"></output></div>
+ </section>
+ <section id="setupPane31" hidden>
+ <div class="tune30">
+ <label class="quality29">Screen<select id="turn40"><option value="wide">Horizontal</option><option value="upright">Portrait</option></select></label>
+ <label class="quality29">Touch steering<select id="steer31"><option value="1">Standard</option><option value="0.72">Gentle</option><option value="1.25">Quick</option></select></label>
+ <label class="quality29">Graphics<select id="detail29" aria-label="Phone graphics"><option value="0">Performance</option><option value="3">Balanced</option><option value="1">High</option><option value="2">Ultra</option><option value="4">Custom</option></select></label>
+ <label class="quality29">Traffic<select id="traffic30" aria-label="Road traffic"><option value="0">Empty</option><option value="10">Light</option><option value="16">Moderate</option><option value="22">Normal</option><option value="28">Busy</option></select></label>
+ <label class="quality29">Frame rate<select id="rate32" aria-label="Frame rate"><option value="0">Auto</option><option value="30">Steady 30</option><option value="60">Up to 60</option><option value="saver">Battery saver</option></select></label>
+ <label class="quality29">Driver view<select id="view34"><option value="road">Road focus</option><option value="high">High seat</option><option value="wheel">Wheel close</option><option value="full">Whole wheel</option><option value="seat">Seat setting</option><option value="wide">Wide</option></select></label>
+ <label class="quality29">Resolution<select id="scale34"><option value="1">Adaptive</option><option value="0">Fixed</option></select></label>
+ </div>
+ <button type="button" id="again38">First-drive guide</button>
+ <p id="quality34" aria-live="polite"></p>
+ <p id="meter32" role="status"></p>
+ <p id="note31" role="status">Gentle makes smaller corrections easier. If the drive slows down, try Light traffic first.</p>
+ </section>
+ <section id="cabTools30" hidden>
+ <div class="driveGrid29"><button id="left30">← Left</button><button id="right30">Right →</button><button id="lights30">Headlights</button><button id="wipers30">Wipers</button><button id="wash30">Wash glass</button><button id="cruise30">Cruise</button><button id="descent36">Downhill hold</button><button id="retarder36">Retarder</button><button id="assist36">Traffic alerts</button></div>
+ <label class="quality29">Conditions<select id="weather30" aria-label="Driving conditions"><option value="day">Morning</option><option value="sunset">Sunset</option><option value="night">Night</option><option value="rain">Monsoon</option><option value="nightRain">Night rain</option><option value="noon">Midday</option></select></label>
+ <label class="quality29" id="rainRow30" hidden>Rain<select id="rain30" aria-label="Rain strength"><option value="light">Light rain</option><option value="heavy">Heavy rain</option></select></label>
+ <p id="cruiseInfo30">Set cruise above 11 km/h. Tap BRAKE to cancel.</p>
+ </section>
+ <details><summary>Driving tips</summary><p>Pull up in the marked bay. Set P and open the doors to board. For reverse, tap R and hold BACK. Tap D to drive forward again.</p><p>Once you’re moving forward, the door and reverse buttons switch to turn signals. Slow to a stop to bring them back.</p><p>Hold the arrows or turn the touch wheel with your thumb. Lift to centre it. Tap the camera to switch between inside and outside views.</p></details>
+</dialog>
+<div id="loading"><div><img src="../logo.svg" class="splash27" alt="VP Bus Simulator 2027"><div class="loader"></div><span id="status" role="status">Preparing the depot…</span><a id="reload27" hidden href="">Try again</a></div></div>
+<script type="module" src="bootstrap.js?v=44.0"></script><output id="driverWarning" hidden style="position:absolute;top:12%;left:2%;padding:8px;background:#341e13ee;color:#ffe3a2;border-radius:4px;z-index:100;font:13px system-ui">Driver assets unavailable · Lightweight hands active</output>
+</body></html>
+

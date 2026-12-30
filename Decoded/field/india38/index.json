@@ -1,0 +1,67 @@
+{
+  "version": 1,
+  "rate": 24000,
+  "clips": [
+    {
+      "family": "regional",
+      "name": "idle",
+      "count": 144000,
+      "cycles": 180
+    },
+    {
+      "family": "regional",
+      "name": "body",
+      "count": 144000,
+      "cycles": 396
+    },
+    {
+      "family": "regional",
+      "name": "pull",
+      "count": 144000,
+      "cycles": 420
+    },
+    {
+      "family": "scene",
+      "name": "rain",
+      "count": 132000,
+      "cycles": 1
+    },
+    {
+      "family": "scene",
+      "name": "street",
+      "count": 206400,
+      "cycles": 1
+    },
+    {
+      "family": "scene",
+      "name": "market",
+      "count": 192000,
+      "cycles": 1
+    },
+    {
+      "family": "scene",
+      "name": "honkA",
+      "count": 14880,
+      "cycles": 0
+    },
+    {
+      "family": "scene",
+      "name": "honkB",
+      "count": 27600,
+      "cycles": 0
+    },
+    {
+      "family": "scene",
+      "name": "wiper",
+      "count": 14880,
+      "cycles": 0
+    },
+    {
+      "family": "horns",
+      "name": "regional",
+      "count": 64800,
+      "cycles": 0
+    }
+  ],
+  "credits": "docs/AUDIO38.md"
+}

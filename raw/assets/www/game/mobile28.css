@@ -1,0 +1,525 @@
+/* Touch layout. The same actions, vehicles, trip and saved profiles as desktop. */
+.mobile28,#coachHelp28:not([open]){display:none}
+html.phone28{--foam:#f4f7fd;--tangerine:#ffbe55;--padl:max(12px,env(safe-area-inset-left));--padr:max(12px,env(safe-area-inset-right));--padt:max(8px,env(safe-area-inset-top));--padb:max(10px,env(safe-area-inset-bottom));--glass28:#07182bec;--rail28:clamp(41px,10.4vh,51px);-webkit-text-size-adjust:100%;text-size-adjust:100%}
+.phone28 :is(button,select){-webkit-tap-highlight-color:transparent;touch-action:manipulation}
+.phone28 :is(#game,#hud,#overlay,#opening6,#loading){height:100%;height:100dvh;max-width:100vw}
+.phone28 #opening6,.phone28 #opening6.live9{display:flex;gap:9px;background:radial-gradient(circle at 15% 18%,#142c42,#081522 65%);padding:var(--padt) var(--padr) var(--padb) var(--padl);justify-content:space-between;overscroll-behavior:contain;touch-action:var(--pan41,pan-y)}
+.phone28 #opening6:before,.phone28 #opening6:after,.phone28 #opening6 #heroFoot8{display:none}
+.phone28 #opening6 .banner8{gap:8px;border:0;flex-shrink:0;padding:0;min-height:38px;flex-wrap:wrap}
+.phone28 #opening6 .ident8,.phone28 #opening6 .top9{display:flex;align-items:center;gap:8px}
+.phone28 #opening6 .ident8 img{width:38px;height:38px;object-fit:contain}
+.phone28 #opening6 .ident8 .signed27{display:flex;gap:7px;align-items:center;font-size:13px}
+.phone28 #opening6 .signed27 img{border-radius:50%;object-fit:cover;width:34px;height:34px;object-position:50% 43%}
+.phone28 #opening6 .ident8 span{display:block}
+.phone28 #opening6 .ident8 small{font-size:10px;margin:0 0 2px}
+.phone28 #opening6 :is(#lang9,.fullscreen27,.mode8 button){font-size:12px;min-height:34px;padding:6px 10px}
+.phone28 #opening6 .start8{display:grid;flex:1 0 auto;align-items:center;grid-template-columns:minmax(0,1.07fr) minmax(0,1fr);gap:clamp(12px,3vw,42px);width:100%;margin:0;padding:0;max-width:1060px;align-self:center}
+.phone28 #opening6 #preview9{display:flex;position:relative;inset:auto;flex-direction:column;align-items:stretch;gap:8px;color:#fff;min-width:0}
+.phone28 #photo28{display:block;width:100%;height:clamp(106px,43dvh,340px);border-radius:13px;object-fit:cover;object-position:50% 48%;background:#0c1c2c}
+.phone28 #opening6 .sign9{justify-content:space-between;gap:5px;text-align:center}
+.phone28 #opening6 .sign9 small{font-size:10px;letter-spacing:.06em}
+.phone28 #opening6 .sign9 strong{font-size:clamp(16px,2.6vw,24px);margin:2px 0 0}
+.phone28 #opening6 .sign9 button{width:40px;height:40px;border:1px solid #a0c8e958;padding:0;background:#102435;font-size:24px}
+.phone28 #opening6 #tour8,.phone28 #opening6 #free8{display:flex;flex-direction:column;min-width:0;gap:8px;margin:0}
+.phone28 #opening6 #tour8>:is(.kicker8,h1,.line9,p),.phone28 #opening6 #quickWord9{display:none}
+.phone28 #opening6 .departure81{order:-1;margin:0;padding:0;border:0;display:flex;flex-direction:column;gap:7px;width:100%}
+.phone28 #opening6 #auto28{display:block;color:#ffc36a;text-transform:uppercase;font-weight:700;font-size:11px;letter-spacing:.1em}
+.phone28 #opening6 .start8 select{width:100%;max-width:100%;font-size:16px;color:white;background-color:#192d40;height:44px;margin:0;padding:5px 25px 5px 10px}
+.phone28 #opening6 .start8 #quickNote9{display:block;font-size:12px;line-height:1.24;max-width:100%;margin:0;color:#c7d4df}
+.phone28 #opening6 .primary8{display:flex;gap:6px;width:100%;margin:0;flex-wrap:wrap}
+.phone28 #opening6 .start8 .primary8 button{display:flex;justify-content:center;align-items:center;gap:6px;font-size:13px;min-height:39px;line-height:1.2;padding:6px 9px;flex:1 0 auto;background:#152c40;color:white;border:1px solid #8bacbf46}
+.phone28 #opening6 .primary8 #start6,.phone28 #opening6 .primary8 #launchCar8{background:var(--tangerine);color:#0c1923;font-weight:750;min-height:44px;order:-2}
+.phone28 #opening6 #resume6{order:1}
+.phone28 #opening6 #free8 h1{font-size:28px;margin:0}
+.phone28 #opening6 #free8 .selects8{display:grid;grid-template-columns:1.3fr 1fr;gap:7px}
+.phone28 #opening6 footer{padding:0;border-top:1px solid #eee2;flex-shrink:0}
+.phone28 #opening6 .startNav{display:flex;align-items:center;width:100%;flex-wrap:wrap;justify-content:space-between;gap:4px}
+.phone28 #opening6 .startNav button{font-size:12px;padding:5px;min-height:35px}
+.phone28 #opening6 .startNav #tune9{display:none}
+.phone28 #opening6[hidden],.phone28 #opening6 [hidden],.phone28 #hud [hidden],.phone28 #rotate28[hidden],.phone28 #hud[hidden]{display:none!important}
+/* Keep content-sized items out of the windscreen and use the safe area
+   for the two thumb controls. Browser chrome is measured in dynamic units. */
+#deck29{display:none}
+html.phone28{
+ --rail28:clamp(42px,11dvh,52px);--gap29:clamp(6px,1vw,10px);--tool35:calc(var(--rail28) + 2px);
+ --drive29:clamp(49px,min(9.5vw,17dvh),85px);
+ --aux29:clamp(42px,min(7.9vw,13dvh),54px);
+ --turn29:clamp(101px,min(23vw,32dvh),162px);
+ --gas29:clamp(73px,24dvh,126px);--arrows29:clamp(62px,19dvh,98px);
+ --thumb29:var(--arrows29);--deck29:0px;--stack35:8px;
+ --align35:calc((var(--drive29) - var(--aux29)) / 2);
+ --top29:calc(var(--padt) + var(--rail28) + 7px);
+ --glass28:linear-gradient(153deg,#13283df5,#071626ee);
+ --edge29:1px solid #deeeff3d;
+ --shadow29:inset 0 1px 0 #ffffff0f,0 2px 5px #0002;
+}
+.phone28 #hud #touch:has(#steering:not([hidden])){--thumb29:var(--turn29);--wheelInset35:calc((var(--turn29) - 2 * var(--aux29) - var(--gap29)) / 2)}
+.phone28 #hud:not(.onFoot81):not([hidden]){display:block!important;padding:0;opacity:1!important}
+.phone28 #hud :is(#tools,#controls,#gauge,#panel,#coachHint9,#tiny,#flags,#imperial9,#swing11),.phone28 #pointer8,.phone28 #hud:not(.onFoot81) :is(#hint,#break81){display:none!important}
+.phone28 #hud :is(#console28,#strip28){
+ display:flex;position:absolute;top:var(--padt);align-items:center;min-width:0;
+ border-radius:14px;background:var(--glass28);box-shadow:var(--shadow29);border:var(--edge29);overflow:hidden
+}
+.phone28 #hud #console28{left:var(--padl);width:100%;max-width:min(33vw,calc(35vw - var(--padl) - 8px),280px)}
+.phone28 #hud #strip28{right:var(--padr)}
+.phone28 #hud :is(#console28 button,#strip28 button,#tip28,#touch button){
+ -webkit-user-select:none;-webkit-touch-callout:none;user-select:none;touch-action:none;transition:none;
+ border:none;min-width:0;padding:0;color:var(--foam);background:transparent;font-variant-numeric:tabular-nums
+}
+.phone28 #hud :is(#instrument28,#console28 button,#strip28 button){display:flex;align-items:center;justify-content:center;height:var(--rail28);min-height:0}
+.phone28 #hud #console28 #instrument28{display:grid;grid-template-columns:minmax(3ch,auto) minmax(2ch,auto);align-content:center;justify-items:center;font-variant-numeric:tabular-nums;flex:none;padding:0 7px;column-gap:5px;white-space:nowrap}
+.phone28 #instrument28 b{font-size:22px;font-weight:720;line-height:1.22;letter-spacing:-.04em;min-width:3ch;text-align:center}
+.phone28 #instrument28 small{font-size:10px;letter-spacing:0;color:#c2d6e3;line-height:1.1}
+.phone28 #instrument28 strong{grid-area:1 / 2 / 3 / 3;font-size:14px;color:var(--tangerine);font-weight:750;min-width:2ch;text-align:center}
+@media(min-width:476px),(orientation:portrait){
+ .phone28 #instrument28 strong[data-signal]:not([data-signal=""])::after{display:block;content:attr(data-signal);font-size:10px;color:#86f5bc;line-height:1}
+}
+.phone28 #hud #console28 #phoneTrip28{position:relative;flex:1;flex-direction:column;align-items:flex-start;padding:0 9px;gap:2px;font-size:13px;text-align:left;line-height:1.15;overflow:hidden}
+.phone28 #hud #phoneTrip28:before,.phone28 #hud #strip28 button+button:before{position:absolute;content:"";left:0;top:22%;bottom:22%;width:1px;background:#b3cdea3d}
+.phone28 #phoneTrip28 :is(span,small){display:block;overflow:hidden;width:100%;text-overflow:ellipsis;white-space:nowrap;letter-spacing:0}
+.phone28 #phoneTrip28 small{font-size:clamp(12px,1.48vw,13px);font-weight:650;color:var(--tangerine)}
+.phone28 #hud #phoneTrip28[data-reserve=true]:not([aria-pressed=true]) small{color:#ffac9f;font-weight:750}
+.phone28 #hud #strip28 button{position:relative;width:var(--tool35);font-size:20px;font-weight:600}
+.phone28 :is(#strip28,#rotate28,#steerBtns) svg{fill:none;stroke:currentColor;stroke-linecap:round;stroke-linejoin:round;stroke-width:2}
+.phone28 #strip28 svg{width:21px;height:21px}
+.phone28 #hud #gps:not([hidden]){
+ display:block;position:absolute;top:var(--top29);left:var(--padl);
+ width:min(25vw,184px,max(74px,calc((100dvh - var(--top29) - var(--turn29) - var(--aux29) - var(--padb) - 23px)*1.5)));
+ height:auto;aspect-ratio:520/336;min-height:0;border-radius:12px;padding:0;overflow:hidden;z-index:2;border:var(--edge29)
+}
+.phone28 #gps #mini{display:block;width:100%;height:100%}
+.phone28 #gps :is(#road,#north){display:none}
+.phone28 .touch #hud #touch{display:block;position:absolute;inset:0;pointer-events:none}
+.phone28 #hud #touch :is(#steering,#steerBtns,#pedals,#aux,#gearTouch){
+ position:absolute;bottom:var(--padb);gap:var(--gap29);align-items:flex-end;transform:none
+}
+.phone28 #hud #touch :is(#steering,#steerBtns){left:var(--padl)}
+.phone28 #hud #touch #steering{width:var(--turn29);height:var(--turn29);touch-action:none;pointer-events:auto;-webkit-touch-callout:none}
+.phone28 #hud #steering svg{width:100%;height:100%;pointer-events:none;will-change:transform}
+.phone28 #hud #touch #pedals{right:var(--padr)}
+.phone28 #hud #touch button{
+ pointer-events:auto;display:flex;align-items:center;justify-content:center;min-height:0;font-weight:700;
+ background:linear-gradient(180deg,#12283ce8,#071522f5);border:var(--edge29);box-shadow:var(--shadow29);border-radius:14px;
+ transition:background-color .08s,transform .08s;letter-spacing:0
+}
+.phone28 #hud #touch #steerBtns button{width:var(--drive29);height:var(--arrows29)}
+.phone28 #hud #steerBtns svg{width:27px;height:27px;stroke-width:3}
+.phone28 #hud #touch #pedals button{
+ touch-action:none;
+ width:var(--drive29);height:calc(.80 * var(--gas29));font-size:clamp(11px,1.8vw,14px);
+ background:linear-gradient(180deg,#44252cee,#221a24fa);color:#ffbcb4;border:1px solid #fe948977;
+ box-shadow:inset 0 -4px #ff8074,0 3px 8px #0002;flex-direction:column;gap:10px
+}
+.phone28 #hud #touch #pedals button:before{content:"";width:38%;height:11px;background:repeating-linear-gradient(currentColor 0 1.5px,transparent 1.5px 4px);opacity:.54}
+.phone28 #hud #touch #pedals button[data-pressure36]::before{
+ content:attr(data-pressure36);width:auto;line-height:11px;font-size:12px;
+ font-weight:800;font-variant-numeric:tabular-nums;background:none;opacity:1;pointer-events:none
+}
+.phone28 #hud #touch #pedals #gas28{
+ height:var(--gas29);color:#adffe6;background:linear-gradient(180deg,#125346f2,#092a2bf7);
+ border-color:#69f2c882;box-shadow:inset 0 -4px #61edbc,0 3px 8px #0002
+}
+.phone28 #hud #touch #aux{inset:0;transform:none;display:block;pointer-events:none}
+.phone28 #hud #touch #aux button,.phone28 #hud #touch #gearTouch button{
+ width:var(--aux29);height:var(--aux29);border-radius:50%;font-size:16px;font-weight:680
+}
+.phone28 #hud #touch #aux button{position:absolute;bottom:calc(var(--padb) + var(--thumb29) + var(--stack35))}
+.phone28 #hud #touch #aux [data-key=h]{left:calc(var(--padl) + var(--wheelInset35,var(--align35)))}
+.phone28 #hud #touch #aux #park28{left:calc(var(--padl) + var(--wheelInset35,var(--align35)) + var(--aux29) + var(--gap29))}
+/* Horn and parking brake stand above the route display, at the height they
+   already have over the touch wheel, where the open map leaves them room. */
+@media(orientation:landscape){.phone28 #hud #touch #aux :is([data-key=h],#park28){bottom:calc(var(--padb) + var(--turn29) + var(--stack35))}}
+.phone28 #hud #touch #aux :is(#doors28,#reverse,#blinkerL32,#blinkerR32){bottom:calc(var(--padb) + var(--gas29) + var(--stack35))}
+.phone28 #hud #touch #aux :is(#doors28,#blinkerL32){right:calc(var(--padr) + var(--align35) + var(--drive29) + var(--gap29))}
+.phone28 #hud #touch #aux :is(#reverse,#blinkerR32){right:calc(var(--padr) + var(--align35))}
+.phone28 #hud #touch #gearTouch{right:calc(var(--padr) + var(--align35));gap:calc(var(--gap29) + 2 * var(--align35));bottom:calc(var(--padb) + var(--gas29) + var(--aux29) + 2 * var(--stack35))}
+.phone28 #hud #touch #gearTouch button{font-size:21px}
+.phone28 #hud #touch button:is(.held,:active,[aria-pressed=true]),.phone28 #hud #touch #pedals #gas28.held,.phone28 #hud #strip28 button:active,.phone28 #hud #console28 #phoneTrip28[aria-pressed=true]{
+ color:#061729;background:#ffbf57;border-color:#ffd48c;box-shadow:inset 0 1px #fff5
+}
+.phone28 #hud #touch #pedals #gas28.held{background:#72f9c9}
+.phone28 #hud #touch #pedals #brake28.held{background:#ff9386;color:#34151a}
+.phone28 #hud #phoneTrip28[aria-pressed=true] small{color:#28394a;font-weight:650}
+.phone28 #hud button#tip28{
+ display:block;position:absolute;left:50%;top:var(--padt);transform:translateX(-50%);min-height:var(--rail28);
+ width:max-content;max-width:28vw;padding:6px 12px;border-radius:13px;color:#091826;background:linear-gradient(#ffcf79,#ffb94e);
+ border:1px solid #ffda96;box-shadow:var(--shadow29);font-weight:750;font-size:clamp(13px,1.7vw,15px);line-height:1.19;
+ white-space:normal;overflow-wrap:anywhere
+}
+.phone28 #hud button#tip28:disabled{color:white;background:var(--glass28);opacity:1;font-weight:560;pointer-events:none;border:var(--edge29)}
+.phone28 #hud button#tip28:active:not(:disabled){background:#fff1cc}
+.phone28 #hud :is(#toast,#caption11){left:50%;top:calc(var(--top29) + 10px);max-width:36vw;font-size:12px;padding:6px 10px;background:#031425f5;pointer-events:none;max-height:16dvh;overflow:hidden}
+.phone28 #hud #caption11:not([hidden])~#toast{display:none}
+.phone28 #hud #enableAudio{position:absolute;right:var(--padr);top:var(--top29);padding:4px 6px;max-width:21vw;min-height:40px;font-size:12px;background:#10283cf0}
+.phone28 #hud button:focus-visible{outline:2px solid #fff;outline-offset:2px}
+.phone28 #hud.onFoot81 :is(#console28,#strip28,#gps,#touch,#tip28){display:none!important}
+/* The action hint and alerts flow above the walking controls, even if
+   the phone rotates, the bag button appears or the keys wrap. */
+.phone28 #hud.onFoot81:not([hidden]){
+ display:grid;grid-template-rows:auto minmax(0,1fr) auto auto auto;justify-items:center;gap:5px;
+ grid-template-columns:minmax(0,1fr);padding:var(--padt) var(--padr) var(--padb) var(--padl)
+}
+.phone28 #hud.onFoot81 #break81{grid-row:1;max-width:100%;font-size:13px;line-height:1.25;padding:6px 10px}
+.phone28 #hud.onFoot81 #toast{grid-row:3;position:static;transform:none;max-width:100%;margin:0}
+.phone28 #hud.onFoot81 #hint{grid-row:4;max-width:100%;padding:6px 10px;min-height:44px;display:grid;place-items:center}
+.phone28 #hud.onFoot81:has(#teaKeys9:not([hidden])) #hint{margin:0}
+.phone28 #hud.onFoot81 #teaKeys9{position:static;grid-row:5;width:min(100%,620px);gap:4px;flex-wrap:wrap}
+.phone28 #hud.onFoot81 #teaKeys9 button{flex:1 1 0;min-width:0;padding:4px 0;min-height:44px;background:#0b2236f5;color:white;font-size:13px;font-weight:700}
+.phone28 #hud.onFoot81 #teaKeys9 button:nth-child(-n+4){font-size:22px}
+.phone28 #hud.onFoot81 #teaKeys9 button:is(.held,:active){color:#122131;background:var(--tangerine)}
+@media(max-width:510px){
+ .phone28 #hud.onFoot81 #teaKeys9 button{flex-basis:16%}
+ .phone28 #hud.onFoot81 #teaKeys9 button:nth-child(-n+4){flex-basis:21%}
+}
+.phone28 #coachHelp28,.phone28 #rotate28{background:#0b1c2d;color:white;padding:16px;border:0;border-radius:18px}
+.phone28 #coachHelp28{max-width:min(calc(100vw - var(--padl) - var(--padr)),520px);width:100%;max-height:calc(100dvh - var(--padt) - var(--padb));overflow:auto;overscroll-behavior:contain;touch-action:var(--pan41,pan-y);margin:auto;scrollbar-width:thin;scroll-padding-block:68px 8px}
+.phone28 #coachHelp28 #guide29{white-space:pre-line;overflow-wrap:anywhere}
+.phone28 #coachHelp28 #guide29::first-line{color:#f1f6ff;font-weight:650}
+.phone28 #coachHelp28::backdrop{background:#030c19be}
+.phone28 :is(#coachHelp28,#rotate28) h2{font-size:19px;letter-spacing:-.03em;margin:0;overflow-wrap:anywhere}
+.phone28 :is(#coachHelp28,#rotate28) p{color:#c5d7e6;font-size:14px;line-height:1.43;margin:10px 0}
+.phone28 #coachHelp28 header,.phone28 #coachHelp28 .quality29{display:flex;align-items:center;justify-content:space-between;padding:0 0 10px;gap:10px}
+.phone28 #coachHelp28 .driveGrid29{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}
+.phone28 :is(#coachHelp28,#rotate28) button{min-height:44px;padding:6px;border-radius:10px;color:white;background:#1c354d;font-size:13px;border:1px solid #6392b659}
+.phone28 #coachHelp28 #resume28,.phone28 #rotate28 #landscape28{color:#0b1a26;background:var(--tangerine);font-weight:750;padding-inline:14px;white-space:nowrap}
+.phone28 #coachHelp28 .quality29{font-size:14px;padding:10px 0}
+.phone28 #coachHelp28 select{width:min(54vw,215px);height:42px;font-size:16px}
+.phone28 #coachHelp28 summary{color:#f4cb86;padding:8px 0;font-size:14px}
+.phone28 #rotate28{display:flex;text-align:center;flex-direction:column;align-items:center;justify-content:safe center;gap:12px;position:fixed;inset:0;z-index:1000;border-radius:0;background:radial-gradient(ellipse at top,#153858,#061423);overflow:auto;overscroll-behavior:contain;padding:var(--padt) var(--padr) var(--padb) var(--padl)}
+.phone28 #rotate28>*{flex-shrink:0}
+.phone28 #rotate28 svg{color:var(--tangerine);margin:6px;width:80px;height:auto}
+.phone28 #rotate28 p,.phone28 #rotate28 button{width:min(100%,300px)}
+.phone28 #overlay :is(input,select){font-size:16px;min-width:0}
+.phone28 #overlay button{touch-action:manipulation}
+.phone28 #overlay{backdrop-filter:none;-webkit-backdrop-filter:none;background:#051120ed}
+.phone28 #overlay .content{overflow:hidden}
+.phone28 #overlay #pane{overflow:auto;overscroll-behavior:contain}
+.phone28 #overlay .deskHead81{flex-shrink:0}
+.phone28 #mediaPanel{max-height:calc(100dvh - var(--padt) - var(--padb));max-width:calc(100vw - var(--padl) - var(--padr));overflow:auto;overscroll-behavior:contain;bottom:var(--padb)}
+.phone28 #mediaPanel :is(input,select){font-size:16px}
+.phone28 #loading:not([hidden]){z-index:40;background:#08192cf7}
+.phone28 #opening6 .banner8{width:100%;justify-content:space-between;align-items:center}
+.phone28 #opening6 .top9{margin-left:auto}
+html.phone28 #opening6 .start8{width:100%;max-width:min(100%,1120px);padding:0}
+html.phone28 #opening6 .start8 #tour8{max-width:100%;width:100%}
+.phone28 #opening6 #preview9{gap:7px}
+.phone28 #opening6 .selects8{min-width:0;margin:0}
+.phone28 #opening6 .selects8 label{min-width:0}
+.phone28 #opening6 .start8 select{min-width:0;min-height:41px;border-color:#acc3d359;font-weight:550}
+.phone28 #opening6 :is(#start6,#launchCar8){border-color:#ffca71}
+.phone28 #opening6 .ident8 .signed27{padding-left:7px;margin:0}
+.phone28 #opening6 .ident8 .signed27 span{font-size:13px}
+.phone28 #opening6 #preview9 img{outline:1px solid #caddff29;outline-offset:-1px}
+.phone28 #opening6 .sign9 button{flex-shrink:0}
+.phone28 #opening6 .startNav button{border:0}
+.phone28 #opening6 footer{width:100%}
+.phone28 #opening6 #free8 .kicker8{display:none}
+@media(max-width:775px){
+ .phone28 #opening6 .fullscreen27{display:none}
+ .phone28 #opening6 .start8 .primary8 button{font-size:12px;padding:5px 7px}
+ .phone28 #opening6 .start8{grid-template-columns:minmax(0,.95fr) minmax(0,1.05fr)}
+ .phone28 #hud #console28 #phoneTrip28{padding:0 7px;font-size:12px}
+ .phone28 #hud #console28 #instrument28{padding:0 5px;column-gap:3px}
+ .phone28 #instrument28 b{font-size:20px}
+ .phone28 #hud button#tip28{max-width:30vw}
+}
+@media(max-width:665px){
+ .phone28 #opening6 .ident8 .signed27{display:none}
+ .phone28 #opening6 .start8{gap:10px}
+ .phone28 #hud button#tip28{max-width:30vw;padding:4px 6px;font-size:13px}
+ .phone28 #hud #console28{max-width:min(31vw,calc(35vw - var(--padl) - 6px))}
+ html.phone28{--tool35:42px}
+ .phone28 #hud #enableAudio{font-size:11px;padding:4px}
+}
+@media(max-height:365px) and (orientation:landscape){
+ .phone28 #opening6,.phone28 #opening6.live9{gap:4px}
+ .phone28 #opening6 .start8 #quickNote9{display:none}
+ .phone28 #opening6 .primary8 button{min-height:35px}
+ .phone28 #opening6 .startNav button{min-height:31px}
+ .phone28 #coachHelp28{padding:12px}
+ .phone28 #coachHelp28 p{font-size:12px}
+ .phone28 #opening6 .selects8{grid-template-columns:1fr 1fr}
+ .phone28 #opening6 #free8 h1{font-size:20px}
+ .phone28 #opening6 .start8 :is(#tour8,#free8){gap:6px}
+ .phone28 #opening6 #photo28{height:clamp(96px,40dvh,145px)}
+}
+@media(max-height:380px) and (orientation:landscape){
+ /* The rival switch shares the first line, so the buttons below stay on the
+    screen when there is also a saved service to continue. */
+ .phone28 #opening6 .departure81{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center}
+ .phone28 #opening6 .departure81>*{grid-column:1 / -1}
+ .phone28 #opening6 .departure81 #auto28{grid-area:1 / 1;letter-spacing:.05em;line-height:1.25}
+ .phone28 #opening6 .departure81 #rival39{grid-area:1 / 2;margin:0;padding:5px 10px;font-size:12px}
+}
+@media(orientation:portrait){
+ html.phone28{
+  --deck29:calc(var(--padb) + max(clamp(180px,25dvh,228px),var(--turn29) + var(--aux29) + 16px));--thumb29:var(--turn29);
+  --turn29:clamp(106px,32vw,154px);--drive29:clamp(52px,15vw,80px);
+  --gas29:clamp(94px,13dvh,123px);--arrows29:var(--gas29);
+  --aux29:clamp(42px,11vw,52px)
+ }
+ .phone28 #deck29{display:block;position:fixed;bottom:0;left:0;right:0;height:var(--deck29);background:linear-gradient(#0d2135,#061320);border-top:1px solid #49647a;pointer-events:none}
+ .phone28 #game:not(.hall29){height:calc(100dvh - var(--deck29));bottom:auto}
+ .phone28 #opening6 .start8{display:flex;flex-direction:column;justify-content:center;gap:16px}
+ .phone28 #opening6 .start8>div{width:100%}
+ .phone28 #opening6 .banner8{flex-direction:row;align-items:center;gap:4px;flex-wrap:nowrap}
+ .phone28 #opening6 .ident8 img{width:30px;height:30px}
+ .phone28 #opening6 .startNav{justify-content:center}
+ .phone28 #opening6 #photo28{height:clamp(105px,24dvh,320px)}
+ .phone28 #opening6 .mode8 button,.phone28 #opening6 #lang9{font-size:11px;padding:6px}
+ .phone28 #opening6 .top9{gap:3px}
+ .phone28 #hud #console28{max-width:min(304px,calc(100vw - var(--padl) - var(--padr) - 3 * var(--tool35) - 12px))}
+ .phone28 #hud button#tip28{top:var(--top29);max-width:calc(100vw - var(--padl) - var(--padr));padding-inline:13px}
+ .phone28 #hud #gps:not([hidden]){top:calc(var(--top29) + var(--rail28) + 9px);width:min(38vw,180px)}
+ .phone28 #hud :is(#toast,#caption11){top:calc(var(--top29) + var(--rail28) + 9px);max-width:45vw}
+ .phone28 #hud #enableAudio{top:calc(var(--top29) + var(--rail28) + 9px);right:var(--padr);font-size:11px;padding:4px}
+ .phone28 #hud:not(.onFoot81):has(#gps:not([hidden])) :is(#toast,#caption11){transform:none;left:auto;right:var(--padr)}
+ .phone28 #hud:not(.onFoot81):has(#gps:not([hidden])):has(#enableAudio:not([hidden])) :is(#toast,#caption11){top:calc(var(--top29) + var(--rail28) + 62px)}
+ .phone28 #hud #touch #gearTouch{left:50%;right:auto;bottom:calc(var(--padb) + 8px);transform:translateX(-50%);flex-direction:column;gap:var(--gap29)}
+ .phone28 #hud #touch #gearTouch button{width:42px;height:42px}
+ .phone28 #hud #touch #aux button{bottom:calc(var(--deck29) - var(--aux29) - 10px)!important}
+ .phone28 #coachHelp28 .driveGrid29{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media(max-width:520px) and (orientation:landscape){
+ .phone28 #hud #console28{max-width:calc(35vw - var(--padl) - 6px)}
+ .phone28 #opening6 .startNav button{font-size:11px;padding:4px}
+ .phone28 #opening6 .start8 .primary8 button{font-size:11px;padding-inline:5px}
+ .phone28 #opening6 .sign9 strong{font-size:14px}
+ .phone28 #opening6 .sign9 small{font-size:9px}
+}
+@media(max-width:475px) and (orientation:landscape){
+ .phone28 #hud #console28 #instrument28{grid-template-columns:auto;padding:0 5px}
+ .phone28 #hud #instrument28 strong{grid-area:2 / 1;font-size:12px}
+ .phone28 #hud #instrument28 small{display:none}
+}
+/* Keep a row for audio unlock above the manual gear buttons when a phone
+   browser leaves as little as 280 CSS pixels below its address bar. */
+@media(max-height:306px) and (orientation:landscape){
+ html.phone28{--gas29:68px;--stack35:5px;--top29:calc(var(--padt) + var(--rail28) + 4px)}
+ .phone28 #hud #enableAudio{min-height:37px}
+ .phone28 #hud #touch #pedals button{gap:5px}
+}
+@media (max-height:440px){
+ .phone28 #overlay main{height:97dvh;max-height:97dvh;max-width:97vw}
+ .phone28 #overlay main .deskHead81 button{min-height:39px}
+ .phone28 #overlay #brand,.phone28 #overlay .sidebarFoot{display:none}
+ .phone28 #overlay .options{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+
+.phone28 #coachHelp28 .tune30{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.phone28 #coachHelp28 .tune30 label{display:grid;grid-template-columns:minmax(0,1fr);gap:4px;font-size:12px;color:#bdd2e2}
+.phone28 #coachHelp28 .tune30 select{width:100%;min-width:0;border-radius:8px;background:#122b40;color:white;border:1px solid #42617a;padding:0 8px}
+.phone28 #coachHelp28 header{position:sticky;top:-1px;background:#0b1c2d;z-index:2}
+.phone28 #hud button#tip28[data-bend30="1"]{color:#ffce76;background:#0a1b2ff2;border-color:#e4ad5466;font-variant-numeric:tabular-nums}
+.phone28 #hud #statsLive{top:calc(var(--top29) + 10px);left:50%;right:auto;transform:translateX(-50%);font-size:11px;pointer-events:none;max-width:36vw}
+.phone28 #hud:has(#statsLive:not([hidden])) #toast{visibility:hidden}
+.phone28 #hud:has(#caption11:not([hidden])) #statsLive{visibility:hidden}
+@media (orientation:portrait){
+ .phone28 #hud #statsLive{top:calc(var(--top29) + var(--rail28) + 10px);max-width:45vw}
+ .phone28 #hud:not(.onFoot81):has(#gps:not([hidden])) #statsLive{transform:none;left:auto;right:var(--padr)}
+ .phone28 #hud:not(.onFoot81):has(#gps:not([hidden])):has(#enableAudio:not([hidden])) #statsLive{top:calc(var(--top29) + var(--rail28) + 62px)}
+}
+
+.phone28 #coachHelp28 details{border-top:1px solid #ffffff26}
+.phone28 #coachHelp28 summary{cursor:pointer;min-height:42px;display:list-item;line-height:24px}
+/* As inline text the arrow lost its width and showed as a stray cursor. */
+.phone28 #coachHelp28 summary::after{display:inline-block;margin:0 0 4px 10px}
+.phone28 #desk81 #cancel81 span{display:none}
+.phone28 #coachHelp28 button[aria-pressed=true]{color:#092136;background:#ffcb76}
+.phone28 #coachHelp28 button:disabled{opacity:.52}
+.phone28 #coachHelp28 header{top:-16px;padding-top:10px}
+@media (max-height:410px){
+ .phone28 #coachHelp28 header{top:-12px;padding:5px 0}
+ .phone28 #coachHelp28 #heading29{display:none}
+ .phone28 #coachHelp28 #guide29{margin:3px 0 9px}
+ .phone28 #coachHelp28 #helpTitle28{font-size:16px}
+}
+/* Keep the active controls within reach on short landscape screens. */
+.phone28 #coachHelp28 section[hidden]{display:none}
+.phone28 #coachHelp28 .sections31{display:grid;grid-template-columns:1fr 1.55fr 1fr;gap:4px;border-bottom:1px solid #54738b80;margin:0 0 6px}
+.phone28 #coachHelp28 .sections31 button{background:transparent;border:none;border-bottom:3px solid transparent;border-radius:0;color:#ccdae5;font-weight:650;padding:4px 2px}
+.phone28 #coachHelp28 .sections31 button[aria-pressed=true]{color:#ffd291;border-color:#ffbd5a;background:#f8bb5412}
+.phone28 #coachHelp28 #cabTools30 .quality29{padding:6px 0 0}
+.phone28 #coachHelp28 #cabTools30 select{height:44px;max-width:57%}
+.phone28 #coachHelp28 #note31,.phone28 #coachHelp28 #cruiseInfo30{font-size:13px;margin:5px 0 8px}
+.phone28 #coachHelp28 .tune30 select{height:44px}
+@media(min-width:520px){
+ .phone28 #coachHelp28 .tune30{grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+}
+@media(orientation:landscape) and (max-height:410px){
+ .phone28 #coachHelp28{max-height:calc(100dvh - max(8px,env(safe-area-inset-bottom)) - max(8px,env(safe-area-inset-top)));padding:6px 12px}
+ .phone28 #coachHelp28 header{top:-6px;padding:1px 0}
+ .phone28 #coachHelp28 .driveGrid29{gap:4px}
+ .phone28 #coachHelp28 #guide29{font-size:12px;margin:2px 0 6px}
+}
+
+.phone28 #coachHelp28 #meter32{font-variant-numeric:tabular-nums;color:#9ae0ce;font-size:12px;line-height:1.4;margin:9px 0 2px}
+@media (orientation:landscape) and (min-width:640px){
+ .phone28 #coachHelp28 .tune30{grid-template-columns:repeat(3,minmax(0,1fr));gap:7px}
+ .phone28 #coachHelp28 .tune30 select{font-size:13px;padding-inline:5px}
+}
+
+/* A logo with long alt text must never provide a minimum width for the
+   toolbar. This also keeps the layout stable while the image decodes. */
+.phone28 #opening6 .banner8,.phone28 #opening6 .banner8 :is(.ident8,.signed27,.top9,.mode8){min-width:0;max-width:100%}
+.phone28 #opening6 .ident8>a:first-child{display:block;flex:0 0 38px;width:38px;height:38px;overflow:hidden}
+.phone28 #opening6 .ident8>a:first-child img{width:100%;height:100%;object-fit:contain;font-size:0}
+.phone28 #opening6 .top9{flex:0 0 auto}
+.phone28 #opening6 .ident8 .signed27 span{line-height:1.12}
+.phone28 #opening6 .mode8{flex-wrap:nowrap}
+.phone28 #opening6 .mode8 button{white-space:nowrap}
+.phone28 #hud #touch #aux :is(#blinkerL32,#blinkerR32) svg{width:23px;height:23px;stroke:currentColor;stroke-width:2.25;stroke-linecap:round;stroke-linejoin:round;fill:none}
+.phone28 #hud #touch #aux :is(#blinkerL32,#blinkerR32)[aria-pressed=true]{color:#092732;background:#86f5bc;border-color:#b2ffe6}
+@media (orientation:portrait) and (max-width:665px){
+ .phone28 #opening6 .banner8{display:grid;grid-template-columns:38px minmax(0,1fr);justify-content:stretch;gap:7px}
+ .phone28 #opening6 .top9{justify-content:flex-end;margin:0;width:100%;gap:6px}
+ .phone28 #opening6 .mode8 button,.phone28 #opening6 #lang9{min-height:39px;padding:7px 9px}
+ .phone28 #opening6 .mode8 button{font-size:clamp(11px,3.1vw,14px)}
+ .phone28 #opening6 #preview9 .sign9 strong{font-size:20px}
+ .phone28 #opening6 .start8 .primary8 button{min-height:42px}
+ .phone28 #opening6 .start8 .primary8 #start6{font-size:14px}
+}
+
+.phone28 .checkpoint33{display:flex;align-items:center;flex-wrap:wrap;gap:6px;margin-top:6px}
+.phone28 #coachHelp28 #save33{color:#b7efdf;background:#123a3b;border-color:#428b80;min-width:32%}
+.phone28 #coachHelp28 #quickBreak33:not([hidden]){flex:1;color:#ffd291}
+.phone28 #saveStatus33:not(:empty){flex:1 1 55%;font-size:13px;line-height:1.35;color:#b7efdf;overflow-wrap:anywhere}
+#recoverGraphics33{max-width:min(390px,90vw);max-height:88dvh;padding:22px;color:white;background:#0b1c2d;border:1px solid #52778e;border-radius:18px;overflow:auto}
+#recoverGraphics33::backdrop{background:#030c19e0}
+#recoverGraphics33 h2{margin:0 0 8px;font:700 21px system-ui}
+#recoverGraphics33 p{color:#c5d7e6;font:15px/1.5 system-ui}
+#recoverGraphics33 button{padding:12px 18px;min-height:44px;background:#ffc15b;color:#091c2e;border-radius:10px;font-weight:bold}
+
+.phone28 #coachHelp28 #quality34{font-size:13px;color:#fbd599;font-weight:650;font-variant-numeric:tabular-nums;margin:8px 0 0}
+.phone28 #coachHelp28 #meter32{margin-top:3px}
+@media(max-width:420px){.phone28 #coachHelp28 .tune30 select{font-size:13px;padding-inline:3px}}
+@media(orientation:portrait) and (min-height:700px) and (max-width:665px){
+ .phone28 #opening6 .banner8{grid-template-columns:minmax(0,1fr);gap:10px}
+ .phone28 #opening6 .banner8 .ident8{justify-content:center}
+ .phone28 #opening6 .ident8 .signed27{display:flex}
+ .phone28 #opening6 .top9{justify-content:center;gap:12px}
+ .phone28 #opening6 .mode8 button,.phone28 #opening6 #lang9{font-size:13px;min-height:42px;padding:8px 12px}
+}
+
+/* The driver's left console sits behind the steering pad in landscape.
+   Retain the full finger target and turn indicator with a clear centre. */
+@media (orientation:landscape){
+ .phone28 #hud.cabin #steering svg circle:first-child{fill:none;stroke:#081729ba;stroke-width:12}
+ .phone28 #hud.cabin #steering svg circle:nth-child(2){stroke:#d0eaff9c;stroke-width:1.7}
+ .phone28 #hud.cabin #steering svg :is(path:first-of-type,circle[r="20"]){display:none}
+ .phone28 #hud.cabin #steering svg .grip34{display:inline}
+ .phone28 #hud.cabin #steering svg path:last-child{stroke:#ffc156;stroke-linecap:round;stroke-width:8}
+ /* A resting wheel shows its lower half only, so the route display above it
+    stays readable. The whole circle still takes the thumb and is drawn while held. */
+ .phone28 #hud.cabin #steering:not(.held) svg circle:first-child{stroke-dasharray:163 164;stroke-width:9}
+ .phone28 #hud.cabin #steering:not(.held) svg circle:nth-child(2){stroke-dasharray:173 173}
+ .phone28 #hud.cabin #steering:not(.held) svg .grip34{display:none}
+ .phone28 #hud.cabin #steering:not(.held) svg path:last-child{opacity:.75;stroke-width:5}
+ /* The same console shows through the default arrows. Touch size is
+    unchanged and a held arrow is still solid. */
+ .phone28 #hud.cabin #touch #steerBtns button:not(.held):not(:active){background:#0817293d;border-color:#d0eaff9c;box-shadow:none;backdrop-filter:none;-webkit-backdrop-filter:none;text-shadow:0 0 3px #081729,0 0 7px #081729}
+ /* Only the lower part of an arrow is drawn, so the route display above it
+    reads clearly. The whole old rectangle still takes the thumb. */
+ .phone28 #hud.cabin #touch #steerBtns button:not(.held):not(:active){position:relative;background:none;border-color:transparent;align-items:flex-end}
+ .phone28 #hud.cabin #touch #steerBtns button:not(.held):not(:active)::before{content:"";position:absolute;inset:auto 0 0;height:56%;border-radius:13px;border:1px solid #d0eaff9c;background:#0817293d}
+ .phone28 #hud.cabin #touch #steerBtns button svg{position:relative;margin-bottom:calc(.28*var(--arrows29) - 13px)}
+ .phone28 #hud.cabin #touch #steerBtns button:is(.held,:active){align-items:flex-end}
+ .phone28 #hud.cabin #touch #steerBtns svg{filter:drop-shadow(0 0 2px #081729) drop-shadow(0 0 4px #081729)}
+}
+
+/* Direction, distance and braking aids stay in the established instrument
+   area. The progress bar doesn't affect text widths or consume a touch. */
+.phone28 #hud #phoneTrip28::after{
+ content:"";position:absolute;inset:auto 0 0;height:3px;pointer-events:none;
+ background:linear-gradient(to right,#71dbc3 var(--progress36,0%),#b0cfff20 var(--progress36,0%))
+}
+.phone28 #hud #phoneTrip28[aria-pressed=true]::after{
+ background:linear-gradient(to right,#155749 var(--progress36,0%),#09253524 var(--progress36,0%))
+}
+@media (min-width:476px),(orientation:portrait){
+ .phone28 #instrument28 strong[data-signal=""][data-aid]:not([data-aid=""])::after{
+  display:block;content:attr(data-aid);font-size:10px;line-height:1.05;
+  color:#86f5d1;letter-spacing:-.03em
+ }
+}
+.phone28 #hud button#tip28{font-variant-numeric:tabular-nums;text-wrap:balance}
+.phone28 #hud button#tip28[data-tone="urgent"]{color:#fff5f0;background:#9b2b23;border-color:#ffae99;font-weight:750}
+.phone28 #hud button#tip28[data-tone="caution"]{color:#ffd393;background:#322419f5;border-color:#ffbe5577}
+.phone28 #hud button#tip28[data-tone="route"]{color:#b6ffe5;background:#0b3530f5;border-color:#69e3c39c;font-weight:700}
+.phone28 #hud button#tip28[data-tone="gap"]{color:#e4f5ff;background:#091c2ce6}
+.phone28 #hud #touch #aux :is(#blinkerL32,#blinkerR32)[data-close=true]{
+ color:#ffe0b4;box-shadow:inset 0 0 0 2px #ffc364;background:#4a271b
+}
+.phone28 #hud #touch #aux :is(#blinkerL32,#blinkerR32)[data-close=true][aria-pressed=true]{
+ color:#fff;background:#962d23;border-color:#ffd5b6
+}
+.phone28 #coachHelp28 #cabTools30 .driveGrid29 button{
+ font-variant-numeric:tabular-nums;line-height:1.2;text-wrap:balance
+}
+.phone28 #coachHelp28 #cabTools30 #cruiseInfo30{line-height:1.45}
+@media (max-width:359px){
+ .phone28 #coachHelp28 .tune30{grid-template-columns:minmax(0,1fr)}
+}
+.phone28 #opening6 .startNav button{min-width:44px}
+
+.phone28 #hud #guide38{bottom:auto;top:calc(var(--top29) + 8px);max-width:min(46vw,390px);font-size:13px;background:var(--glass28);pointer-events:none}
+.phone28 #hud #guide38 small{letter-spacing:0}
+.phone28 #hud #guide38 button{pointer-events:auto}
+.phone28 #hud:has(#guide38:not([hidden])) :is(#toast,#caption11){top:calc(var(--top29) + 68px)}
+@media(orientation:portrait){
+ .phone28 #hud #guide38{top:calc(var(--top29) + var(--rail28) + 9px);max-width:calc(100vw - var(--padl) - var(--padr))}
+ /* The open route map keeps its corner; the guide moves below it. */
+ .phone28 #hud:has(#gps:not([hidden])) #guide38{top:calc(var(--top29) + var(--rail28) + 17px + min(24vw,114px))}
+ .phone28 #hud:has(#guide38:not([hidden])) :is(#toast,#caption11,#enableAudio){top:calc(var(--top29) + var(--rail28) + 74px)}
+}
+
+/* The map credit sits between the thumbs, not under the steering arrows. */
+.phone28 #credit{left:50%;transform:translateX(-50%);bottom:env(safe-area-inset-bottom,0px);border-radius:5px 5px 0 0;text-align:center}
+@media(orientation:portrait){.phone28 #credit{max-width:92px;font-size:9px}}
+/* The line is 44 px high here. Wider windows had taller letters than that. */
+.phone28 #opening6 #quickRoute12{font-size:clamp(19px,2.1vw,27px)}
+.phone28 #hud #rivalGap39{top:calc(var(--padt) + var(--rail28) + 7px);right:var(--padr);font-size:12px;padding:3px 9px}
+.phone28 #hud:has(#enableAudio:not([hidden])) #rivalGap39{top:calc(var(--padt) + var(--rail28) + 54px)}
+/* On a very small screen the gold prompt says the same as the guide. It moves
+   under the top bar, clear of the camera button. */
+@media(max-width:359px) and (orientation:landscape){
+ .phone28 #hud button#tip28{top:calc(var(--top29) + 3px);max-width:92px}
+ .phone28 #hud #guide38{display:none!important}
+}
+
+/* Phones fill the screen by themselves. Settings hold the one choice. */
+.phone28 .fullscreen27{display:none!important}
+.phone28 #rotate28 button[hidden]{display:none}
+
+/* Sideways, the map fills the free corner under the pause button, clear of
+   the thumbs and of the right mirror, whose edge is 54% of the height from
+   the middle of the screen. */
+@media(orientation:landscape){
+ .phone28 #hud{--map40:min(24vw,190px,max(74px,calc((100dvh - var(--top29) - var(--gas29) - var(--aux29) - var(--padb) - 24px)*1.5476)))}
+ /* Manual gears add a row of buttons. The map gives them the room. */
+ .phone28 #hud:has(#gearTouch:not([hidden])){--map40:min(24vw,190px,max(56px,calc((100dvh - var(--top29) - var(--gas29) - 2 * var(--aux29) - 2 * var(--stack35) - var(--padb) - 16px)*1.5476)))}
+ .phone28 #hud #gps:not([hidden]){left:auto;right:var(--padr);width:var(--map40);top:var(--mapTop40,var(--top29))}
+ .phone28 #hud:has(#gps:not([hidden])) #enableAudio{top:calc(var(--top29) + 68px);right:calc(var(--padr) + var(--map40) + 8px)}
+ /* The rival's gap is a strip on the lower edge of the map. */
+ .phone28 #hud:has(#gps:not([hidden])) #rivalGap39{top:calc(var(--mapTop40,var(--top29)) + var(--map40)*.646 - 23px);right:calc(var(--padr) + 3px);z-index:3;max-width:calc(var(--map40) - 6px);box-sizing:border-box;padding:2px 6px;font-size:11px;overflow:hidden;text-overflow:ellipsis}
+}
+@media(orientation:landscape) and (min-aspect-ratio:8/5){
+ .phone28 #hud.cabin{--map40:min(24vw,190px,max(74px,min(50vw - 54.5dvh - var(--padr) - 4px,(100dvh - var(--top29) - var(--gas29) - var(--aux29) - var(--padb) - 24px)*1.5476)))}
+ .phone28 #hud.cabin:has(#gearTouch:not([hidden])){--map40:min(24vw,190px,max(56px,min(50vw - 54.5dvh - var(--padr) - 4px,(100dvh - var(--top29) - var(--gas29) - 2 * var(--aux29) - 2 * var(--stack35) - var(--padb) - 16px)*1.5476)))}
+}
+/* A tablet has room below the mirror. */
+@media(orientation:landscape) and (max-aspect-ratio:8/5) and (min-height:560px){.phone28 #hud.cabin{--mapTop40:44dvh}}
+@media(orientation:portrait){
+ .phone28 #hud:has(#gps:not([hidden])) #rivalGap39{top:calc(var(--top29) + var(--rail28) + 9px + min(38vw,180px)*.646 - 23px);left:calc(var(--padl) + 3px);right:auto;z-index:3;max-width:calc(min(38vw,180px) - 6px);box-sizing:border-box;padding:2px 6px;font-size:11px;overflow:hidden;text-overflow:ellipsis}
+ /* First drive: messages stay beside the map, the guide has the row below. */
+ .phone28 #hud:has(#gps:not([hidden])):has(#guide38:not([hidden])) :is(#toast,#caption11,#enableAudio){top:calc(var(--top29) + var(--rail28) + 9px)}
+ .phone28 #hud:has(#gps:not([hidden])):has(#guide38:not([hidden])):has(#enableAudio:not([hidden])) :is(#toast,#caption11){top:calc(var(--top29) + var(--rail28) + 56px)}
+}
+/* With the map open as a rule, the stop panel keeps its calm colours. */
+.phone28 #hud #console28 #phoneTrip28[aria-pressed=true]:not(.held):not(:active){background:transparent;color:var(--foam)}
+.phone28 #hud #phoneTrip28[aria-pressed=true]:not(:active) small{color:var(--tangerine)}
+.phone28 #hud #phoneTrip28[aria-pressed=true][data-reserve=true]:not(:active) small{color:#ffac9f}
+.phone28 #hud #phoneTrip28[aria-pressed=true]:not(:active)::after{background:linear-gradient(to right,#71dbc3 var(--progress36,0%),#b0cfff20 var(--progress36,0%))}
+/* Browsers read touch-action along the glass. The front page turns this page a
+   quarter, and marks it, where the browser will not. */
+html.turned41{--pan41:pan-x pan-y;--slide41:pan-x}

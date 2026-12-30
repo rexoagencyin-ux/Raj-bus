@@ -1,0 +1,155 @@
+{
+  "version": 1,
+  "rate": 24000,
+  "clips": [
+    {
+      "family": "regional",
+      "name": "idle",
+      "sourceID": 540398,
+      "count": 114288,
+      "cycles": 225
+    },
+    {
+      "family": "regional",
+      "name": "body",
+      "sourceID": 831721,
+      "count": 49802,
+      "cycles": 72
+    },
+    {
+      "family": "regional",
+      "name": "pull",
+      "sourceID": 831721,
+      "count": 49709,
+      "cycles": 162
+    },
+    {
+      "family": "sleeper",
+      "name": "idle",
+      "sourceID": 803762,
+      "count": 118768,
+      "cycles": 151
+    },
+    {
+      "family": "sleeper",
+      "name": "body",
+      "sourceID": 835098,
+      "count": 108005,
+      "cycles": 258
+    },
+    {
+      "family": "sleeper",
+      "name": "pull",
+      "sourceID": 831721,
+      "count": 47791,
+      "cycles": 157
+    },
+    {
+      "family": "volvo",
+      "name": "idle",
+      "sourceID": 870856,
+      "count": 133993,
+      "cycles": 210
+    },
+    {
+      "family": "volvo",
+      "name": "body",
+      "sourceID": 8900,
+      "count": 67050,
+      "cycles": 142
+    },
+    {
+      "family": "volvo",
+      "name": "pull",
+      "sourceID": 8900,
+      "count": 55569,
+      "cycles": 146
+    },
+    {
+      "family": "shared",
+      "name": "start",
+      "sourceID": 443319,
+      "count": 26880,
+      "cycles": 0
+    },
+    {
+      "family": "shared",
+      "name": "shift",
+      "sourceID": 827343,
+      "count": 6056,
+      "cycles": 0
+    },
+    {
+      "family": "shared",
+      "name": "doorOpen",
+      "sourceID": 379372,
+      "count": 46560,
+      "cycles": 0
+    },
+    {
+      "family": "shared",
+      "name": "doorClose",
+      "sourceID": 379374,
+      "count": 46451,
+      "cycles": 0
+    },
+    {
+      "family": "horns",
+      "name": "narmada",
+      "sourceID": 570603,
+      "count": 26880,
+      "cycles": 0
+    },
+    {
+      "family": "horns",
+      "name": "raj",
+      "sourceID": 570603,
+      "count": 26880,
+      "cycles": 0
+    },
+    {
+      "family": "horns",
+      "name": "falcon",
+      "sourceID": 570603,
+      "count": 26880,
+      "cycles": 0
+    },
+    {
+      "family": "horns",
+      "name": "siddhi",
+      "sourceID": 570603,
+      "count": 26880,
+      "cycles": 0
+    },
+    {
+      "family": "horns",
+      "name": "regional",
+      "sourceID": 570603,
+      "count": 26880,
+      "cycles": 0
+    },
+    {
+      "family": "horns",
+      "name": "regional23",
+      "sourceID": 570603,
+      "count": 26880,
+      "cycles": 0
+    },
+    {
+      "family": "horns",
+      "name": "volvo",
+      "sourceID": 570603,
+      "count": 26880,
+      "cycles": 0
+    },
+    {
+      "family": "shared",
+      "name": "air",
+      "sourceID": 504865,
+      "count": 20280,
+      "cycles": 0
+    }
+  ],
+  "license": "All Freesound source IDs CC0. See AUDIO7.md. Source 8900 is CC BY 4.0:",
+  "attribution": "Volvo 8900LE bus inside by Kimmo Kestinen, Sounds of Changes, 2019. Trimmed, filtered, levelled, phase-aligned, downmixed, resampled and looped. https://www.soundsofchanges.eu/sound/volvo-8900le-bus-inside/ https://creativecommons.org/licenses/by/4.0/"
+}

@@ -1,0 +1,13 @@
+manifest {'versionCode': 9, 'versionName': '2.7.0-web42', 'compileSdkVersion': 35, 'compileSdkVersionCodename': '15', 'package': 'com.shantanuyadav.mpbus2027.full', 'platformBuildVersionCode': 35, 'platformBuildVersionName': 15}
+uses-sdk {'minSdkVersion': 24, 'targetSdkVersion': 35}
+uses-feature {'glEsVersion': 196608, 'required': 4294967295}
+uses-feature {'name': 'android.hardware.touchscreen', 'required': 0}
+uses-permission {'name': 'android.permission.INTERNET'}
+queries {}
+intent {}
+action {'name': 'android.intent.action.TTS_SERVICE'}
+application {'theme': 2130968576, 'label': 'MP Bus Simulator 2027', 'icon': 2130903040, 'debuggable': 0, 'allowBackup': 0, 'hardwareAccelerated': 4294967295, 'usesCleartextTraffic': 0, 'roundIcon': 2130903040, 'appCategory': 0, 'enableOnBackInvokedCallback': 0}
+activity {'label': 'MP Bus 2027 · Full', 'name': 'com.shantanuyadav.mpbus2027.GameActivity', 'exported': 4294967295, 'launchMode': 1, 'screenOrientation': 6, 'configChanges': 1342242815, 'windowSoftInputMode': 16, 'resizeableActivity': 4294967295}
+intent-filter {}
+action {'name': 'android.intent.action.MAIN'}
+category {'name': 'android.intent.category.LAUNCHER'}

@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en-IN">
+<head><script src="/android/rebrand.js?v=3"></script><script src="/android/device.js"></script><script src="/android/documents.js"></script><script src="/android/voice.js"></script><script src="/android/lifecycle.js"></script>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>VP Bus Simulator 2027</title>
+<meta name="theme-color" content="#071423">
+<meta name="description" content="Drive intercity coaches across Vindhya Pradesh. Pick a route, board passengers and build your fleet in VP Bus Simulator 2027.">
+<meta property="og:title" content="VP Bus Simulator 2027"><meta property="og:type" content="website"><meta property="og:description" content="Drive Vindhya Pradesh. Ten coaches, 43 duties and 200 GPS directions.">
+<meta property="og:image:alt" content="The yellow, blue and orange Siddhivinayak 2+2 coach on the Devgiri to Meghpur route at sunset">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="icon.svg"><link rel="manifest" href="manifest.json"><link rel="apple-touch-icon" href="icon180.png"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="MP Bus 2027"><link rel="stylesheet" href="main.css?v=42">
+<link rel="preload" as="image" href="media/regional39.webp" fetchpriority="high">
+<script src="guide.js" defer></script><script src="main.js?v=42" defer></script>
+<link rel="stylesheet" href="/android/device.css"><link rel="stylesheet" href="/android/bluepeak-ui.css?v=6"><script src="/android/bluepeak-ui.js?v=6" defer></script></head>
+<body class="two40">
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><defs>
+<symbol id="right" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></symbol>
+<symbol id="map" viewBox="0 0 24 24"><path d="m2 5 7-3 6 3 7-3v17l-7 3-6-3-7 3zM9 2v17M15 5v17"/></symbol>
+<symbol id="pad" viewBox="0 0 24 24"><path d="M8 6h8c3 0 4 2 5 5l1.2 6a2.6 2.6 0 0 1-4.2 2.5L15 16H9l-3 3.5A2.6 2.6 0 0 1 1.8 17L3 11q1-5 5-5zM6 11h4m-2-2v4m7-1h.1M17.5 10h.1"/></symbol>
+<symbol id="wheel" viewBox="0 0 24 24"><rect x="4" y="2" width="16" height="18" rx="4"/><path d="M4 6h16M4 14h16M7 17h1m8 0h1M7 20v2m10-2v2"/></symbol>
+<symbol id="save" viewBox="0 0 24 24"><path d="M12 3v12m-6-5 6 6 6-6M4 20h16"/></symbol>
+<symbol id="cross" viewBox="0 0 24 24"><path d="m5 5 14 14M5 19 19 5"/></symbol>
+<symbol id="pin" viewBox="0 0 24 24"><path d="M12 22S4 13 4 9a8 8 0 0 1 16 0c0 4-8 13-8 13Z"/><circle cx="12" cy="9" r="2.5"/></symbol></defs></svg>
+<p id="moved40" hidden></p>
+<main>
+ <div class="scene" aria-hidden="true"><img id="art" src="media/regional39.webp" alt="" fetchpriority="high"></div>
+ <header>
+  <div class="place"><svg><use href="#pin"/></svg>Vindhya Pradesh<span>India</span></div>
+  <nav aria-label="Game guide">
+   <button data-open="showroom"><svg><use href="#wheel"/></svg>Showroom</button>
+   <button data-open="roads"><svg><use href="#map"/></svg>Routes</button>
+   <button data-open="guide"><svg><use href="#pad"/></svg>Controls</button>
+  </nav>
+ </header>
+ <section class="intro">
+  <h1><img src="logo.svg" width="360" height="360" alt="MP Bus Simulator 2027"></h1>
+  <div class="go40">
+   <a id="play" href="game/?coach=regional&amp;line=indore" class="action"><span id="playWord40">Play now</span> <svg><use href="#right"/></svg></a>
+   <a id="getApp40" href="download/MP-Bus-Simulator-2027.apk" download="MP-Bus-Simulator-2027.apk" class="action app40"><svg><use href="#save"/></svg><span>Download game app<small data-size40>Free for Android</small></span></a>
+  </div>
+  <button data-open="reel" class="watch"><i></i>Watch gameplay</button>
+ </section>
+ <div class="stamps">
+  <div class="series" aria-live="polite"><div id="leg">Kala Nagar → Avantinagar</div><button id="pick" title="Use this coach and route">Siddhivinayak · Non-AC 2+2 · 44 seats <svg><use href="#right"/></svg></button></div>
+  <div class="arrows"><button id="prev" aria-label="Previous coach"><svg><use href="#right"/></svg></button><button id="next" aria-label="Next coach"><svg><use href="#right"/></svg></button></div>
+ </div>
+ <footer><div class="stat"><button data-open="showroom"><b>10</b> coaches</button><button data-open="roads" id="gpsStat"><b>200</b> GPS directions</button><button data-open="guide"><b>43</b> career duties</button></div>
+ <div class="foot40"><a href="credits.html" class="credits">Game credits</a></div></footer>
+</main>
+<dialog id="showroom" aria-labelledby="garageTitle">
+ <div class="cap"><h2 id="garageTitle">Coach showroom</h2><button class="close" aria-label="Close showroom"><svg><use href="#cross"/></svg></button></div>
+ <div class="display"><img id="vehicle" alt=""><button class="step" id="backCoach" aria-label="Previous bus"><svg><use href="#right"/></svg></button><button id="nextCoach" class="step" aria-label="Next bus"><svg><use href="#right"/></svg></button></div>
+ <div class="spec"><div><small id="number"></small><h3 id="model"></h3><p id="detail"></p></div><button id="take" class="action">Choose route <svg><use href="#right"/></svg></button></div>
+ <div class="rail" id="fleet" aria-label="All coaches"></div>
+</dialog>
+<dialog id="roads" aria-labelledby="routeTitle">
+ <div class="cap"><h2 id="routeTitle">Route explorer</h2><button class="close" aria-label="Close routes"><svg><use href="#cross"/></svg></button></div>
+ <div class="routes">
+  <div class="search"><div class="switch"><button id="passenger" aria-pressed="true">Passenger</button><button id="gps" aria-pressed="false">GPS free drive</button></div>
+  <input id="filter" placeholder="Find a stop or city" type="search" aria-label="Search by city or stop"><div id="list" aria-label="Matching routes"></div></div>
+  <div class="plan"><small id="roadname"></small><h3 id="trip"></h3><p id="length"></p><ol id="calls"></ol>
+   <label for="coach">Choose your coach</label><select id="coach"></select>
+   <a id="depart" class="action" href="game/">Open depot <svg><use href="#right"/></svg></a>
+   <button id="share" type="button" aria-live="polite">Copy route link</button>
+   <input type="url" readonly hidden id="tripURL" aria-label="Link to your coach and route">
+   <p id="directions"></p>
+  </div>
+ </div>
+</dialog>
+<dialog id="guide" aria-labelledby="guideTitle">
+ <div class="cap"><h2 id="guideTitle">Your first drive</h2><button class="close" aria-label="Close controls"><svg><use href="#cross"/></svg></button></div>
+ <div class="help"><p>Use a recent browser with WebGL 2. On a phone, the game opens sideways in full screen. To hold it upright, choose Portrait under <strong>Tuning → Screen</strong>. Tap the gold prompt for each step. Gears start in automatic. Hold <strong>GAS</strong> or <strong>BRAKE</strong> and slide up to ease off. Slide down for full pressure. Lift your thumb to release. Tap <strong>?</strong> for help or roadside recovery. While moving, the arrows above the pedals are turn signals. Stop to bring back the doors and reverse. In <strong>Tuning → Driver view</strong>, try High seat to see more road or Wheel close for a nearer grip. You can drag the actual wheel in the cab. Adjust steering, traffic and graphics under Tuning. If the drive feels uneven, try Light traffic and Steady 30. Use <strong>Cab controls</strong> to change the weather, set downhill hold or cycle the retarder. In the depot, select <strong>Start service</strong> for a passenger run or <strong>New career</strong> to work through 43 duties.</p>
+ <p><a href="game/?coach=regional&amp;line=malwa" style="color:#ffd089"><strong>Try Deva Plateau · Avantinagar → Suryapur ↗</strong></a> Drive the sunset shift on NH 52. Release the parking brake, ease into traffic and stop at all three bays. Smooth braking earns up to 40 points, parking accuracy 35 and safe driving 25.</p>
+ <dl><dt>Start the engine</dt><dd>Enter</dd><dt>Open doors, then close after boarding</dt><dd>O</dd><dt>Switch to automatic</dt><dd>F7</dd><dt>Signal right / left</dt><dd>E / Q</dd><dt>Release the parking brake</dt><dd>Space</dd><dt>Accelerate / brake</dt><dd>W / S</dd><dt>Steer</dt><dd>A / D</dd><dt>Manual gears up / down</dt><dd>U / J</dd><dt>Chase / cockpit</dt><dd>1 / 2</dd><dt>Adaptive cruise above 11 km/h</dt><dd>K</dd><dt>Gamepad and steering settings</dt><dd>F4</dd><dt>Pause and save</dt><dd>Esc</dd></dl>
+ <p>For a different bus seat on desktop, choose <strong>Settings → Seat &amp; head movement → Driver position</strong>. On a controller, use the left stick to steer, triggers for power and brake, and flick the right stick to shift in manual. On Mac, hold Fn if your function keys control media. Saves stay in this browser. Export your driver in Career → Driver &amp; saves before moving devices.</p></div>
+</dialog>
+<dialog id="reel" aria-labelledby="reelTitle"><div class="cap"><h2 id="reelTitle">On the road</h2><button class="close" aria-label="Close video"><svg><use href="#cross"/></svg></button></div>
+ <video controls playsinline preload="none" src="media/drive.mp4"></video><p>Recorded from the original Mac simulation with scripted driving. The web edition adds new branding and roadside signs.</p></dialog>
+<dialog id="install" aria-labelledby="installTitle">
+ <div class="cap"><h2 id="installTitle">Download game app</h2><button class="close" aria-label="Close"><svg><use href="#cross"/></svg></button></div>
+ <div class="help"><div id="scan41" hidden><img src="media/phone-qr.svg" width="164" height="164" alt="Code that opens mpbussimulator.com" loading="lazy"><p><strong>Get it on your Android phone.</strong> Point the phone's camera at this code, or open <strong>mpbussimulator.com</strong> on it, and tap <strong>Download game app</strong>.</p></div>
+ <p id="apple41" hidden><strong>The app is for Android phones.</strong> On an iPhone or iPad the whole game runs in your browser: close this and tap <strong>Play on web</strong>.</p>
+ <p id="begun40" hidden><strong>Your download has started.</strong> Wait for it to finish, then follow these steps.</p>
+ <ol class="steps40"><li>On the phone, open the downloaded file from the notifications or the Downloads folder. If there are several <strong>MP-Bus-Simulator-2027</strong> files, pick the newest.</li><li>If Android asks, allow your browser to install apps.</li><li>Tap <strong>Install</strong>, then <strong>Open</strong>. The game starts sideways in full screen.</li></ol>
+ <p>The whole game is in the app, so every road works without internet. If you already have it, install the new one on top and your saves stay. Progress in the browser and in the app is kept apart. To carry a driver over, export it in Career → Driver &amp; saves.</p>
+ <a class="action app40" id="again40" href="download/MP-Bus-Simulator-2027.apk" download="MP-Bus-Simulator-2027.apk"><svg><use href="#save"/></svg><span><b id="againWord41">Download game app</b><small data-size40>Free for Android</small></span></a>
+ <p class="fine40">Needs Android 7 or newer. The app is new and still being tested on different phones.</p></div>
+</dialog>
+</body></html>

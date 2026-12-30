@@ -1,0 +1,94 @@
+#screen81[hidden],#break81[hidden],#stay81[hidden],#list81[hidden],#pay81[hidden]{display:none!important}
+#screen81{position:fixed;inset:0;z-index:51;display:grid;justify-items:center;align-items:safe center;overflow:auto;background:linear-gradient(95deg,#071314de,#071319ab);padding:clamp(12px,4vh,52px) 16px;overscroll-behavior:contain;pointer-events:auto}
+#desk81{width:min(610px,100%);margin:auto;background:#0c1a21f7;border:1px solid #9bb5c53b;border-radius:18px;padding:clamp(16px,3.5vw,36px);box-shadow:0 24px 76px -12px #0008;color:#f9fcff;text-align:left}
+.rail81,#stay81{display:flex;justify-content:space-between;align-items:center;gap:12px}
+#tag81{color:#9feac9;letter-spacing:.17em;font-weight:740;font-size:11px}
+#desk81 h1{margin:13px 0 6px;font-size:clamp(23px,3.1vw,36px);font-weight:630;letter-spacing:-.035em}
+#desk81 p{font-size:14px;letter-spacing:0;line-height:1.55;white-space:pre-line;color:#d5dfe5;margin:6px 0 18px}
+#desk81 #log81{margin:18px 0 0;color:#acbdc6;font-size:13px}
+#desk81 #notice81{margin:12px 0 0;color:#ffd18c;font-size:13px}
+#desk81 p:empty{display:none}
+#desk81 button{min-height:42px;cursor:pointer}
+#desk81 #cancel81{background:none;min-height:36px;color:#bbced7;border-color:#889eaa55;font-size:12px}
+#list81{display:grid;gap:6px}
+#list81 button{justify-content:space-between;align-items:center;padding:13px 15px;text-align:left;background:#172b34;border:1px solid #7896a429;min-width:0;gap:8px;color:#f6f8fb}
+#list81 button:hover:enabled,#desk81 button:focus-visible{background:#22443f;border-color:#92e1bb;outline:2px solid #92e1bb55}
+#list81 button:disabled{opacity:.62;cursor:default}
+#list81 strong{font-size:16px;font-weight:650;letter-spacing:-.01em}
+#list81 b{font-size:14px;color:#a8f5cc;white-space:nowrap}
+#list81 small{display:block;font-size:12px;line-height:1.43;font-weight:480;color:#c4d3dc;margin-top:4px}
+#resume81{background:#adf3cb;color:#10261c;flex:1}
+#quit81{color:#ffc6a5}
+#pay81{margin:0 0 14px;white-space:normal}
+/* The canvas owns the top left navigation and both lower corners in exterior view.
+   Stack the break, audio and optional F3 controls below the toolbar. */
+#break81{
+ display:block;position:absolute;top:calc(var(--top) + 51px);right:var(--right);z-index:2;
+ width:max-content;max-width:min(27vw,320px);min-height:34px;padding:7px 11px;
+ white-space:pre-line;overflow-wrap:anywhere;pointer-events:auto;touch-action:manipulation;
+ font-size:12px;line-height:1.38;font-weight:620;letter-spacing:0;text-align:left;
+ color:#e3f9ed;background:#091820ec;border:1px solid #89b2ba5e;box-shadow:0 3px 12px #0003
+}
+#break81:hover{background:#19383e;border-color:#b5f7da96}
+#hud:not(.clean,.onFoot81):has(#break81:not([hidden])){
+ display:flex;flex-direction:column;align-items:flex-end;gap:7px;
+ padding:var(--top) var(--right) 0 var(--left)
+}
+#hud:not(.onFoot81):has(#break81:not([hidden])) :is(#tools,#break81,#enableAudio,#statsLive){
+ position:static;flex:none;transform:none
+}
+.touch #hud:has(#break81:not([hidden])) #touch{position:absolute;inset:0}
+#hud #break81{order:1}
+#hud:has(#break81:not([hidden])) #enableAudio{order:2;min-height:32px;padding:6px 10px}
+#hud:has(#break81:not([hidden])) #statsLive{order:3;max-width:min(27vw,320px);font-size:11px;text-align:left}
+#hud:not(.onFoot81):has(#break81:not([hidden])) #toast{max-width:min(39vw,550px)}
+@media(max-width:980px),(max-height:600px){
+ #break81{font-size:11px;max-width:29vw;padding:5px 8px}
+ #desk81{padding:18px}
+ #list81 button{padding:9px}
+ #desk81 h1{margin-top:5px}
+ #desk81 p{margin-bottom:8px}
+}
+@media(max-width:700px){
+ #controls{display:none!important}
+ #list81 strong{font-size:14px}
+ #stay81{flex-wrap:wrap}
+ #hud:not(.onFoot81):has(#break81:not([hidden])) #toast{font-size:11px;padding:6px 8px;max-width:35vw}
+}
+@media(orientation:portrait){
+ /* Leave the upper left 56% of a portrait viewport to the navigation canvas. */
+ #hud:not(.onFoot81):has(#break81:not([hidden])) #tools{order:2}
+ #hud:not(.onFoot81) #break81{order:0;max-width:39vw;min-height:clamp(56px,17vw,106px)}
+ #hud:not(.onFoot81):has(#break81:not([hidden])) #toast{max-width:80vw;top:max(32vh,187px)}
+ #hud:not(.onFoot81):has(#break81:not([hidden])) #statsLive{max-width:39vw;font-size:10px}
+ #hud:not(.onFoot81):has(#break81:not([hidden])) #weather{display:none}
+}
+@media(orientation:landscape) and (max-height:470px){
+ .touch #hud:has(#break81:not([hidden])) #gauge{width:11em;font-size:8px;bottom:calc(var(--bottom) + 110px)}
+ .touch #hud:has(#break81:not([hidden])) #gearTouch{bottom:calc(var(--bottom) + 108px)}
+ .touch #hud:has(#break81:not([hidden])):has(#gearTouch:not([hidden])) #gauge{bottom:calc(var(--bottom) + 156px)}
+ #hud:has(#break81:not([hidden])) #statsLive{font-size:10px;padding:4px 6px}
+ #hud:has(#break81:not([hidden])) #tools #weather{display:none}
+}
+/* F9 always surfaces walk and return instructions, even after a clean-camera drive.
+   Preserve the driver's HUD preference on re-entry. */
+#hud.onFoot81{
+ display:flex;flex-direction:column;align-items:center;gap:10px;opacity:1!important;
+ padding:max(10px,var(--top)) var(--right) max(6vh,var(--bottom)) var(--left)
+}
+#hud.onFoot81 :is(#tools,#controls,#panel,#touch,#gauge,#tiny,#statsLive,#flags,#enableAudio,output){display:none!important}
+#hud.onFoot81 :is(#break81,#toast,#hint){position:static;flex:none;transform:none;text-align:center;max-width:min(92vw,550px)}
+#hud.onFoot81 #break81{min-height:42px}
+#hud.onFoot81 #toast{order:2;margin-top:auto;font-size:12px}
+#hud.onFoot81 #hint{order:3;white-space:normal;font-size:14px;min-height:40px}
+#desk81 #nextMeal9{margin-top:12px;width:100%;background:#1f443b;color:#b4ffdc;border:1px solid #67ac9255}
+#desk81:has(#nextMeal9) #list81 small{white-space:pre-line}
+#desk81:has(#nextMeal9) #list81 button[hidden]{display:none}
+#desk81:has(#nextMeal9) #list81 button{padding-block:9px}
+#hud.onFoot81 #break81{background:#102225e8;border:1px solid #ebc99555;color:#f5f3e8;box-shadow:0 3px 20px #0004;line-height:1.46;font-variant-numeric:tabular-nums}
+#hud.onFoot81 #hint{margin-top:auto}
+#hud.onFoot81 #toast:not(:empty)+#hint{margin-top:0}
+#hud.onFoot81 #teaKeys9{position:absolute;bottom:var(--bottom);left:var(--left);right:var(--right);display:flex;gap:6px;justify-content:center}
+#teaKeys9 button{pointer-events:auto;touch-action:none;min-height:44px;min-width:44px;padding:10px 8px}
+#hud:not(.onFoot81) #teaKeys9,.onFoot81 #teaKeys9[hidden]{display:none!important}
+#hud.onFoot81:has(#teaKeys9:not([hidden])) #hint{margin-bottom:40px}

@@ -1,0 +1,50 @@
+.rest9{
+ position:fixed;inset:0;z-index:2400;display:grid;place-items:center;
+ padding:clamp(8px,2.9vw,36px);color:#edf1ea;background:#050f12a8;
+ font:500 14px/1.38 -apple-system,BlinkMacSystemFont,"Helvetica Neue",sans-serif;
+ -webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);pointer-events:auto;touch-action:var(--pan41,pan-y)
+}
+.rest9 *{box-sizing:border-box}
+.rest9 .plan9{
+ display:flex;flex-direction:column;gap:11px;background:#122126;
+ border:1px solid #506360;border-radius:20px;box-shadow:0 24px 90px #02080a70;
+ width:min(920px,95vw);max-height:92vh;max-height:92dvh;overflow:auto;padding:clamp(14px,2.6vw,28px)
+}
+.rest9 .top9,.rest9 .caption9,.rest9 .notes9,.rest9 .choices9{position:static;display:flex;align-items:center;gap:10px;flex-wrap:wrap;flex:none}
+.rest9 .top9,.rest9 .notes9{justify-content:space-between}
+.rest9 .caption9{color:#d3e6e1;background:#203735;border-radius:12px;padding:14px 16px}
+.rest9 .caption9 strong,.rest9 .arrival9{font-size:17px;color:#ffd596}
+.rest9 .arrival9{margin-left:auto}
+.rest9 .top9 h2{margin:1px 0;font:650 clamp(23px,3.2vw,34px)/1.06 -apple-system,BlinkMacSystemFont,sans-serif;letter-spacing:-.6px;color:#f9f4e9}
+.rest9 small{letter-spacing:1.25px;font-weight:700;font-size:11px;color:#9ccac0}
+.rest9 .choices9{gap:6px}
+.rest9 .choices9 small{margin-right:3px}
+.rest9 .choices9 small:not(:first-child){padding-left:12px}
+.rest9 .notes9,.rest9 .fine9{font:500 12px/1.3 -apple-system,BlinkMacSystemFont,sans-serif;letter-spacing:.1px;color:#adc4bd}
+.rest9 button{
+ min-width:0;min-height:39px;margin:0;font:600 13px/1.15 -apple-system,BlinkMacSystemFont,sans-serif;
+ border:1px solid #4a605f;padding:8px 12px;border-radius:9px;background:#20343a;color:#e4ece7;cursor:pointer;white-space:nowrap
+}
+.rest9 button:hover{background:#30484c}
+.rest9 button:focus-visible{outline:2px solid #ffe2a1;outline-offset:2px}
+.rest9 button.selected{background:#ffd396;color:#182429;border-color:#ffd396}
+.rest9 .rail9{display:flex;flex-direction:column;overflow:auto;min-height:130px;overscroll-behavior:contain;scrollbar-color:#58726d transparent;border-bottom:1px solid #3e514e}
+.rest9 article{padding:15px 12px;display:grid;grid-template-columns:80px minmax(0,1fr) auto;align-items:center;gap:16px;border-top:1px solid #34474b}
+.rest9 article strong{font-weight:650;color:#eaf1e9}
+.rest9 article.call9{background:#0d1d20;padding:9px 12px}
+.rest9 article.chosen9{background:#34352e;box-shadow:inset 3px 0 #ffc579}
+.rest9 .desc9,.rest9 .time9{display:grid;gap:2px}
+.rest9 .desc9 span,.rest9 .time9 span{font-size:13px;color:#aec3be}
+.rest9 .desc9 .menu9{color:#e7c499}
+.rest9 .time9{font-variant-numeric:tabular-nums}
+.rest9 .time9 strong{font-size:17px}
+.rest9 .strip9{position:static;display:block;height:62px;width:100%;margin:-3px 0;flex:none;pointer-events:none}
+@media(max-height:620px){.rest9 .rail9{overflow:visible;flex:none}.rest9 .strip9{height:44px}}
+@media(max-width:600px){
+ .rest9 .plan9{gap:7px}.rest9 .caption9{display:grid;gap:4px;padding:11px}
+ .rest9 .arrival9{margin-left:0}.rest9 article{gap:7px;grid-template-columns:52px minmax(0,1fr) auto;padding:10px 5px}
+ .rest9 .choices9 small{flex-basis:100%;padding-left:0!important}
+ .rest9 .choices9{gap:5px}.rest9 button{font-size:12px;padding:7px;white-space:normal}
+ .rest9 .time9 strong{font-size:14px}.rest9 .desc9 span,.rest9 .time9 span{font-size:11px}
+ .rest9 .strip9{height:33px}.rest9 .notes9{gap:4px}.rest9 .rail9{min-height:190px}
+}
